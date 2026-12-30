@@ -419,7 +419,7 @@ Adopted in 2016 and applicable since **25 May 2018**.
 
 ### Intellectual property (IP) and licensing
 
-**Exam focus (Dion).** Identify what each protection method covers, understand licensing, and recognize international IP protection. Use due care and due diligence to safeguard confidential intellectual property, including trade secrets.
+**Exam focus (Dion).** Identify what each protection method covers, understand licensing and its security implications, and recognize international IP protection. Use due care and due diligence to safeguard confidential intellectual property, including trade secrets.
 
 | Concept | What to remember | Example in a video app |
 |---|---|---|
@@ -438,6 +438,8 @@ Adopted in 2016 and applicable since **25 May 2018**.
 | **Perpetual license** | Allows continued use without a recurring subscription for the licensed version, subject to its terms. Updates and support may be separate. |
 | **End User License Agreement (EULA)** | Agreement defining the user's permitted use and restrictions. |
 | **[Creative Commons (CC)](https://creativecommons.org/share-your-work/use-remix/cc-licenses/)** | Standard licenses permitting reuse of copyrighted work under specified conditions, such as attribution. |
+
+**Licensing security cue.** Before adopting third-party software or cloud services, review permitted use, data collection and sharing terms. Even a free service can impose conditions that conflict with organizational security or privacy requirements.
 
 **Copyright cue.** In the United States, individual authors' works created from 1978 onward generally receive protection for [life plus 70 years](https://www.copyright.gov/help/faq/faq-duration.html), with exceptions. Attribution alone does not grant permission to reuse protected material. A license, permission or applicable legal exception is needed.
 
