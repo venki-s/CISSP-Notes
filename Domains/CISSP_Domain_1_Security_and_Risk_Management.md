@@ -440,15 +440,25 @@ A [Self-Assessment Questionnaire (SAQ)](https://www.pcisecuritystandards.org/faq
 
 ### Basel II banking framework
 
-[Basel II](https://www.bis.org/committees/bcbs/history) links bank capital to credit, market and **operational risk**.
+[Basel II](https://www.bis.org/committees/bcbs/history) is an international banking framework that requires banks to maintain adequate **capital to absorb financial losses** arising from their risks. Capital acts as a financial cushion when things go wrong.
 
-| Pillar | Purpose |
-|---|---|
-| **1. Minimum capital requirements** | Hold capital against relevant risks. |
-| **2. Supervisory review** | Regulatory oversight of risk and capital. |
-| **3. Market discipline** | Disclosure to promote transparency. |
+#### Three types of risk
 
-**Exam cue.** Bank losses caused by a payment-system failure = **operational risk**. Protecting payment card data = **PCI DSS**.
+| Risk | Meaning | Banking example |
+|---|---|---|
+| **Credit risk** | Borrower fails to repay a debt. | Customer defaults on a home loan. |
+| **Market risk** | Losses from changes in market prices or rates. | Bank's investments fall in value. |
+| **Operational risk** | Losses due to failed people, processes, systems or external events. | Cyberattack, internal fraud or payment-system failure. |
+
+#### Three pillars — Maintain → Verify → Disclose
+
+| Pillar | Purpose | Banking example |
+|---|---|---|
+| **1. Minimum capital requirements** | **Maintain** adequate capital against relevant risks. | Bank holds capital to absorb losses from loan defaults, market changes and system failures. |
+| **2. Supervisory review** | **Verify** that risk management and capital adequacy are appropriate. | Regulator reviews the bank's risk management and capital. |
+| **3. Market discipline** | **Disclose** risk and capital information to promote transparency. | Bank publishes risk exposure and capital adequacy so investors can assess its financial health. |
+
+**CISSP exam cue.** Banking risk and capital adequacy = **Basel II**. Cyberattack or system failure causing bank losses = **operational risk**. Protecting payment card data = **PCI DSS**. Focus on the purpose, three risk types and three pillars rather than detailed capital calculations.
 
 ### Intellectual property (IP) and licensing
 
