@@ -423,18 +423,6 @@ The [PCI DSS Quick Reference Guide](https://www.pcisecuritystandards.org/documen
 
 #### PCI DSS reference details
 
-The following details expand the core exam concepts above.
-
-##### Requirement 1 — Network Security Controls (NSCs)
-
-| Sub-requirement | Focus |
-|---|---|
-| **1.1** | Document procedures, assign responsibilities and communicate them to staff. |
-| **1.2** | Configure and maintain controls such as firewalls; review their rules regularly. |
-| **1.3** | Permit only necessary traffic into and out of the CDE. |
-| **1.4** | Control connections between trusted and untrusted networks. |
-| **1.5** | Protect devices connecting to both the CDE and untrusted networks (e.g., an administrator’s laptop using public Wi-Fi). |
-
 ##### Merchant levels and validation
 
 Under [Mastercard’s rules](https://www.mastercard.com/content/mccom/global/en/business/cybersecurity-fraud-prevention/site-data-protection-pci.html), count Mastercard and Maestro transactions over the past **52 weeks**; apply the first matching level. Visa criteria or Mastercard risk decisions can also determine the level.
