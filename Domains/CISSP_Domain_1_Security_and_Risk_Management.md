@@ -211,17 +211,27 @@ The CISO role may not exist in every organization. The CIO or other leadership c
 
 **Edition check.** The slides use five principles from **COBIT 5**. [COBIT 2019](https://www.isaca.org/resources/news-and-trends/industry-news/2020/cobit-2019-and-cobit-5-comparison) has six governance system principles and three framework principles.
 
-#### Committee of Sponsoring Organizations of the Treadway Commission (COSO) — Internal control
+#### COSO — Internal Control Framework
 
-COSO’s [Internal Control—Integrated Framework](https://www.coso.org/guidance-on-ic) (1992, updated 2013) helps prevent financial reporting fraud. It is one accepted framework for assessing internal control over financial reporting under [Section 404 of the Sarbanes-Oxley Act (SOX)](https://www.sec.gov/files/rules/final/33-8238.htm). COSO’s **Enterprise Risk Management (ERM)** framework is separate (Section 1.9).
+*Committee of Sponsoring Organizations of the Treadway Commission (COSO)*
 
-| Five components that work together | Payroll example |
-|---|---|
-| **Control environment** | Leaders assign responsibility for payroll integrity. |
-| **Risk assessment** | Assess the risk of someone redirecting a salary payment. |
-| **Control activities** | Require independent approval of bank account changes. |
-| **Information and communication** | Notify employees when their bank details change. |
-| **Monitoring activities** | Review samples for missing approvals and follow up on exceptions. |
+- **Purpose.** Design and assess effective internal controls, particularly to prevent financial reporting fraud.
+- **SOX Section 404.** The [Sarbanes-Oxley Act (SOX)](https://www.sec.gov/files/rules/final/33-8238.htm) requires assessment of internal control over financial reporting (ICFR). COSO is one accepted framework for that assessment.
+- **Framework.** [Internal Control—Integrated Framework](https://www.coso.org/guidance-on-ic), introduced in 1992 and updated in 2013.
+
+**Five components**
+
+| Component | Unique responsibility | Payroll example |
+|---|---|---|
+| **1. Control environment** | Establish ethics, accountability and leadership expectations. | Assign responsibility for accurate payroll. |
+| **2. Risk assessment** | Identify and assess risks to objectives. | Assess the risk of salary payment redirection. |
+| **3. Control activities** | Implement controls to address risks. | Require independent approval of bank account changes. |
+| **4. Information and communication** | Share relevant information with the right people. | Notify employees when bank details change. |
+| **5. Monitoring activities** | Check whether controls remain effective and address deficiencies. | Review missing approvals and follow up on exceptions. |
+
+**Exam cue.** SOX Section 404 → internal control over financial reporting → COSO Internal Control.
+
+**Distinguish.** COSO [Enterprise Risk Management (ERM)](#committee-of-sponsoring-organizations-of-the-treadway-commission-coso) (Section 1.9) addresses risk across governance, strategy and performance. COSO Internal Control focuses on the effectiveness of controls.
 
 #### ISO/IEC 27002 — Information security controls
 
