@@ -615,6 +615,59 @@ The [CISSP exam outline](https://www.isc2.org/certifications/cissp/cissp-certifi
 
 **Civil case.** If the employer sues the payroll provider, the **[plaintiff](https://www.uscourts.gov/about-federal-courts/types-cases/civil-cases)** (employer) brings the claim. The **[defendant](https://www.almd.uscourts.gov/jurors/commonly-used-terms)** (provider) responds to it. [Both sides preserve relevant evidence](https://www.flmd.uscourts.gov/node/1293), even when it weakens their own case.
 
+## 1.6 Security policies, standards, procedures and guidelines
+
+*Jason Dion · Section 3 · Lecture 21 — Security Compliance Artifacts*
+
+**CISSP exam focus (Dion).** Understand the purpose of each document, the three policy types, and how documents are developed, implemented, reviewed and maintained. You do **not** need to know how to write each document from scratch.
+
+Security documents define expected behavior, make control implementation consistent across the organization, and provide evidence of compliance. They are administrative controls.
+
+### Security document hierarchy
+
+| Document | Unique purpose | Healthcare web server example |
+|---|---|---|
+| **Policy — Why** | High-level, mandatory management direction: what must be achieved and why. | Protect patient information in accordance with the Health Insurance Portability and Accountability Act (HIPAA). |
+| **Standard — What** | Mandatory, consistent requirements to satisfy the policy. | Require a Web Application Firewall (WAF), access control and server hardening. |
+| **Baseline — Minimum** | Approved minimum security controls or configuration required by a standard. Stronger controls may be added. | Approved hardened web-server configuration used as the starting point for new servers. |
+| **Procedure — How** | Detailed, step-by-step instructions to implement a requirement consistently. | Steps for configuring the WAF and restricting access. |
+| **Guideline — Recommended approach** | Flexible best-practice advice where mandatory requirements or procedures do not specify how to proceed. | Recommended secure approach for transferring records to an archive server. |
+
+**Flow:** External requirements and business objectives → policy → standards → baselines and procedures. Guidelines provide supporting recommendations; they do not override mandatory requirements.
+
+**Exam cue.** A baseline becomes a formal requirement once approved. Changes to it follow change and configuration management, including stakeholder approval. A guideline is recommended rather than mandatory unless adopted into a binding requirement.
+
+### Three types of security policies
+
+| Policy type | Scope | Example |
+|---|---|---|
+| **Organizational policy** (enterprise-wide) | Overall security objectives, governance and roles/responsibilities. | Define who is accountable for information security across the organization. |
+| **Issue-specific policy** (functional) | A particular issue or activity affecting the organization. | Incident reporting and response expectations. |
+| **System-specific policy** | A particular information system, component or device. | Who may administer the healthcare web server and what access restrictions apply. |
+
+**Exam cue.** Organization-wide direction = organizational; one issue or activity = issue-specific; a particular system = system-specific.
+
+### Development, implementation and review
+
+| Activity | What to remember |
+|---|---|
+| **Develop** | Start with applicable requirements and business objectives. Use trusted industry templates, consistent formatting and clear, practical language. The number and detail of documents depend on organizational needs. |
+| **Implement** | Communicate expectations, train relevant personnel, and apply standards, baselines and procedures consistently. Avoid unauthorized deviations. |
+| **Verify** | Assess or audit the actual controls. Documentation supports compliance evidence but does not by itself prove effectiveness. |
+| **Review and maintain** | Define a review frequency, maintain revision history, and update documents when laws, business needs, technology or responsibilities change. Policies tend to change less frequently; supporting documents may need more frequent updates. |
+
+**Due care vs. due diligence.** Implementing appropriate safeguards and documenting them demonstrates due care. Regularly reviewing the requirements, testing controls and keeping documentation current demonstrates due diligence. See [Due care and due diligence](#due-care-and-due-diligence).
+
+### Waivers and exceptions
+
+An exception permits a defined deviation from an internal requirement through formal approval. It is not a security professional's unilateral decision.
+
+1. Document the requirement, reason for the exception, risk and proposed compensating safeguards.
+2. Obtain approval and risk acceptance from the authorized stakeholder within organizational risk tolerance.
+3. Record the decision, scope and expiry/review date; monitor and revisit the exception.
+
+**Exam trap.** Internal risk acceptance cannot override a legal or regulatory obligation. If an applicable law or regulation cannot be met, seek legal/compliance guidance and any permitted external waiver or alternative rather than accepting noncompliance internally.
+
 ## 1.7 Business continuity requirements
 
 **Business continuity (BC)** keeps critical work going during and after a disruption. If the payroll system fails, employees still need to be paid on time.
