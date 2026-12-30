@@ -1,5 +1,22 @@
 # CISSP Domain 1 — Security and Risk Management
 
+## Security Management Concepts
+
+*Jason Dion · Section 2 · Lecture 5*
+
+Security management helps an organization meet its goals and maintain client trust. Dion highlights three decisions for the **CISSP exam** — which ethical duty applies, how to balance security with business needs, and who should handle a task or incident.
+
+| Lecture | Topic and notes | What to review |
+|---|---|---|
+| 6 | [1.1 Code of Ethics](#11-professional-ethics) | Apply the ISC2 canons to a dilemma and consider how the decision affects society. |
+| 7 | [1.2 Information security concepts](#12-information-security-concepts) | Apply all five properties — confidentiality, integrity, availability, authenticity and non-repudiation. Dion flags these for detailed study. |
+| 8 | [1.3 Business alignment](#aligning-security-with-business-objectives) | Choose safeguards that fit the organization’s goals, culture and operations. |
+| 9 | [1.3 Roles and responsibilities](#organizational-roles-and-responsibilities) | Identify who is responsible for a given task or incident. |
+| 10 | [1.12 Security awareness](#112-security-awareness) | Explain how an awareness program helps employees protect assets and recognize phishing. |
+| 11 | [1.12 Social engineering](#social-engineering-methods) | Recognize how impersonation exploits trust to obtain sensitive information. |
+| 12 | [1.8 Personnel security policy](#18-personnel-security-policies) | Follow access decisions from pre-employment screening through post-employment restrictions. |
+| 13 | [7.15 Personnel safety and security](CISSP_Domain_7_Security_Operations.md#715-personnel-safety-and-security) | Review employee safety in Domain 7. Dion introduces the topic here. |
+
 ## 1.1 Professional ethics
 
 ### ISC2 Code of Ethics
@@ -30,7 +47,27 @@
 
 [ISC2 Code of Ethics](https://www.isc2.org/ethics) · [CISSP exam outline](https://www.isc2.org/certifications/cissp/cissp-certification-exam-outline)
 
+## 1.2 Information security concepts
+
+*Jason Dion · Section 2 · Lecture 5 overview*
+
+**Exam focus.** Apply all five [security properties](https://www.isc2.org/certifications/cissp/cissp-certification-exam-outline). The first three form the **Confidentiality, Integrity and Availability (CIA) triad**.
+
+| Security property | Payroll practice question |
+|---|---|
+| **Confidentiality** | Could someone without permission see salary details? |
+| **Integrity** | Has anyone changed the approved amount without authorization? |
+| **Availability** | Can staff access payroll in time to meet the bank cutoff? |
+| **[Authenticity](https://csrc.nist.gov/glossary/term/authenticity)** | Did the request to change bank details really come from the employee? |
+| **[Non-repudiation](https://csrc.nist.gov/glossary/term/non_repudiation)** | If the manager later denies approving the change, what evidence proves the approval? |
+
 ## 1.3 Security governance
+
+### Aligning security with business objectives
+
+**Exam cue (Dion, Section 2, Lecture 5).** Expect questions about **balancing security with business objectives**. Identify the business goal and the risk, then choose a safeguard that fits the organization’s culture and operations.
+
+**Payroll example.** Require a second approver for changes to bank details. Let unaffected payments proceed so a suspicious request won’t delay everyone’s pay.
 
 ### Organizational roles and responsibilities
 
@@ -393,6 +430,8 @@ Suppose payroll fails at **10:00**. Use these [recovery measures](https://nvlpub
 - **Information System Contingency Plan (ISCP)** — Restores a **specific system** at the original or alternate site. The impact analysis prioritizes its components and dependencies.
 
 ## 1.8 Personnel security policies
+
+**Exam scope (Dion, Section 2, Lecture 5).** Know how personnel policies apply across the **employment lifecycle**, from pre-employment screening to post-employment restrictions. For example, review access when an employee changes roles and revoke it when they leave.
 
 *Jason Dion · Section 2 · Lecture 12*
 
@@ -855,6 +894,10 @@ Assess each supplier, vendor and service provider for security risks and potenti
 - **Examples** — Posters, banners and flyers in busy areas, weekly newsletters, blog updates, videos, seminars and webinars.
 - **Security champion** — Promotes the program within the team on management’s behalf.
 - **Gamification** — Uses points, badges or challenges to encourage participation.
+
+**Lecture 5 focus.** Security awareness helps staff recognize social engineering, including phishing and impersonation.
+
+**Payroll example.** An email claims to be from an employee asking to redirect their salary. Staff should verify the request through a trusted channel and report suspected phishing.
 
 ### Social engineering methods
 
