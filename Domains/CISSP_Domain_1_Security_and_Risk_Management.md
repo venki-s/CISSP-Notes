@@ -239,19 +239,12 @@ The International Organization for Standardization (ISO) and the International E
 
 **History.** British Standard (BS) 7799-1 → ISO/IEC 17799 → ISO/IEC 27002.
 
-The slides show [ISO/IEC 27002:2013](https://www.iso.org/standard/54533.html). After the introductory clauses (0–4), clauses 5–18 cover **114 controls in 14 domains**.
+| Edition | Structure |
+|---|---|
+| [ISO/IEC 27002:2013](https://www.iso.org/standard/54533.html) (Dion's slides) | 114 controls in 14 domains. |
+| [ISO/IEC 27002:2022](https://committee.iso.org/files/live/sites/jtc1sc27/files/resources/ISO-IEC%20JTC%201-SC%2027_N22755_SC27%20Journal%20Vol%202%20Issue%202%20%28update%20Dec%202022%29.pdf#page=15) | 93 controls in four themes — **organizational, people, physical and technological**. |
 
-| Clause | 2013 domain | Clause | 2013 domain |
-|---|---|---|---|
-| 5 | Information security policies | 12 | Operations security |
-| 6 | Organization of information security | 13 | Communications security |
-| 7 | Human resources security | 14 | System acquisition, development and maintenance |
-| 8 | Asset management | 15 | Supplier relationships |
-| 9 | Access control | 16 | Information security incident management |
-| 10 | Cryptography | 17 | Information security aspects of business continuity management |
-| 11 | Physical and environmental security | 18 | Compliance |
-
-[ISO/IEC 27002:2022](https://committee.iso.org/files/live/sites/jtc1sc27/files/resources/ISO-IEC%20JTC%201-SC%2027_N22755_SC27%20Journal%20Vol%202%20Issue%202%20%28update%20Dec%202022%29.pdf#page=15) groups **93 controls into four themes** — organizational (37), people (8), physical (14) and technological (34).
+**CISSP review focus.** Understand the purpose of ISO/IEC 27002, how it complements ISO/IEC 27001, and the four 2022 control themes. Individual 2013 clause numbers and their sequence are reference material.
 
 #### NIST SP 800-53 — Control selection and assessment
 
