@@ -481,7 +481,14 @@ A [Self-Assessment Questionnaire (SAQ)](https://www.pcisecuritystandards.org/faq
 
 **Copyright duration (U.S.).** For most individual authors' works created from 1978 onward, protection lasts for the author's [life plus 70 years](https://www.copyright.gov/help/faq/faq-duration.html), subject to exceptions.
 
-**Attribution vs. permission.** Crediting the original author does not automatically authorize reuse. For example, naming the author of a copyrighted video tutorial does not give you permission to republish it. Obtain a license or permission, unless a legal exception applies.
+**Attribution vs. permission.** Attribution = **acknowledgement** (giving credit to the creator). Permission = **authorization** (the right to reuse the work).
+
+| Example: republishing a copyrighted Jason Dion training video | What it means |
+|---|---|
+| Upload it and name Jason Dion as the creator. | Attribution only; no permission. |
+| Obtain the copyright holder's authorization to republish it. | Permission; follow any license conditions, including attribution if required. |
+
+**Exam cue.** Giving credit does not authorize reuse. Obtain permission or a license (e.g., an applicable Creative Commons license), unless a legal exception such as fair use applies.
 
 #### License types
 
