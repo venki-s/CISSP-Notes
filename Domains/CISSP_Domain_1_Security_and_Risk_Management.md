@@ -472,10 +472,16 @@ A [Self-Assessment Questionnaire (SAQ)](https://www.pcisecuritystandards.org/faq
 | [Trade secret](https://www.wipo.int/en/web/trade-secrets/tradesecrets_faqs) | **Confidential know-how** with value because it is secret. Requires reasonable measures to maintain secrecy. | Restricted recommendation formula. |
 | [License](https://www.wipo.int/en/web/business/assignment-licensing) | **Permission to use**, subject to terms; ownership stays with the owner. | Install the app on five devices. |
 
-**Exam distinctions:**
-- Copyright protects the original source code; a valid patent may protect the method even if a competitor writes independent code. [Patent eligibility](https://www.wipo.int/web-publications/wipo-guide-to-trade-secrets-and-innovation/en/part-vii-trade-secrets-and-digital-objects.html) depends on the invention and jurisdiction.
-- Trade secrets can protect an invention before patent disclosure. Use access restrictions and confidentiality agreements to preserve secrecy.
-- U.S. copyright for individual authors' works created from 1978 onward generally lasts [life plus 70 years](https://www.copyright.gov/help/faq/faq-duration.html), with exceptions. Attribution alone does not grant permission; a license, permission or applicable legal exception is needed.
+**Exam distinctions — video compression software**
+
+| Concept | What happens in practice |
+|---|---|
+| **Copyright vs. patent** | Copyright protects the actual source code, not the compression method itself. A competitor independently writing different code to perform the same function does not infringe copyright merely by using that function. However, using a method covered by a valid patent can infringe the patent even if the competitor developed it independently. [Patent eligibility](https://www.wipo.int/web-publications/wipo-guide-to-trade-secrets-and-innovation/en/part-vii-trade-secrets-and-digital-objects.html) depends on the invention and jurisdiction. |
+| **Trade secret vs. patent** | Keep the new compression method confidential using access restrictions and Non-Disclosure Agreements (NDAs) until patent disclosure, or continue protecting it as a trade secret. Trade secret protection does not prevent lawful independent discovery; patent protection can. Once the method is publicly disclosed, it is no longer a trade secret. |
+
+**Copyright duration (U.S.).** For most individual authors' works created from 1978 onward, protection lasts for the author's [life plus 70 years](https://www.copyright.gov/help/faq/faq-duration.html), subject to exceptions.
+
+**Attribution vs. permission.** Crediting the original author does not automatically authorize reuse. For example, naming the author of a copyrighted video tutorial does not give you permission to republish it. Obtain a license or permission, unless a legal exception applies.
 
 #### License types
 
