@@ -65,6 +65,68 @@
 | **Due care** | **Do protect.** Put reasonable safeguards in place. | Restrict salary exports to authorized staff. |
 | **Due diligence** | **Do maintain.** Assess risks, research safeguards and verify they keep working. | Check who needs access, then test regularly that others are blocked. |
 
+### Security control frameworks
+
+#### Control Objectives for Information and Related Technology (COBIT)
+
+[COBIT](https://www.isaca.org/resources/cobit) aligns **information technology (IT) governance with business goals**. Managers use it to plan controls and auditors use it to assess them. The publisher is ISACA, formerly the Information Systems Audit and Control Association.
+
+| [COBIT 5 principle](https://www.isaca.org/resources/news-and-trends/industry-news/2014/cobit-5s-flexibility-key-to-success) | Payroll example |
+|---|---|
+| **1. Meet stakeholder needs** | Measure whether employees receive the correct amount on time. |
+| **2. Cover the enterprise end to end** | Review the entire process from hiring through bank transfer. |
+| **3. Apply a single integrated framework** | Map security standards and audit requirements to one set of approval rules. |
+| **4. Enable a holistic approach** | Combine policies, trained approvers and software that blocks self-approval. |
+| **5. Separate governance from management** | The board sets risk limits and reviews results. Management runs approval checks. |
+
+**Exam cue.** [Governance](https://www.isaca.org/resources/news-and-trends/industry-news/2017/using-cobit-in-government-departments) covers **Evaluate, Direct and Monitor (EDM)**. Management **plans, builds, runs and monitors** daily operations.
+
+**Edition check.** The slides use five principles from **COBIT 5**. [COBIT 2019](https://www.isaca.org/resources/news-and-trends/industry-news/2020/cobit-2019-and-cobit-5-comparison) has six governance system principles and three framework principles.
+
+#### Committee of Sponsoring Organizations of the Treadway Commission (COSO) — Internal control
+
+COSO’s [Internal Control—Integrated Framework](https://www.coso.org/guidance-on-ic) (1992, updated 2013) helps prevent financial reporting fraud. It is one accepted framework for assessing internal control over financial reporting under [Section 404 of the Sarbanes-Oxley Act (SOX)](https://www.sec.gov/files/rules/final/33-8238.htm). COSO’s **Enterprise Risk Management (ERM)** framework is separate (Section 1.9).
+
+| Five components that work together | Payroll example |
+|---|---|
+| **Control environment** | Leaders assign responsibility for payroll integrity. |
+| **Risk assessment** | Assess the risk of someone redirecting a salary payment. |
+| **Control activities** | Require independent approval of bank account changes. |
+| **Information and communication** | Notify employees when their bank details change. |
+| **Monitoring activities** | Review samples for missing approvals and follow up on exceptions. |
+
+#### ISO/IEC 27002 — Information security controls
+
+The International Organization for Standardization (ISO) and the International Electrotechnical Commission (IEC) publish two complementary standards. [ISO/IEC 27001](https://www.iso.org/standard/27001) sets **requirements** for an Information Security Management System (ISMS) that organizations can have certified. [ISO/IEC 27002](https://www.iso.org/standard/27002) gives **control implementation guidance**.
+
+**History.** British Standard (BS) 7799-1 → ISO/IEC 17799 → ISO/IEC 27002.
+
+The slides show [ISO/IEC 27002:2013](https://www.iso.org/standard/54533.html). After the introductory clauses (0–4), clauses 5–18 cover **114 controls in 14 domains**.
+
+| Clause | 2013 domain | Clause | 2013 domain |
+|---|---|---|---|
+| 5 | Information security policies | 12 | Operations security |
+| 6 | Organization of information security | 13 | Communications security |
+| 7 | Human resources security | 14 | System acquisition, development and maintenance |
+| 8 | Asset management | 15 | Supplier relationships |
+| 9 | Access control | 16 | Information security incident management |
+| 10 | Cryptography | 17 | Information security aspects of business continuity management |
+| 11 | Physical and environmental security | 18 | Compliance |
+
+[ISO/IEC 27002:2022](https://committee.iso.org/files/live/sites/jtc1sc27/files/resources/ISO-IEC%20JTC%201-SC%2027_N22755_SC27%20Journal%20Vol%202%20Issue%202%20%28update%20Dec%202022%29.pdf#page=15) groups **93 controls into four themes** — organizational (37), people (8), physical (14) and technological (34).
+
+#### NIST SP 800-53 — Control selection and assessment
+
+The National Institute of Standards and Technology (NIST) publishes Special Publication (SP) 800-53, *Security and Privacy Controls for Information Systems and Organizations*, and two companion guides.
+
+| Publication | Question it answers | Payroll example |
+|---|---|---|
+| **[SP 800-53, Revision 5](https://csrc.nist.gov/pubs/sp/800/53/r5/final) · Catalog** | Which controls exist? Browse **20 families**, including Access Control (AC) and Incident Response (IR). | Apply [AC-5 (Separation of Duties)](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf#page=63) by assigning requests and approvals to different people. |
+| **[SP 800-53B](https://csrc.nist.gov/pubs/sp/800/53/b/final) · Baselines** | Where to start? System impact determines the **low, moderate or high** security baseline. The **privacy baseline** applies across impact levels. | Estimate the harm if salary records were altered. |
+| **[SP 800-53A](https://csrc.nist.gov/pubs/sp/800/53/a/r5/final) · Assessment** | How do we verify effectiveness? **Examine, interview and test.** | Verify that a test account cannot approve its own change. |
+
+**Control selection.** Tailor the baseline to risks and priorities. Use an **overlay** to adapt controls to a sector, technology or data type.
+
 ## 1.4 Laws, regulations and industry standards
 
 *Jason Dion · Section 3*
@@ -91,14 +153,71 @@
 
 **Industry standard** for protecting payment card data. Card brands and acquiring banks usually require compliance through contracts. A law can also require it, as [Nevada law §603A.215](https://www.leg.state.nv.us/Division/Legal/LawLibrary/NRs/NRS-603A.html#NRS603ASec215) does for covered card transactions.
 
-| Goal | [12 requirements](https://www.pcisecuritystandards.org/wp-content/uploads/2022/09/1.3-PCI-DSS-v4.0-Highlights_APPROVED_5.26.pdf#page=6) |
+#### Account data and scope
+
+| Account data | What it includes | Merchant storage after authorization |
+|---|---|---|
+| **Cardholder Data (CHD)** | The full **Primary Account Number (PAN)**, alone or with the cardholder’s name, expiration date or service code. | Retain only what business or legal obligations require, for as long as necessary. [Make the stored card number unreadable](https://www.pcisecuritystandards.org/faqs/1222/). |
+| **Sensitive Authentication Data (SAD)** | Full magnetic-stripe track data or its chip equivalent, a card verification code such as the **Card Verification Value (CVV)**, and a **Personal Identification Number (PIN)** or PIN block. | [Do not retain it after authorization](https://www.pcisecuritystandards.org/faqs/1533/), **even if encrypted** or stored separately from the card number. |
+
+The [Cardholder Data Environment (CDE)](https://www.pcisecuritystandards.org/glossary/) includes the people, processes and systems that **store, process or transmit** either type of account data. It also includes systems with **unrestricted connectivity** to those systems.
+
+[PCI DSS scope](https://www.pcisecuritystandards.org/standards/PCI-DSS/) also covers people, processes and systems that can **affect the security of the CDE**. For example, an identity server that authenticates payment administrators is in scope even if it never handles card data.
+
+#### Six goals and 12 requirements
+
+| Goal | [Requirements](https://www.pcisecuritystandards.org/wp-content/uploads/2022/09/1.3-PCI-DSS-v4.0-Highlights_APPROVED_5.26.pdf#page=6) |
 |---|---|
-| Secure networks and systems | **1**. Maintain network controls such as firewalls. **2**. Harden configurations and change default passwords. |
-| Protect data | **3**. Safeguard stored account data. **4**. Encrypt cardholder data over public networks. |
-| Manage vulnerabilities | **5**. Keep malware protection current. **6**. Develop and maintain secure software and systems. |
-| Control access | **7**. Enforce need-to-know. **8**. Identify and authenticate users. **9**. Restrict physical access to cardholder data. |
-| Monitor and test | **10**. Log and monitor access. **11**. Test systems and networks regularly. |
-| Govern security | **12**. Maintain security policies and programs for all personnel. |
+| Secure networks and systems | **1**. Install and maintain network security controls. **2**. Harden all system components, including changing default passwords. |
+| Protect account data | **3**. Protect stored account data. **4**. Use strong cryptography for cardholder data in transit over open, public networks. |
+| Manage vulnerabilities | **5**. Protect systems and networks against malware. **6**. Develop and maintain secure systems and software. |
+| Control access | **7**. Limit access to systems and cardholder data by business need-to-know. **8**. Identify and authenticate users. **9**. Restrict physical access to cardholder data. |
+| Monitor and test | **10**. Log and monitor all access to systems and cardholder data. **11**. Regularly test the security of systems and networks. |
+| Maintain a security policy | **12**. Support information security with organization-wide policies and programs. |
+
+#### Requirement 1 — Network Security Controls (NSCs)
+
+- **1.1** Document procedures, assign responsibilities and ensure staff understand them.
+- **1.2** Configure and maintain controls such as firewalls. Review their rules regularly.
+- **1.3** Allow only necessary traffic into and out of the CDE.
+- **1.4** Control connections between trusted and untrusted networks.
+- **1.5** Protect devices that can connect to both the CDE and untrusted networks, such as an administrator’s laptop that also uses public Wi-Fi.
+
+**Exam cue.** A **service code** belongs to cardholder data. A **card verification code** belongs to sensitive authentication data. A merchant cannot save the verification code for repeat purchases.
+
+#### Ongoing compliance
+
+The [PCI DSS Quick Reference Guide](https://www.pcisecuritystandards.org/document_library/) groups ongoing compliance into four steps.
+
+1. **Assess** — Locate payment data, inventory systems and processes, identify vulnerabilities, update controls and complete the formal assessment.
+2. **Remediate** — Fix vulnerabilities, close control gaps, securely remove unnecessary stored data and correct unsafe processes.
+3. **Report** — Document findings and fixes. Submit the required evidence to the acquiring bank or payment brand.
+4. **Monitor and maintain** — Check that controls keep working during daily operations and after changes.
+
+#### Assessment methods
+
+| Method | Evidence | Payment terminal example |
+|---|---|---|
+| **Examine** | Documents, screenshots, settings or logs | Read the terminal inspection log. |
+| **Observe** | People, systems or controls in action | Watch a cashier check a terminal for tampering. |
+| **Interview** | Staff knowledge | Ask the cashier how to report a broken seal. |
+
+**Exam cue.** [PCI DSS](https://www.pcisecuritystandards.org/documents/PCI-DSS-v4-0-SAQ-D-Merchant.pdf#page=5) uses **examine, observe and interview**. [NIST Special Publication 800-53A](https://csrc.nist.gov/pubs/sp/800/53/a/r5/final) uses **examine, interview and test**. Testing compares actual and expected behavior.
+
+#### Merchant levels and validation
+
+Under [Mastercard’s rules](https://www.mastercard.com/content/mccom/global/en/business/cybersecurity-fraud-prevention/site-data-protection-pci.html), combine Mastercard and Maestro transactions over the past **52 weeks**. Apply the first matching level. Visa criteria or a Mastercard risk decision can also determine the level.
+
+| Merchant level | Transaction volume | Typical annual validation |
+|---|---|---|
+| **1** | More than **6,000,000** across all channels | Standardized Report on Compliance (ROC), typically prepared by a Qualified Security Assessor (QSA). |
+| **2** | **1,000,001–6,000,000** across all channels | Self-Assessment Questionnaire (SAQ). Some forms require assessor validation. |
+| **3** | **20,001–1,000,000** **e-commerce** transactions | Self-Assessment Questionnaire (SAQ). |
+| **4** | All remaining merchants | Self-Assessment Questionnaire (SAQ) if validation is required. |
+
+Eligible merchants and service providers use a [Self-Assessment Questionnaire (SAQ)](https://www.pcisecuritystandards.org/faqs/1215/) to report their own results when the acquirer or payment brand permits self-assessment. Level 4 merchants must comply even when no report is due.
+
+**Exam cue.** By volume alone, a merchant with exactly **1,000,000 online payments** and no other transactions is Level 3. One additional **in-store payment** raises the total to 1,000,001 and moves the merchant to Level 2.
 
 ### Basel II banking framework
 
@@ -178,6 +297,101 @@ A **passive attack** gathers information without interfering, as in eavesdroppin
 
 **Exam cue.** A group replaces a homepage with a political slogan. The motive is **hacktivism**, the method is **defacement** and the affected property is **integrity**.
 
+## 1.5 Investigation types and requirements
+
+**Exam cue.** One incident can trigger several investigations. Identify the **question being asked**. Suppose someone redirects an employee’s salary to another bank account.
+
+| Investigation | Focus | Payroll example |
+|---|---|---|
+| **Administrative** | Internal policy violation | Did the clerk skip the required second approval? |
+| **Criminal** | Suspected crime | Did someone deliberately redirect the payment to steal it? |
+| **Civil** | Dispute between parties seeking a remedy | Can the employer recover its losses from the payroll provider for breach of contract? |
+| **Regulatory** | Compliance with a law or regulation | Did the provider meet the data protection regulator’s requirements for safeguarding bank details? |
+
+The [CISSP exam outline](https://www.isc2.org/certifications/cissp/cissp-certification-exam-outline) also lists **industry standards**. For example, payment card industry rules may require a [forensic investigation](https://www.pcisecuritystandards.org/program_training_and_qualification/pci_forensic_investigator/) after a suspected cardholder data breach.
+
+### Security’s role in an investigation
+
+- **[Preserve and collect evidence](https://csrc.nist.gov/pubs/sp/800/86/final)** — Secure the account change request and audit logs. Protect the originals and verify working copies.
+- **[Chain of custody](https://csrc.nist.gov/glossary/term/chain_of_custody)** — Record who handled each item, when they collected or transferred it, and why.
+- **[Testimonial evidence](https://csrc.nist.gov/glossary/term/digital_forensics)** — Explain what you observed, how you collected the records and what they show.
+
+**Civil case.** If the employer sues the payroll provider, the **[plaintiff](https://www.uscourts.gov/about-federal-courts/types-cases/civil-cases)** (employer) brings the claim. The **[defendant](https://www.almd.uscourts.gov/jurors/commonly-used-terms)** (provider) responds to it. [Both sides preserve relevant evidence](https://www.flmd.uscourts.gov/node/1293), even when it weakens their own case.
+
+## 1.7 Business continuity requirements
+
+**Business continuity (BC)** keeps critical work going during and after a disruption. If the payroll system fails, employees still need to be paid on time.
+
+### Standards, rules and guidance
+
+| Reference | What to remember |
+|---|---|
+| [International Organization for Standardization (ISO) 22301](https://www.iso.org/standard/22301) | International requirements for a **Business Continuity Management System (BCMS)**. |
+| [International Organization for Standardization (ISO) Technical Specification (TS) 22317:2021](https://www.iso.org/standard/79000.html) | Guidance for establishing and maintaining a documented **Business Impact Analysis (BIA)** process. |
+| [Financial Industry Regulatory Authority (FINRA) Rule 4370](https://www.finra.org/rules-guidance/rulebooks/finra-rules/4370) | **FINRA member firms** must maintain a written Business Continuity Plan (BCP), review it annually, update it after material changes and provide emergency contacts. |
+| [National Institute of Standards and Technology (NIST) Special Publication (SP) 800-34, Revision 1](https://csrc.nist.gov/pubs/sp/800/34/r1/upd1/final) | Contingency planning guidance for **U.S. federal information systems**. |
+
+### Seven steps in NIST contingency planning
+
+| [Step](https://nvlpubs.nist.gov/nistpubs/legacy/sp/nistspecialpublication800-34r1.pdf#page=27) | Key decision or action | Payroll example |
+|---|---|---|
+| **1. Develop the policy statement** | Secure management support. Define scope, authority, roles, resources, backup frequency and storage. Schedule training, tests and reviews. | Specify who may activate the plan and authorize emergency payments. |
+| **2. Conduct the Business Impact Analysis (BIA)** | Assess how disruption affects critical processes over time. Identify dependencies, recovery priorities and targets. | Identify the database, approvers and bank connection needed to meet the payment cutoff. |
+| **3. Identify preventive controls** | Reduce outage likelihood or impact. | Patch servers, install fire suppression and use an Uninterruptible Power Supply (UPS) until the generator starts. |
+| **4. Create contingency strategies** | Choose backups, redundancy, alternate suppliers and communication paths based on recovery targets. | Replicate data across regions, keep separate backups and arrange a second bank connection. |
+| **5. Develop the Information System Contingency Plan (ISCP)** | Specify **who acts, when and how**. Include contacts, activation criteria, escalation and recovery procedures. | Notify the team, restore payroll, reconcile payments and resume normal operations. |
+| **6. Conduct Testing, Training and Exercises (TT&E)** | Test recovery, train staff and rehearse the plan. Record gaps and corrective actions in an after-action report. | Simulate a regional outage and check whether payments reach the bank on time. |
+| **7. Maintain the plan** | Review periodically and after significant changes. Update contacts, dependencies and procedures. | Revise and retest the transfer procedure after switching banks. |
+
+Start the BIA early in the **System Development Life Cycle (SDLC)**. Match the plan’s detail to the system’s security requirements and impact level.
+
+**Exam cue.** Start with **policy**. The **BIA** sets priorities and deadlines. The **strategy** selects a recovery method. The **plan** gives step-by-step instructions.
+
+### Business Impact Analysis (BIA)
+
+A BIA estimates **how harm grows as an outage continues**. Business owners use it to prioritize recovery and set limits on downtime and data loss.
+
+#### Three steps in NIST’s system-level BIA
+
+[NIST SP 800-34, Section 3.2](https://nvlpubs.nist.gov/nistpubs/legacy/sp/nistspecialpublication800-34r1.pdf#page=29) breaks the BIA (**step 2** of contingency planning) into three activities.
+
+1. **Identify mission or business processes and assess recovery criticality.** A delay that crosses the bank cutoff could push salaries to the next business day.
+2. **Identify required resources and dependencies.** Payroll needs approved records, authorized staff, the database and a connection to the bank.
+3. **Prioritize system recovery.** Restore the database before the payment application. Defer the reporting dashboard.
+
+#### Seven BIA steps from the course
+
+[ISO/TS 22317:2021](https://www.iso.org/standard/79000.html) guides the organization-wide analysis. The course groups the work into seven steps.
+
+| Step | Payroll example |
+|---|---|
+| **1. Clarify the objectives** | Determine how long payroll can stop before employees miss payday. |
+| **2. Plan the analysis** | Agree on scope, participants, time intervals and criteria for measuring harm. |
+| **3. Prioritize products and services** | Rank salary payments ahead of monthly reporting. |
+| **4. Prioritize supporting activities** | Work backward from the bank cutoff to set deadlines for calculation, approval and submission. |
+| **5. Map resources and dependencies** | Check how quickly the bank connection can be restored and who can approve payments. |
+| **6. Analyze and consolidate results** | The bank connection takes four hours to restore, but payroll must resume in two. |
+| **7. Obtain executive approval** | Present the recovery priorities and targets for approval. Flag the two-hour gap for a decision. |
+
+### Recovery targets
+
+Suppose payroll fails at **10:00**. Use these [recovery measures](https://nvlpubs.nist.gov/nistpubs/legacy/sp/nistspecialpublication800-34r1.pdf#page=31) to judge the response.
+
+| Measure | Question | Example target |
+|---|---|---|
+| **Recovery Point Objective (RPO)** | How much recent data can we lose? | **15 minutes** — recover records through at least **09:45**. |
+| **Recovery Time Objective (RTO)** | How soon must the system be available? | **2 hours** — restore the system by **12:00**. |
+| **Maximum Tolerable Downtime (MTD)** | How long can the business process be interrupted? | **3 hours** — resume payroll by **13:00**, allowing an hour for reconciliation after a noon restoration. |
+
+**Practice check.** Payroll returns at **11:30** with records through **09:30**. The team **meets the RTO** (90 minutes offline) but **misses the RPO** (30 minutes of data lost). Measure the RPO backward from the outage and the RTO forward.
+
+### Which plan applies?
+
+- **Business Continuity Plan (BCP)** — Sustains business processes, such as paying employees through an approved manual procedure.
+- **Continuity of Operations (COOP) Plan** — Sustains mission-essential functions. The impact analysis starts with the **function**.
+- **Disaster Recovery Plan (DRP)** — [NIST SP 800-34, Table 2-2](https://nvlpubs.nist.gov/nistpubs/legacy/sp/nistspecialpublication800-34r1.pdf#page=25) defines the DRP around moving operations to an **alternate site**.
+- **Information System Contingency Plan (ISCP)** — Restores a **specific system** at the original or alternate site. The impact analysis prioritizes its components and dependencies.
+
 ## 1.8 Personnel security policies
 
 *Jason Dion · Section 2 · Lecture 12*
@@ -199,6 +413,46 @@ Dion’s shorthand is **Risk = Threat × Vulnerability**. Use it to identify how
 | [Risk](https://csrc.nist.gov/glossary/term/risk) | What loss could result? | An outage could delay salary payments. |
 
 **Exam cue.** To assess the risk level, consider **likelihood** (how likely a delay is) and **impact** (how much harm it would cause).
+
+### Risk assessment
+
+[National Institute of Standards and Technology (NIST) Special Publication (SP) 800-30, Revision 1](https://csrc.nist.gov/pubs/sp/800/30/r1/final) breaks the **Assess** activity of risk management into four steps.
+
+| Step | What to do |
+|---|---|
+| 1. **Prepare** | Start with the organization’s risk frame. Define the purpose, scope, assumptions, constraints, information sources and assessment method. |
+| 2. **Conduct** | Identify **threat sources and events**, then **vulnerabilities and predisposing conditions**. Estimate the **likelihood** of harm and the **magnitude of impact**. Combine them to determine **risk**. |
+| 3. **Communicate results** | Share prioritized risks and uncertainties with the people who decide how to respond. |
+| 4. **Maintain** | Monitor changes in threats, systems and controls. Update the assessment when those changes affect risk. |
+
+**Payroll example.** A storm (threat source) causes a power outage (event). The payroll server lacks backup power (vulnerability). Its location in a storm-prone region is a **predisposing condition** that makes a payroll delay more likely.
+
+### Risk analysis methods
+
+| Method | How to recognize it | Example |
+|---|---|---|
+| **Qualitative** | Experts use judgment to rank likelihood and impact in categories. | A payroll delay has **high** impact. |
+| **Quantitative** | Estimate losses using measurable values such as cost and frequency. | A web server incident costs **\$15,000** on average. |
+| **Hybrid** | Combine expert ratings with numerical estimates. | Rank risks first, then estimate annual losses for the highest priorities. |
+
+**Delphi technique.** Experts answer questionnaires independently and anonymously. A facilitator shares a summary after each round so participants can revise their estimates and work toward consensus without pressure from senior or outspoken colleagues.
+
+#### Cost–benefit analysis (CBA)
+
+**Asset Value (AV)** is the asset’s monetary worth. **Exposure Factor (EF)** is the share lost in one incident. Use 0.30 for a 30% loss. The web server example gives the loss per incident directly.
+
+| Measure | Calculation or meaning | Before safeguard | After safeguard |
+|---|---|---:|---:|
+| **Single Loss Expectancy (SLE)** | SLE = AV × EF (loss per incident) | \$15,000 | \$15,000 |
+| **Annual Rate of Occurrence (ARO)** | Expected incidents per year (once every four years = 0.25) | 10 | 3 |
+| **Annual Loss Expectancy (ALE)** | ALE = SLE × ARO | \$150,000 | \$45,000 |
+
+The **Annual Cost of Safeguard (ACS)** is \$30,000. **Net annual benefit = (ALE before − ALE after) − ACS**.
+
+- **Annual loss avoided** = \$150,000 − \$45,000 = **\$105,000**.
+- **Net annual benefit** = \$105,000 − \$30,000 = **\$75,000**.
+
+**Exam cue.** The safeguard reduces **frequency**. Each incident still costs \$15,000. The break-even annual cost is **\$105,000**, the full reduction in expected losses.
 
 ### Risk responses
 
@@ -247,6 +501,20 @@ A [Risk Maturity Model (RMM)](https://www.rims.org/resources-and-tools/tools/ris
 | Dion’s maturity heat map | Horizontal axis = **proactivity**, vertical axis = **effectiveness**, color = **average coverage score**. |
 | Typical risk heat map | **Likelihood** and **impact** determine the risk rating shown by color. |
 
+#### Likelihood and impact matrix
+
+Find the **likelihood** row and the **impact** column. The labels are qualitative. Multiplying their 1–5 ratings gives a **semi-quantitative** score for comparing priorities. The colors follow the course example.
+
+| Likelihood ↓ / Impact → | Very low (1) | Low (2) | Moderate (3) | High (4) | Very high (5) |
+|---|:---:|:---:|:---:|:---:|:---:|
+| **Very high (5)** | 🟨 5 | 🟧 10 | 🟧 **15** | 🟥 20 | 🟥 25 |
+| **High (4)** | 🟨 4 | 🟨 8 | 🟧 12 | 🟧 16 | 🟥 20 |
+| **Moderate (3)** | 🟩 3 | 🟨 6 | 🟨 9 | 🟧 12 | 🟧 15 |
+| **Low (2)** | 🟩 2 | 🟨 4 | 🟨 6 | 🟨 8 | 🟧 10 |
+| **Very low (1)** | 🟩 1 | 🟩 2 | 🟩 3 | 🟨 4 | 🟨 5 |
+
+**Exam cue.** Very high likelihood (5) × moderate impact (3) = **15** (orange). Reversing the ratings gives the same score, but the second scenario has more severe consequences.
+
 ### Defense in depth and security controls
 
 [Defense in depth](https://csrc.nist.gov/glossary/term/defense_in_depth) layers physical, technical and administrative controls around an asset. If someone gets past the server room door, access controls still restrict what they can do on the server.
@@ -264,6 +532,280 @@ A [Risk Maturity Model (RMM)](https://www.rims.org/resources-and-tools/tools/ris
 | Administrative | Corrective | A manager reprimands an employee after a policy violation. |
 
 **Exam cue.** Classify the action in the question. A visible guard **deters**. A guard who spots an intruder **detects**. Multi-Factor Authentication (MFA) is usually **preventive**. It also **compensates** when it provides comparable protection in place of a required control that cannot be implemented.
+
+### Control assessments
+
+[**Personally Identifiable Information (PII)**](https://csrc.nist.gov/glossary/term/personally_identifiable_information) can identify someone on its own or in combination with other data.
+
+| Assessment | What it checks | Payroll example |
+|---|---|---|
+| **[Security Control Assessment (SCA)](https://csrc.nist.gov/glossary/term/security_control_assessment)** | Throughout the system life cycle, verify that controls are implemented correctly, work as intended and meet security objectives. | Can a clerk approve their own change to an employee’s bank details? |
+| **[Privacy Threshold Analysis (PTA)](https://www.aphis.usda.gov/privacy/pta-pia-sorn)** | Screen a proposed system, project or process for Personally Identifiable Information (PII). Apply privacy requirements to decide **whether a Privacy Impact Assessment (PIA) is needed**. | Will the new management report link employees’ names to bank account numbers? |
+| **[Privacy Impact Assessment (PIA)](https://csrc.nist.gov/glossary/term/privacy_impact_assessment)** | Assess the **likelihood and severity of harm to individuals** from collecting or processing personal data. Compare safeguards against legal, regulatory and policy requirements. | Could exposing account numbers lead to fraud? Could the report omit them? |
+| **[Privacy Control Assessment](https://csrc.nist.gov/glossary/term/privacy_control_assessment)** | Check whether **controls and procedures work** and protect personal data as required by regulations and organizational policies. | Does the report hide account numbers from managers both on screen and in downloads? |
+
+#### Privacy impact assessment checklist
+
+[NIST SP 800-122, Section 4.2.2](https://csrc.nist.gov/pubs/sp/800/122/final) recommends reviewing privacy risks, including loss of confidentiality, throughout the **System Development Life Cycle (SDLC)**.
+
+- **Collection and purpose** — What will the system collect? Why is each field needed? How will it be used?
+- **Sharing and protection** — Who receives the data, where is it stored and how is it secured?
+- **Decisions** — Which alternatives reduce risk? Record how the assessment changed the system design or the data collected.
+
+**Payroll decision.** Send account numbers to the bank for salary payments. Give managers only the departmental totals they need to review spending.
+
+#### Control evaluation
+
+- **Cost** — For a discretionary control, aim to spend less than the expected benefit and keep the cost proportionate to the asset’s value. Mandatory requirements still apply.
+- **Benefit** — What business problem does the control solve? Independent approval helps prevent salary diversion.
+- **Security** — Does the control consistently reduce risk and meet governance requirements?
+
+#### Security and privacy control assessment process
+
+[NIST SP 800-53A, Revision 5, Figure 7](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53Ar5.pdf#page=30) shows **four activities**. [Figure 8](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53Ar5.pdf#page=47) groups them into **three phases**. Preparation and planning both happen before testing begins.
+
+| Phase and activity | Organization | Assessment team |
+|---|---|---|
+| Pre-assessment · **1. Prepare** | Implement controls from the approved plans. Set objectives, scope and milestones. Assign staff and resources, notify stakeholders and agree on how to communicate. | Confirm contacts and timing. Gather data flow diagrams and sample reports. Review business processes, system architecture, selected controls and relevant standards. |
+| Pre-assessment · **2. Develop the plan** | Involve senior leadership, weigh cost, schedule and performance, then **approve the assessment plan**. | Draft the plan from the security and privacy plans. Document the controls, tailored procedures, tests, evidence and schedule. |
+| Assessment · **3. Conduct** | Review the draft report and provide comments. | Follow the approved plan. Document gaps, threats, vulnerabilities and privacy risks. Recommend fixes in the draft and include the organization’s comments in the **final assessment report**. |
+| Post-assessment · **4. Analyze results** | Evaluate the risk of each finding, choose a response and update the risk assessment, security and privacy plans, and **Plan of Action and Milestones (POA&M)**. | Explain which controls fell short and recommend changes to reduce risk and meet privacy requirements. |
+
+**Exam cue.** The **assessment report** records what the assessor found. The [**Plan of Action and Milestones (POA&M)**](https://pages.nist.gov/OSCAL/learn/concepts/layer/assessment/poam/) tracks the corrective work, who owns it and when it is due. The [**authorization package**](https://csrc.nist.gov/pubs/sp/800/37/r2/final) includes both, along with the updated security and privacy plans and an executive summary.
+
+#### Assessment planning
+
+| Plan element | Question | Payroll example |
+|---|---|---|
+| **Purpose and scope** | What will we assess and why? | Check approvals for bank account changes to prevent salary diversion. |
+| **Personnel** | Who is needed? | An assessor, a payroll clerk and an authorized approver. |
+| **Test criteria** | What counts as a pass or failure? | Pass only if the system blocks self-approval and allows a second authorized person to approve. |
+| **Procedures** | How will we check? | Submit two test changes. Try self-approval on one and independent approval on the other. |
+| **Dependencies** | What must be available first? | A test environment, two test accounts, fictitious records and access to logs. |
+| **Reference material** | Which rules apply? | Payroll policy, the separation of duties standard and applicable privacy regulations. |
+
+#### Conducting the assessment
+
+Follow the approved plan. Obtain approval before expanding the scope. Choose the appropriate [assessment methods from NIST SP 800-53A, Revision 5](https://csrc.nist.gov/pubs/sp/800/53/a/r5/final).
+
+| Method | How to gather evidence | Payroll example |
+|---|---|---|
+| **Examine** | Inspect existing records, policies or settings. | Read a log entry showing that the system blocked self-approval. |
+| **Interview** | Ask personnel how the control works. | Ask the clerk who can approve a change. |
+| **Test** | Exercise the control and compare actual and expected behavior. | Attempt self-approval with a test account and verify that the system blocks it. |
+
+**Document** the expected and actual results for each check, supporting evidence, whether the control passed and any gaps. **Report** findings and business impact to senior management so risk owners can decide how to respond.
+
+#### Privacy remediation and monitoring
+
+**Finding.** The screen shows only departmental totals, but the spreadsheet a manager downloads still contains employee account numbers.
+
+1. **Plan remediation.** Prioritize findings by severity and risk to individuals. Assign each fix an owner, deadline and resources.
+2. **Implement and retest.** Remove account numbers from the spreadsheet. Retest both views as a manager and confirm payroll can still pay employees.
+3. **Monitor and report.** Sample downloads periodically and retest after changes. Report the percentage of files containing prohibited fields and track overdue fixes.
+
+### Risk management frameworks
+
+*Jason Dion · Section 5*
+
+#### National Institute of Standards and Technology (NIST) Risk Management Framework (RMF)
+
+[Special Publication (SP) 800-37, Revision 2](https://csrc.nist.gov/pubs/sp/800/37/r2/final) integrates security and privacy into the system life cycle. **Prepare** sets up the other six steps. Revisit earlier steps as risks change.
+
+| Step | What to do | Payroll example |
+|---|---|---|
+| 1. **Prepare** | Define the risk strategy, assign roles and identify shared control providers. | Name the payroll system owner and the team that manages access. |
+| 2. **Categorize** | Rate and document the impact of losing confidentiality, integrity or availability as low, moderate or high. | If changing bank details could cause serious harm by redirecting salaries, rate the **integrity** impact **moderate**. |
+| 3. **Select** | Choose and tailor controls to the risks. | Require a second person to approve bank changes. |
+| 4. **Implement** | Put the controls in place and document how they work. | Configure the approval workflow and record the settings. |
+| 5. **Assess** | Test whether controls work as intended. | Verify that a clerk cannot approve their own change. |
+| 6. **Authorize** | The **Authorizing Official (AO)** decides whether to accept residual risk and permit operation. | The designated senior official approves or denies the payroll launch. |
+| 7. **Monitor** | Track changes in risks and control effectiveness over time. | Watch for self-approvals, especially after software updates. |
+
+**Exam cue.** [SP 800-39](https://csrc.nist.gov/pubs/sp/800/39/final) describes four activities also discussed in [SP 800-30, Revision 1](https://csrc.nist.gov/pubs/sp/800/30/r1/final). **Frame** sets the context, **Assess** estimates risk, **Respond** addresses it and **Monitor** checks results over time. In the seven-step framework, **Assess** tests controls.
+
+#### NIST Cybersecurity Framework (CSF)
+
+The CSF draws on standards and industry practices to help organizations manage and reduce cybersecurity risk. [Most organizations use it voluntarily](https://www.nist.gov/cyberframework/faqs), although a government or customer can require it.
+
+**Three components**
+
+| Component | What it tells you |
+|---|---|
+| **Core** | Which outcomes matter? Functions group related Categories, which contain specific outcomes called Subcategories. |
+| **Organizational Profiles** | Where are the gaps? Compare the **Current Profile** with the **Target Profile**, which reflects business priorities, requirements and risk tolerance. |
+| **Tiers** | How consistently and rigorously does the organization govern and manage cybersecurity risk? |
+
+**[Four tiers](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.1302.pdf)**
+
+Version 1.1 considers the risk management process, coordination across the organization and participation with external partners.
+
+| Tier | How to recognize it |
+|---|---|
+| **1 · Partial** | Teams react to events case by case. |
+| **2 · Risk Informed** | Management approves practices, but teams apply them unevenly. |
+| **3 · Repeatable** | Formal policies guide consistent practices across the organization. |
+| **4 · Adaptive** | Teams continually adjust practices using lessons learned and emerging threat information. |
+
+**Core functions**
+
+[Version 1.1](https://nvlpubs.nist.gov/nistpubs/cswp/nist.cswp.04162018.pdf) has **five functions** and places governance under **Identify**. [Version 2.0](https://doi.org/10.6028/NIST.CSWP.29) adds **Govern** as a separate function. All six work together.
+
+| Function | Purpose | Payroll example |
+|---|---|---|
+| **Govern** (2.0) | Set strategy, policy, responsibilities and oversight. | Name the payroll owner and require a second person to approve bank changes. |
+| **Identify** | Inventory assets, map data flows and assess risks. | Document how salary files reach the bank. |
+| **Protect** | Control access, secure data, patch devices and train staff. | Limit payroll access. Create and test backups. |
+| **Detect** | Test alerts, monitor logs for unusual activity and assess its impact. | Flag a salary file sent to an unfamiliar destination. |
+| **Respond** | Investigate, contain the incident and coordinate with stakeholders. | Suspend the transfer and notify the bank. |
+| **Recover** | Restore services, verify results and communicate progress. | Restore a clean file, reconcile payments and update employees. |
+
+**Exam cue.** Creating a backup is **Protect**. Restoring from it is **Recover**. The 1.1 slides group plan updates with **Respond** and **Recover**. In 2.0, improving plans after an exercise falls under **Identify → Improvement**. **Respond** and **Recover** cover putting those plans into action.
+
+#### ISO/IEC 27001:2022 and ISO/IEC 27002:2022
+
+[ISO/IEC 27001](https://www.iso.org/standard/27001) sets the requirements for establishing, running, maintaining and continually improving an **Information Security Management System (ISMS)**. Organizations of any size or sector can seek certification for their ISMS. [ISO/IEC 27002](https://www.iso.org/standard/75652.html) explains how to implement information security controls.
+
+Clauses **0–3** introduce the standard, its scope, references and terminology. **Clauses 4–10** contain the mandatory requirements for certification.
+
+| Clause | What the organization does | Payroll example |
+|---|---|---|
+| **4 · Context of the organization** | Identify internal and external issues, interested parties and their requirements. Define the scope. | Include payroll processing and identify what employees and the bank require. |
+| **5 · Leadership** | Top management sets policy, assigns responsibilities and gives people authority to act. | Name the payroll owner and specify who can approve account changes. |
+| **6 · Planning** | Set security objectives, define how to assess and prioritize risks, and plan risk treatment. | To prevent salary diversion, require independent approval for every bank account change. |
+| **7 · Support** | Provide staff, funding, training and awareness. Communicate procedures and keep documents current. | Train approvers and publish the approval procedure. |
+| **8 · Operation** | Perform risk assessments and carry out the treatment plan in daily operations. | Enforce independent approval and log each decision. |
+| **9 · Performance evaluation** | Measure effectiveness, conduct internal audits and hold management reviews. | An audit finds that bulk uploads bypass approval. |
+| **10 · Improvement** | Correct nonconformities, address their causes and verify that corrective actions work. Use feedback and incident lessons to improve. | Fix the bulk upload process and retest it to confirm it blocks unapproved changes. |
+
+**Annex A and the Statement of Applicability (SoA)**
+
+Annex A contains **93 reference controls** across four themes — organizational, people, physical and technological. Under **Clause 6.1.3**, select controls based on risks and obligations, then compare them with Annex A to catch omissions. The [Statement of Applicability](https://committee.iso.org/files/live/sites/jtc1sc27/files/resources/ISO-IECJTC1-SC27-WG1_N3298_Auditing%20Practices%20Note%20-%20SoA.pdf) lists necessary controls, why each is needed, whether it is in place and why any Annex A controls were excluded.
+
+**Exam cue.** The Annex A comparison is mandatory. Which controls apply depends on the organization’s risks and requirements. **Clause 9** finds the gap through evaluation. **Clause 10** addresses its cause and checks the fix.
+
+#### International Organization for Standardization (ISO) 31000:2018
+
+[ISO 31000](https://www.iso.org/standard/31000) gives organizations guidance for managing any type of risk to their objectives.
+
+| Part | What to remember |
+|---|---|
+| **Eight principles · Clause 4** | The goal is to **create and protect value**. Risk management is integrated, structured and comprehensive, customized, inclusive and dynamic. It uses the best available information, considers human and cultural factors and improves continually. |
+| **Framework · Clause 5** | **Leadership and commitment** drive integration, design, implementation, evaluation and improvement. |
+| **Process · Clause 6** | Set the scope, context and criteria. Assess and treat risks. Consult stakeholders, monitor and review risks, and record and report results throughout. |
+
+**Exam cue.** Risk assessment includes **identification** (what could happen), **analysis** (likelihood and consequences) and **evaluation** (compare with criteria). **Treatment** follows when action is needed.
+
+#### Committee of Sponsoring Organizations of the Treadway Commission (COSO)
+
+The [Enterprise Risk Management (ERM) framework](https://www.coso.org/enterprise-risk-management) connects corporate governance, strategy and performance. Its five components work together as leaders translate the organization’s mission into business objectives.
+
+| Component | Practical question |
+|---|---|
+| **Governance and culture** | Who oversees risk and sets expectations for conduct? |
+| **Strategy and objective-setting** | Do the proposed objectives fit the organization’s risk appetite? |
+| **Performance** | Which risks take priority, and how should management respond? |
+| **Review and revision** | What changes or results warrant revising the approach? |
+| **Information, communication and reporting** | Who needs which risk information to make decisions? |
+
+**Exam cue.** [Section 404 of the Sarbanes-Oxley Act (SOX)](https://www.sec.gov/files/rules/final/33-8238.htm) concerns **internal control over financial reporting**. Companies can use COSO’s separate [Internal Control—Integrated Framework](https://www.coso.org/internal-control) for this assessment. Other suitable, recognized frameworks are also permitted.
+
+#### Sherwood Applied Business Security Architecture (SABSA)
+
+[SABSA](https://sabsa.org/sabsa-executive-summary/) is a **business-driven** method for designing security across an enterprise or for a single solution. Architects weigh **risks and opportunities** against business goals. SABSA brings existing security and risk management standards together in one architecture. **Traceability** means you can explain which business objective each security decision supports.
+
+**Life cycle.** Strategy & Planning → Design → Implement → Manage & Measure. Results feed back into the next round of planning.
+
+**Six views of the architecture**
+
+| View | Architecture layer | Focus |
+|---|---|---|
+| Business View | Contextual | Business objectives, assets, risks and constraints |
+| Architect’s View | Conceptual | Security principles, strategies and control objectives |
+| Designer’s View | Logical | Services, rules and information flows independent of technology |
+| Builder’s View | Physical | Technical mechanisms, platforms and network design |
+| Tradesman’s View | Component | Specific products, tools and configuration settings |
+| Manager’s View | Management (Service Management) | Running services, measuring performance and improving operations |
+
+**SABSA matrix**
+
+| Architecture layer | Assets (What) | Motivation (Why) | Process (How) | People (Who) | Location (Where) | Time (When) |
+|---|---|---|---|---|---|---|
+| **Contextual Architecture** | | | | | | |
+| **Conceptual Architecture** | | | | | | |
+| **Logical Architecture** | | | | | | |
+| **Physical Architecture** | | | | | | |
+| **Component Architecture** | | | | | | |
+| **Service Management Architecture** | | | | | | |
+
+**Exam cue.** The **row** sets the perspective and the **column** supplies the question. Take the **Time (When)** column for payroll. At the **Contextual** layer, ask “When must employees receive their pay?” At the **Physical** layer, ask “When must the payroll job run to meet that deadline?”
+
+## 1.10 Threat modeling
+
+### Threat intelligence
+
+[Threat intelligence](https://csrc.nist.gov/pubs/sp/800/150/final) combines external reports with internal evidence to improve **situational awareness** and guide defenses.
+
+- An **Indicator of Compromise (IoC)** is a clue to investigate, such as a domain linked to fraudulent payroll emails.
+- **Tactics, Techniques and Procedures (TTPs)** describe an attacker’s goal, method and specific actions. If fraudsters impersonate employees to redirect pay, verify account changes through a trusted channel.
+
+### When to model threats
+
+[Threat modeling](https://devguide.owasp.org/en/04-design/01-threat-modeling/) identifies what could go wrong and prioritizes safeguards. The **attack surface** includes all the ways someone could access or influence a system.
+
+- **Proactive** — Anticipate threats during design and reduce the attack surface **before deployment**. Limit who can request bank changes and require a second approver.
+- **Reactive** — Update the model **after deployment** in response to new evidence. An incident may reveal that help desk requests also need a second approver.
+
+### Three ways to identify threats
+
+| Focus | Starting question | Payroll example |
+|---|---|---|
+| **Attacker-focused** | Who might cause harm, and what do they want? | A fraudster wants to divert a salary payment. |
+| **Asset-focused** | What is valuable, and what harm could it suffer? | Unauthorized changes threaten the integrity of employees’ bank details. |
+| **System-focused** | Where could the software or process fail? | The portal checks for a second approval, but the help desk workflow skips it. |
+
+### Threat modeling methodologies
+
+#### NIST data-centric system threat modeling
+
+The [National Institute of Standards and Technology (NIST) draft Special Publication 800-154](https://csrc.nist.gov/pubs/sp/800/154/ipd) follows **specific data** through a system.
+
+1. **Identify and characterize the system and data.** Trace employee bank details from the payroll portal to the payment file.
+2. **Select attack vectors.** Choose plausible ways the data could be compromised, such as a fraudulent change request through the help desk.
+3. **Characterize security controls.** Map each vector to safeguards such as identity verification and independent approval.
+4. **Analyze the model.** Identify gaps and remaining risk. Does the help desk enforce the same approvals as the portal?
+
+#### Process for Attack Simulation and Threat Analysis (PASTA)
+
+[PASTA](https://versprite.com/resources/blog/what-is-pasta-threat-modeling/) links **business objectives** to technical threats and business consequences in **seven stages**.
+
+| Stage | Payroll example |
+|---|---|
+| 1. **Define objectives** | Pay the right employee on time. |
+| 2. **Define technical scope** | Include the portal, help desk system and payment service. |
+| 3. **Application decomposition** | Trace the data flow from request to approval and mark trust boundaries. |
+| 4. **Threat analysis** | A fraudster could impersonate an employee to redirect pay. |
+| 5. **Vulnerability and weakness analysis** | A help desk request can proceed without independent approval. |
+| 6. **Attack modeling and simulation** | Walk through a fictitious request to see whether the controls would stop it. |
+| 7. **Risk analysis and management** | Weigh likelihood and financial harm, prioritize fixes and assign an owner. |
+
+#### OCTAVE Allegro
+
+[Operationally Critical Threat, Asset, and Vulnerability Evaluation (OCTAVE) Allegro](https://www.sei.cmu.edu/library/introducing-octave-allegro-improving-the-information-security-risk-assessment-process/) assesses risk to **information assets** in **four phases and eight steps**.
+
+| Phase | Steps |
+|---|---|
+| 1. **Establish drivers** | **1**. Define how to rate harm, such as financial loss or missed paydays. |
+| 2. **Profile assets** | **2**. Describe the data and its protection needs. **3**. Identify the people, systems and physical records that hold it (its **containers**). |
+| 3. **Identify threats** | **4**. Flag a concern, such as unchecked changes. **5**. Describe a scenario in which a false request redirects pay. |
+| 4. **Identify and mitigate risks** | **6**. Identify the risk of missed pay. **7**. Rate it using the criteria from step 1. **8**. Choose a response, such as independent approval. |
+
+#### Other methods
+
+| Method | Exam cue |
+|---|---|
+| [**Trike**](https://trike.sourceforge.net/home.shtml) | Open-source, risk-based method. Map **who may do what to each asset**. |
+| [**Visual, Agile, and Simple Threat (VAST) modeling**](https://sei.cmu.edu/blog/threat-modeling-12-available-methods/) | Supports **Agile development** at scale with separate application and operational threat models. |
 
 ## 1.11 Supply Chain Risk Management (SCRM)
 
