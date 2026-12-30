@@ -275,247 +275,313 @@ The National Institute of Standards and Technology (NIST) publishes Special Publ
 
 ## 1.4 Laws, regulations and industry standards
 
-*Jason Dion · Section 3 · Laws, compliance, intellectual property, export controls and cybercrime*
+*Jason Dion · Section 3 · Lectures 16–20*
 
 ### Determining compliance requirements
 
-**Exam focus (Dion).** Identify the applicable legal, regulatory, contractual and industry requirements, implement the appropriate level of protection, and demonstrate compliance.
+**CISSP exam focus (Dion).** Know which requirements apply, how to provide the required protection, and how to prove compliance. Requirements may come from a law, regulation, contract or industry standard.
 
-| Step | What to do |
+| Step | Security responsibility |
 |---|---|
-| Identify obligations | Determine the industry, data type, jurisdiction and contractual requirements. For international contracts, consider all relevant jurisdictions. |
-| Apply safeguards | Translate the obligations into security controls and business processes. |
-| Demonstrate compliance | Maintain evidence such as security policies, plans, procedures, assessments, audit records and other artifacts. |
+| **1. Identify obligations** | Identify the industry, data type, applicable laws, regulations, standards and contractual terms. Consider all relevant jurisdictions for international contracts. |
+| **2. Apply safeguards** | Translate the obligations into appropriate security controls and business processes. |
+| **3. Demonstrate compliance** | Maintain evidence: security policies, plans, procedures, assessments and audit records. |
 
-**Legal implications.** Noncompliance may lead to contractual consequences, administrative or civil penalties, or criminal prosecution where the conduct violates criminal law.
+**Noncompliance:** Contractual consequences, administrative or civil penalties (fines, lawsuits), or criminal penalties (including imprisonment) when criminal law is violated.
+
+**Exam cue.** Implementing a control is not enough; the organization must be able to demonstrate compliance.
 
 ### Key laws and regulations
 
-**Exam focus (Dion).** Recognize the purpose, industry and information protected by each law. Pay particular attention to privacy requirements, the Payment Card Industry Data Security Standard (PCI DSS) and the General Data Protection Regulation (GDPR).
+**CISSP exam focus (Dion).** Recognize each law by its purpose, affected industry and protected information. Give particular attention to privacy, payment card security and the General Data Protection Regulation (GDPR).
 
-| United States law | What to remember |
+#### Privacy and healthcare
+
+| U.S. law | Unique purpose / exam cue |
 |---|---|
-| [Federal Trade Commission Act (FTC Act)](https://www.ftc.gov/legal-library/browse/statutes/federal-trade-commission-act) | **Unfair or deceptive practices**, including false promises about protection of Personally Identifiable Information (PII). |
-| [Gramm-Leach-Bliley Act of 1999 (GLBA)](https://www.ftc.gov/business-guidance/resources/how-comply-privacy-consumer-financial-information-rule-gramm-leach-bliley-act) | Financial institutions protect **customer financial data**. Provide privacy notices and an **opt-out** before certain sharing with nonaffiliated third parties, subject to exceptions. |
-| [Privacy Act of 1974](https://www.justice.gov/opcl/privacy-act-1974) | Limits how **federal agencies** disclose personal records. Individuals can request access and corrections. |
-| [Electronic Communications Privacy Act (ECPA)](https://bja.ojp.gov/program/it/privacy-civil-liberties/authorities/statutes/1285) | Restricts **interception** and access to **stored electronic communications**, including telephone calls and email, subject to statutory exceptions. |
-| [Health Insurance Portability and Accountability Act (HIPAA)](https://www.hhs.gov/hipaa/for-professionals/security/laws-regulations/index.html) | The Privacy Rule covers **Protected Health Information (PHI)** in any form. The Security Rule covers **electronic PHI**. |
-| [Health Information Technology for Economic and Clinical Health Act (HITECH)](https://www.hhs.gov/hipaa/for-professionals/privacy/guidance/business-associates/factsheet/index.html) | Makes **business associates** directly liable for certain HIPAA duties, including breach notification. |
-| [Genetic Information Nondiscrimination Act (GINA)](https://www.genome.gov/about-genomics/policy-issues/Genetic-Discrimination) | Prohibits genetic discrimination in **employment and health insurance**. |
-| [Sarbanes-Oxley Act (SOX)](https://www.sec.gov/newsroom/press-releases/2003-66-sec-implements-internal-control-provisions-sarbanes-oxley-act-adopts-investment-company-rd-safe) | Protects investors through **internal controls over financial reporting** at public companies. |
-| [Computer Fraud and Abuse Act of 1986 (CFAA)](https://www.justice.gov/jm/jm-9-48000-computer-fraud) | Covers obtaining information **without or beyond authorized access**, computer fraud and damage to protected computers. |
-| [Economic Espionage Act of 1996 (EEA)](https://www.justice.gov/archives/jm/criminal-resource-manual-1122-introduction-economic-espionage-act) | Criminalizes **trade secret theft** for commercial gain or to benefit a foreign government. |
-| [National Information Infrastructure Protection Act of 1996 (NIIPA)](https://www.govinfo.gov/content/pkg/PLAW-104publ294/pdf/PLAW-104publ294.pdf#page=5) | **Expanded the CFAA** to cover computers used in interstate or foreign commerce or communication. |
-| [USA PATRIOT Act of 2001](https://www.govinfo.gov/content/pkg/PLAW-107publ56/pdf/PLAW-107publ56.pdf#page=2) — Uniting and Strengthening America by Providing Appropriate Tools Required to Intercept and Obstruct Terrorism | Expanded **surveillance and information sharing** for counterterrorism investigations. |
-| [Computer Security Act of 1987 (CSA)](https://www.govinfo.gov/content/pkg/STATUTE-101/pdf/STATUTE-101-Pg1724.pdf) | Required **security plans** for federal systems handling sensitive information and **security training** for personnel. |
-| [Federal Information Security **Management** Act of 2002 (FISMA)](https://csrc.nist.gov/topics/laws-and-regulations/laws/FISMA) | Required each federal agency to establish a **risk-based security program**, including systems operated on its behalf by contractors. |
-| [Federal Information Security **Modernization** Act of 2014 (FISMA)](https://csrc.nist.gov/Projects/risk-management/fisma-background) | Updated the 2002 law to emphasize **continuous monitoring** and **incident reporting**. The [Department of Homeland Security (DHS)](https://www.govinfo.gov/content/pkg/CRPT-117srpt1/pdf/CRPT-117srpt1.pdf#page=98) has operational implementation responsibilities for federal civilian cybersecurity. |
+|  [Federal Trade Commission Act (FTC Act)](https://www.ftc.gov/legal-library/browse/statutes/federal-trade-commission-act) | **Unfair or deceptive practices.** For example, misleading promises about protection of Personally Identifiable Information (PII). |
+|  [Privacy Act of 1974](https://www.justice.gov/opcl/privacy-act-1974) | **Federal agency personal records.** Restricts disclosure; permits individuals to request access and corrections. |
+|  [Electronic Communications Privacy Act (ECPA)](https://bja.ojp.gov/program/it/privacy-civil-liberties/authorities/statutes/1285) | **Electronic communications.** Restricts interception and access to stored communications, including calls and email, subject to exceptions. |
+|  [Health Insurance Portability and Accountability Act (HIPAA)](https://www.hhs.gov/hipaa/for-professionals/security/laws-regulations/index.html) | **Protected Health Information (PHI).** Privacy Rule: PHI in any form. Security Rule: electronic PHI. |
+|  [Health Information Technology for Economic and Clinical Health Act (HITECH)](https://www.hhs.gov/hipaa/for-professionals/privacy/guidance/business-associates/factsheet/index.html) | **HIPAA business associates.** Direct liability for certain duties, including breach notification. |
+|  [Genetic Information Nondiscrimination Act (GINA)](https://www.genome.gov/about-genomics/policy-issues/Genetic-Discrimination) | **Genetic information.** Prohibits genetic discrimination in employment and health insurance. |
 
-### Payment Card Industry Data Security Standard (PCI DSS)
+#### Finance and financial reporting
 
-**Industry standard** for protecting payment card data. Card brands and acquiring banks usually require compliance through contracts. A law can also require it, as [Nevada law §603A.215](https://www.leg.state.nv.us/Division/Legal/LawLibrary/NRs/NRS-603A.html#NRS603ASec215) does for covered card transactions.
-
-#### Account data and scope
-
-| Account data | What it includes | Merchant storage after authorization |
-|---|---|---|
-| **Cardholder Data (CHD)** | The full **Primary Account Number (PAN)**, alone or with the cardholder’s name, expiration date or service code. | Retain only what business or legal obligations require, for as long as necessary. [Make the stored card number unreadable](https://www.pcisecuritystandards.org/faqs/1222/). |
-| **Sensitive Authentication Data (SAD)** | Full magnetic-stripe track data or its chip equivalent, a card verification code such as the **Card Verification Value (CVV)**, and a **Personal Identification Number (PIN)** or PIN block. | [Do not retain it after authorization](https://www.pcisecuritystandards.org/faqs/1533/), **even if encrypted** or stored separately from the card number. |
-
-The [Cardholder Data Environment (CDE)](https://www.pcisecuritystandards.org/glossary/) includes the people, processes and systems that **store, process or transmit** either type of account data. It also includes systems with **unrestricted connectivity** to those systems.
-
-[PCI DSS scope](https://www.pcisecuritystandards.org/standards/PCI-DSS/) also covers people, processes and systems that can **affect the security of the CDE**. For example, an identity server that authenticates payment administrators is in scope even if it never handles card data.
-
-#### Six goals and 12 requirements
-
-**CISSP exam focus (Dion).** Be familiar with the purpose of the 12 requirements and recognize them in scenarios. Verbatim memorization is unnecessary. The older firewall and default-password wording maps to current requirements 1 and 2.
-
-| Goal | [Requirements](https://www.pcisecuritystandards.org/wp-content/uploads/2022/09/1.3-PCI-DSS-v4.0-Highlights_APPROVED_5.26.pdf#page=6) |
+| U.S. law | Unique purpose / exam cue |
 |---|---|
-| Secure networks and systems | **1**. Install and maintain network security controls. **2**. Harden all system components, including changing default passwords. |
-| Protect account data | **3**. Protect stored account data. **4**. Use strong cryptography for cardholder data in transit over open, public networks. |
-| Manage vulnerabilities | **5**. Protect systems and networks against malware. **6**. Develop and maintain secure systems and software. |
-| Control access | **7**. Limit access to systems and cardholder data by business need-to-know. **8**. Identify and authenticate users. **9**. Restrict physical access to cardholder data. |
-| Monitor and test | **10**. Log and monitor all access to systems and cardholder data. **11**. Regularly test the security of systems and networks. |
-| Maintain a security policy | **12**. Support information security with organization-wide policies and programs. |
+|  [Gramm-Leach-Bliley Act of 1999 (GLBA)](https://www.ftc.gov/business-guidance/resources/how-comply-privacy-consumer-financial-information-rule-gramm-leach-bliley-act) | **Customer financial information.** Protect it, provide privacy notices and allow an opt-out before certain sharing with nonaffiliated third parties, subject to exceptions. |
+|  [Sarbanes-Oxley Act (SOX)](https://www.sec.gov/newsroom/press-releases/2003-66-sec-implements-internal-control-provisions-sarbanes-oxley-act-adopts-investment-company-rd-safe) | **Financial reporting integrity.** Protects investors through internal controls over financial reporting at public companies. |
 
-#### Requirement 1 — Network Security Controls (NSCs)
+#### Cybercrime, trade secrets and national security
 
-- **1.1** Document procedures, assign responsibilities and ensure staff understand them.
-- **1.2** Configure and maintain controls such as firewalls. Review their rules regularly.
-- **1.3** Allow only necessary traffic into and out of the CDE.
-- **1.4** Control connections between trusted and untrusted networks.
-- **1.5** Protect devices that can connect to both the CDE and untrusted networks, such as an administrator’s laptop that also uses public Wi-Fi.
+| U.S. law | Unique purpose / exam cue |
+|---|---|
+|  [Computer Fraud and Abuse Act of 1986 (CFAA)](https://www.justice.gov/jm/jm-9-48000-computer-fraud) | **Computer crime.** Obtaining information without authorization or by exceeding authorized access, computer fraud and damage to protected computers. |
+|  [National Information Infrastructure Protection Act of 1996 (NIIPA)](https://www.govinfo.gov/content/pkg/PLAW-104publ294/pdf/PLAW-104publ294.pdf#page=5) | **Expanded the CFAA.** Covers computers used in interstate or foreign commerce or communication. |
+|  [Economic Espionage Act of 1996 (EEA)](https://www.justice.gov/archives/jm/criminal-resource-manual-1122-introduction-economic-espionage-act) | **Trade secret theft.** Criminalizes theft for commercial gain or to benefit a foreign government. |
+|  [USA PATRIOT Act of 2001](https://www.govinfo.gov/content/pkg/PLAW-107publ56/pdf/PLAW-107publ56.pdf#page=2) — Uniting and Strengthening America by Providing Appropriate Tools Required to Intercept and Obstruct Terrorism | **Counterterrorism.** Expanded surveillance and information sharing for investigations. |
 
-**Exam cue.** A **service code** belongs to cardholder data. A **card verification code** belongs to sensitive authentication data. A merchant cannot save the verification code for repeat purchases.
+#### U.S. federal information security
 
-#### Ongoing compliance
-
-The [PCI DSS Quick Reference Guide](https://www.pcisecuritystandards.org/document_library/) groups ongoing compliance into four steps.
-
-1. **Assess** — Locate payment data, inventory systems and processes, identify vulnerabilities, update controls and complete the formal assessment.
-2. **Remediate** — Fix vulnerabilities, close control gaps, securely remove unnecessary stored data and correct unsafe processes.
-3. **Report** — Document findings and fixes. Submit the required evidence to the acquiring bank or payment brand.
-4. **Monitor and maintain** — Check that controls keep working during daily operations and after changes.
-
-#### Assessment methods
-
-| Method | Evidence | Payment terminal example |
-|---|---|---|
-| **Examine** | Documents, screenshots, settings or logs | Read the terminal inspection log. |
-| **Observe** | People, systems or controls in action | Watch a cashier check a terminal for tampering. |
-| **Interview** | Staff knowledge | Ask the cashier how to report a broken seal. |
-
-**Exam cue.** [PCI DSS](https://www.pcisecuritystandards.org/documents/PCI-DSS-v4-0-SAQ-D-Merchant.pdf#page=5) uses **examine, observe and interview**. [NIST Special Publication 800-53A](https://csrc.nist.gov/pubs/sp/800/53/a/r5/final) uses **examine, interview and test**. Testing compares actual and expected behavior.
-
-#### Merchant levels and validation
-
-Under [Mastercard’s rules](https://www.mastercard.com/content/mccom/global/en/business/cybersecurity-fraud-prevention/site-data-protection-pci.html), combine Mastercard and Maestro transactions over the past **52 weeks**. Apply the first matching level. Visa criteria or a Mastercard risk decision can also determine the level.
-
-| Merchant level | Transaction volume | Typical annual validation |
-|---|---|---|
-| **1** | More than **6,000,000** across all channels | Standardized Report on Compliance (ROC), typically prepared by a Qualified Security Assessor (QSA). |
-| **2** | **1,000,001–6,000,000** across all channels | Self-Assessment Questionnaire (SAQ). Some forms require assessor validation. |
-| **3** | **20,001–1,000,000** **e-commerce** transactions | Self-Assessment Questionnaire (SAQ). |
-| **4** | All remaining merchants | Self-Assessment Questionnaire (SAQ) if validation is required. |
-
-Eligible merchants and service providers use a [Self-Assessment Questionnaire (SAQ)](https://www.pcisecuritystandards.org/faqs/1215/) to report their own results when the acquirer or payment brand permits self-assessment. Level 4 merchants must comply even when no report is due.
-
-**Exam cue.** By volume alone, a merchant with exactly **1,000,000 online payments** and no other transactions is Level 3. One additional **in-store payment** raises the total to 1,000,001 and moves the merchant to Level 2.
-
-### Basel II banking framework
-
-[Basel II](https://www.bis.org/committees/bcbs/history) linked bank capital to credit, market and **operational risk**. Its three pillars are **minimum capital requirements**, **supervisory review** and **market discipline** through disclosure.
-
-**Exam cue.** A bank loses money when its payment system fails. That loss is **operational risk**. A question about protecting card data points to **PCI DSS**.
+| U.S. law | Unique purpose / exam cue |
+|---|---|
+|  [Computer Security Act of 1987 (CSA)](https://www.govinfo.gov/content/pkg/STATUTE-101/pdf/STATUTE-101-Pg1724.pdf) | **Security planning and training.** Required security plans for federal systems handling sensitive information and security training for personnel. |
+|  [Federal Information Security **Management** Act of 2002 (FISMA)](https://csrc.nist.gov/topics/laws-and-regulations/laws/FISMA) | **Risk-based security program.** Each federal agency establishes a program, including systems operated on its behalf by contractors. |
+|  [Federal Information Security **Modernization** Act of 2014 (FISMA)](https://csrc.nist.gov/Projects/risk-management/fisma-background) | **Updated FISMA 2002.** Emphasizes continuous monitoring and incident reporting. The [Department of Homeland Security (DHS)](https://www.govinfo.gov/content/pkg/CRPT-117srpt1/pdf/CRPT-117srpt1.pdf#page=98) has operational implementation responsibilities for civilian federal cybersecurity. |
 
 ### Personal Information Protection and Electronic Documents Act (PIPEDA)
 
-[Canada’s federal private-sector privacy law](https://www.priv.gc.ca/en/privacy-topics/privacy-laws-in-canada/the-personal-information-protection-and-electronic-documents-act-pipeda/pipeda_brief/) generally requires **meaningful consent** to collect, use or disclose personal information in commercial activities. For activities within one province, a **substantially similar** provincial law may apply instead.
+[Canadian federal private-sector privacy law](https://www.priv.gc.ca/en/privacy-topics/privacy-laws-in-canada/the-personal-information-protection-and-electronic-documents-act-pipeda/pipeda_brief/) — generally requires **meaningful consent** to collect, use or disclose personal information in commercial activities. A substantially similar provincial law may apply instead for activities within that province.
 
 ### General Data Protection Regulation (GDPR)
 
-Adopted in 2016 and applicable since **25 May 2018**.
+European Union (EU) privacy regulation. Adopted in 2016; applicable since **25 May 2018**.
 
-- **[Scope](https://commission.europa.eu/law/law-topic/data-protection/data-protection-explained_en)** — Covers processing linked to a European Union (EU) establishment. It can also cover organizations abroad that offer goods or services to people in the EU or monitor their behavior there.
-- **Data subject** — The individual the data describes.
-- **Controller** — Decides **why and how** to process data, as an employer does for payroll.
-- **Processor** — Acts **on the controller’s instructions**, as a payroll provider does for the employer.
+**CISSP exam focus (Dion).** Understand the controller/processor distinction and individual rights.
 
-**CISSP exam focus (Dion).** Be familiar with the controller and processor roles and the data subject's rights.
+#### Scope and roles
 
-| [Data subject right](https://commission.europa.eu/law/law-topic/data-protection/information-individuals_en) | What to remember |
+| Concept | What to remember |
 |---|---|
-| **Be informed** | Receive information about how and why personal data is processed. |
+| **[Jurisdiction](https://commission.europa.eu/law/law-topic/data-protection/data-protection-explained_en)** | Processing linked to an EU establishment. May also apply to organizations outside the EU that offer goods/services to people in the EU or monitor their behavior there. |
+| **Data subject** | Individual whose personal data is processed. |
+| **Controller** | Determines **why and how** to process the data (e.g., employer deciding payroll processing). |
+| **Processor** | Processes the data **on the controller’s instructions** (e.g., outsourced payroll provider). |
+
+#### Data subject rights
+
+| [Right](https://commission.europa.eu/law/law-topic/data-protection/information-individuals_en) | Meaning |
+|---|---|
+| **Be informed** | Know how and why personal data is processed. |
 | **Access** | Obtain information about and a copy of personal data. |
-| **Rectification** | Correct inaccurate or incomplete personal data. |
-| **Erasure (right to be forgotten)** | Request deletion when the legal conditions are met. |
+| **Rectification** | Correct inaccurate or incomplete data. |
+| **Erasure (right to be forgotten)** | Request deletion when legal conditions are met. |
 | **Restriction** | Limit processing under specified conditions. |
 | **Portability** | Receive eligible data in a reusable format and transfer it to another controller. |
 | **Objection** | Object to specified processing, including direct marketing. |
 | **Automated decisions** | Safeguards against certain decisions made solely by automated processing. |
 
-**Exam cue.** A legal duty to retain payroll records can override a request for erasure. The [rights have conditions and exceptions](https://eur-lex.europa.eu/eli/reg/2016/679). GDPR expanded EU privacy protection. The EU-US Privacy Shield was a separate transfer mechanism, invalidated in 2020 ([EU Commission](https://commission.europa.eu/law/law-topic/data-protection/international-dimension-data-protection/eu-us-data-transfers_en)).
+**Exam cue.** The right to erasure is not absolute. A legal duty to retain payroll records can override it. [GDPR rights have conditions and exceptions](https://eur-lex.europa.eu/eli/reg/2016/679).
+
+**Do not confuse:** GDPR is the EU privacy regulation; the EU-US Privacy Shield was a separate transfer mechanism, invalidated in 2020 ([EU Commission](https://commission.europa.eu/law/law-topic/data-protection/international-dimension-data-protection/eu-us-data-transfers_en)).
+
+### Payment Card Industry Data Security Standard (PCI DSS)
+
+**Purpose:** Protect payment card data. PCI DSS is an **industry standard**, generally enforced through acquiring-bank or card-brand contracts. Some laws also require compliance, e.g., [Nevada law §603A.215](https://www.leg.state.nv.us/Division/Legal/LawLibrary/NRs/NRS-603A.html#NRS603ASec215).
+
+**CISSP exam focus (Dion).** Know the purpose of the 12 requirements and recognize them in scenarios; exact wording is unnecessary. Older firewall/default-password wording maps to current requirements 1 and 2.
+
+#### Account data and scope
+
+| Account data | Includes | Merchant storage after authorization |
+|---|---|---|
+| **Cardholder Data (CHD)** | Full **Primary Account Number (PAN)**, alone or with name, expiration date or service code. | Retain only what business/legal obligations require, for as long as needed. [Stored PAN must be unreadable](https://www.pcisecuritystandards.org/faqs/1222/). |
+| **Sensitive Authentication Data (SAD)** | Full magnetic-stripe track data or chip equivalent, card verification code (e.g., **Card Verification Value (CVV)**), and **Personal Identification Number (PIN)** or PIN block. | [Do not retain after authorization](https://www.pcisecuritystandards.org/faqs/1533/) — **even if encrypted** or stored separately from the PAN. |
+
+**[Cardholder Data Environment (CDE)](https://www.pcisecuritystandards.org/glossary/)** — People, processes and systems that **store, process or transmit** CHD/SAD, plus systems with unrestricted connectivity to them.
+
+**[PCI DSS scope](https://www.pcisecuritystandards.org/standards/PCI-DSS/)** — The CDE **and** people, processes and systems that can affect its security. Example: an identity server authenticating payment administrators is in scope even if it never handles card data.
+
+**Exam trap.** Service code = CHD; card verification code = SAD. A merchant cannot save the verification code for repeat purchases.
+
+#### Six goals and 12 requirements
+
+| Goal | # | [Requirement / purpose](https://www.pcisecuritystandards.org/wp-content/uploads/2022/09/1.3-PCI-DSS-v4.0-Highlights_APPROVED_5.26.pdf#page=6) |
+|---|---:|---|
+| Secure networks and systems | **1** | Install and maintain network security controls (e.g., firewalls). |
+| | **2** | Harden system components, including changing default passwords. |
+| Protect account data | **3** | Protect stored account data. |
+| | **4** | Protect cardholder data in transit over open, public networks using strong cryptography. |
+| Manage vulnerabilities | **5** | Protect systems and networks against malware. |
+| | **6** | Develop and maintain secure systems and software. |
+| Control access | **7** | Restrict access by business need-to-know. |
+| | **8** | Identify and authenticate users. |
+| | **9** | Restrict physical access to cardholder data. |
+| Monitor and test | **10** | Log and monitor access to systems and cardholder data. |
+| | **11** | Regularly test security of systems and networks. |
+| Maintain a security policy | **12** | Support information security with organization-wide policies and programs. |
+
+#### Ongoing compliance
+
+The [PCI DSS Quick Reference Guide](https://www.pcisecuritystandards.org/document_library/) describes a continuous cycle:
+
+1. **Assess** — Locate payment data, inventory systems and processes, identify vulnerabilities, update controls and complete assessment.
+2. **Remediate** — Fix control gaps, remove unnecessary stored data securely and correct unsafe processes.
+3. **Report** — Document findings and fixes; submit required evidence to the acquiring bank or payment brand.
+4. **Monitor and maintain** — Keep controls effective during daily operations and after changes.
+
+#### Assessment methods
+
+| Method | How to verify | Payment terminal example |
+|---|---|---|
+| **Examine** | Review documents, settings, screenshots or logs. | Read the inspection log. |
+| **Observe** | Watch people, systems or controls in action. | Watch the cashier check for tampering. |
+| **Interview** | Ask staff to explain the process. | Ask how to report a broken seal. |
+
+**Exam trap.** [PCI DSS](https://www.pcisecuritystandards.org/documents/PCI-DSS-v4-0-SAQ-D-Merchant.pdf#page=5) uses **examine, observe and interview**. [National Institute of Standards and Technology (NIST) Special Publication (SP) 800-53A](https://csrc.nist.gov/pubs/sp/800/53/a/r5/final) uses **examine, interview and test**. Testing compares actual and expected behavior.
+
+#### PCI DSS reference details
+
+The following details expand the core exam concepts above.
+
+##### Requirement 1 — Network Security Controls (NSCs)
+
+| Sub-requirement | Focus |
+|---|---|
+| **1.1** | Document procedures, assign responsibilities and communicate them to staff. |
+| **1.2** | Configure and maintain controls such as firewalls; review their rules regularly. |
+| **1.3** | Permit only necessary traffic into and out of the CDE. |
+| **1.4** | Control connections between trusted and untrusted networks. |
+| **1.5** | Protect devices connecting to both the CDE and untrusted networks (e.g., an administrator’s laptop using public Wi-Fi). |
+
+##### Merchant levels and validation
+
+Under [Mastercard’s rules](https://www.mastercard.com/content/mccom/global/en/business/cybersecurity-fraud-prevention/site-data-protection-pci.html), count Mastercard and Maestro transactions over the past **52 weeks**; apply the first matching level. Visa criteria or Mastercard risk decisions can also determine the level.
+
+| Level | Transaction volume | Typical annual validation |
+|---|---|---|
+| **1** | Over **6,000,000** across all channels | Report on Compliance (ROC), typically prepared by a Qualified Security Assessor (QSA). |
+| **2** | **1,000,001–6,000,000** across all channels | Self-Assessment Questionnaire (SAQ); some forms require assessor validation. |
+| **3** | **20,001–1,000,000** e-commerce transactions | Self-Assessment Questionnaire (SAQ). |
+| **4** | All remaining merchants | Self-Assessment Questionnaire (SAQ) if validation is required. |
+
+A [Self-Assessment Questionnaire (SAQ)](https://www.pcisecuritystandards.org/faqs/1215/) allows eligible merchants and service providers to report their own results when permitted by the acquirer or payment brand. Level 4 merchants still need to comply even when no report is due.
+
+**Example.** Exactly 1,000,000 online payments and no other transactions = Level 3 by volume. One additional in-store payment = Level 2 (1,000,001 total).
+
+### Basel II banking framework
+
+[Basel II](https://www.bis.org/committees/bcbs/history) links bank capital to credit, market and **operational risk**.
+
+| Pillar | Purpose |
+|---|---|
+| **1. Minimum capital requirements** | Hold capital against relevant risks. |
+| **2. Supervisory review** | Regulatory oversight of risk and capital. |
+| **3. Market discipline** | Disclosure to promote transparency. |
+
+**Exam cue.** Bank losses caused by a payment-system failure = **operational risk**. Protecting payment card data = **PCI DSS**.
 
 ### Intellectual property (IP) and licensing
 
-**Exam focus (Dion).** Identify what each protection method covers, understand licensing and its security implications, and recognize international IP protection. Use due care and due diligence to safeguard confidential intellectual property, including trade secrets.
+**CISSP exam focus (Dion).** Distinguish what each protection method covers, understand licensing and its security implications, and recognize international IP protection. Practice due care and due diligence when safeguarding confidential IP.
 
-| Concept | What to remember | Example in a video app |
+| Protection | Unique purpose | Video app example |
 |---|---|---|
-| [Patent](https://www.wipo.int/en/web/patents/faq_patents) | **Invention.** The owner discloses it and can exclude others from using it for a limited time. | A new video compression technique, if patentable. |
-| [Trademark](https://www.uspto.gov/trademarks/basics/what-trademark) | **Brand.** Identifies the source of goods or services. A service mark specifically identifies services. | The app’s distinctive name, logo or slogan. |
-| [Copyright](https://www.copyright.gov/register/tx-programs.html) | **Original expression.** Protects how an author expresses an idea. | Source code, tutorials and blog articles. |
-| [Trade secret](https://www.wipo.int/en/web/trade-secrets/tradesecrets_faqs) | **Confidential know-how.** Secrecy gives it value. The owner takes reasonable steps to keep it secret, such as access restrictions and confidentiality agreements. An invention may be protected as a trade secret before patent disclosure. | A recommendation formula that only authorized staff can access. |
-| [License](https://www.wipo.int/en/web/business/assignment-licensing) | **Permission.** The owner sets terms of use and retains ownership. | A customer may install the app on five devices. |
+| [Patent](https://www.wipo.int/en/web/patents/faq_patents) | **Invention.** Disclosure in exchange for the right to exclude others for a limited time. | Patentable video compression technique. |
+| [Trademark](https://www.uspto.gov/trademarks/basics/what-trademark) | **Brand identity.** Identifies the source of goods or services; a service mark identifies services. | App name, logo or slogan. |
+| [Copyright](https://www.copyright.gov/register/tx-programs.html) | **Original expression**, not the underlying idea. | Source code, tutorials, blog articles. |
+| [Trade secret](https://www.wipo.int/en/web/trade-secrets/tradesecrets_faqs) | **Confidential know-how** with value because it is secret. Requires reasonable measures to maintain secrecy. | Restricted recommendation formula. |
+| [License](https://www.wipo.int/en/web/business/assignment-licensing) | **Permission to use**, subject to terms; ownership stays with the owner. | Install the app on five devices. |
 
-**Exam cue.** A competitor writes its own code for the same compression method. **Copyright** protects the original code. A valid **patent** on the method could still apply. [Patent eligibility](https://www.wipo.int/web-publications/wipo-guide-to-trade-secrets-and-innovation/en/part-vii-trade-secrets-and-digital-objects.html) depends on the invention and jurisdiction.
+**Exam distinctions:**
+- Copyright protects the original source code; a valid patent may protect the method even if a competitor writes independent code. [Patent eligibility](https://www.wipo.int/web-publications/wipo-guide-to-trade-secrets-and-innovation/en/part-vii-trade-secrets-and-digital-objects.html) depends on the invention and jurisdiction.
+- Trade secrets can protect an invention before patent disclosure. Use access restrictions and confidentiality agreements to preserve secrecy.
+- U.S. copyright for individual authors' works created from 1978 onward generally lasts [life plus 70 years](https://www.copyright.gov/help/faq/faq-duration.html), with exceptions. Attribution alone does not grant permission; a license, permission or applicable legal exception is needed.
 
 #### License types
 
 | Type | What to remember |
 |---|---|
-| **Perpetual license** | Allows continued use without a recurring subscription for the licensed version, subject to its terms. Updates and support may be separate. |
-| **End User License Agreement (EULA)** | Agreement defining the user's permitted use and restrictions. |
-| **[Creative Commons (CC)](https://creativecommons.org/share-your-work/use-remix/cc-licenses/)** | Standard licenses permitting reuse of copyrighted work under specified conditions, such as attribution. |
+| **Perpetual license** | Continued use of the licensed version without a recurring subscription, subject to terms; updates and support may be separate. |
+| **End User License Agreement (EULA)** | Defines permitted usage and restrictions. |
+| **[Creative Commons (CC)](https://creativecommons.org/share-your-work/use-remix/cc-licenses/)** | Permits reuse of copyrighted work subject to license conditions (e.g., attribution). |
 
-**Licensing security cue.** Before adopting third-party software or cloud services, review permitted use, data collection and sharing terms. Even a free service can impose conditions that conflict with organizational security or privacy requirements.
+**Security cue.** Check third-party software and cloud-service terms for permitted usage, data collection and sharing. Free services may still impose privacy or security risks.
 
-**Copyright cue.** In the United States, individual authors' works created from 1978 onward generally receive protection for [life plus 70 years](https://www.copyright.gov/help/faq/faq-duration.html), with exceptions. Attribution alone does not grant permission to reuse protected material. A license, permission or applicable legal exception is needed.
-
-**Corporate espionage** is secretly obtaining another organization's protected information without authorization. It differs from legitimate competitive research using public or authorized sources.
+**Corporate espionage** — Secretly obtaining protected information without authorization; unlike legitimate competitive research using public or authorized sources.
 
 #### International roles
 
-- **[World Intellectual Property Organization (WIPO)](https://www.wipo.int/en/web/respect-for-ip/member-states-assistance)** — Provides technical assistance and training on IP protection.
-- **[World Trade Organization (WTO)](https://www.wto.org/english/tratop_e/TRIPs_e/intel2_e.htm)** — Its Agreement on Trade-Related Aspects of Intellectual Property Rights (TRIPS) sets minimum protection standards. The WTO handles disputes between member governments over those obligations.
+| Organization | Unique role |
+|---|---|
+| [World Intellectual Property Organization (WIPO)](https://www.wipo.int/en/web/respect-for-ip/member-states-assistance) | Technical assistance and training on IP protection. |
+| [World Trade Organization (WTO)](https://www.wto.org/english/tratop_e/TRIPs_e/intel2_e.htm) | Agreement on Trade-Related Aspects of Intellectual Property Rights (TRIPS) sets minimum protection standards. WTO handles disputes between member governments over those obligations. |
 
 ### Export and import controls (EX/IM)
 
-**Exam focus (Dion).** Understand why export/import regulations exist, Wassenaar Category 5 and the impact of transborder data flows.
+**Purpose:** Prevent unauthorized transfers of controlled technologies and sensitive information across borders. Applies to hardware, software, technical information, data and computing services, including overseas outsourcing.
 
-Export/import restrictions may apply to hardware, software, technical information, data and computing services, including overseas outsourcing. Their purpose is to prevent unauthorized transfers of controlled technologies and sensitive information.
+| Before a transfer | What to check |
+|---|---|
+| Identify | Classify the item, destination, end user and intended use. |
+| Obtain approval | Check exporting/importing countries' rules, obtain necessary licenses and consult applicable authorities if uncertain. |
+| Implement controls | Administrative (approvals, contracts), technical (access restrictions) and physical (shipment, facility restrictions). |
 
-**Before a transfer**, classify the item, check the destination, end user and intended use, and obtain any licenses required by the exporting and importing countries. Consult applicable authorities when uncertain. Use administrative controls (approval and contracts), technical controls (access restrictions) and physical controls (shipment and facility restrictions).
+#### Wassenaar Arrangement
 
-**[Wassenaar Arrangement](https://www.wassenaar.org/about-us/)** — Participating countries coordinate export controls on conventional arms and **dual-use** goods and technologies (civilian and military uses). One goal is to prevent terrorists from acquiring them. Each country makes licensing decisions under its own laws.
+[Wassenaar Arrangement](https://www.wassenaar.org/about-us/) coordinates export controls on conventional arms and **dual-use goods and technologies** (civilian and military uses), including preventing their acquisition by terrorists. Each participating country makes licensing decisions under its own laws.
 
-| [Wassenaar category](https://www.wassenaar.org/control-lists/) | What to remember |
+**CISSP exam focus (Dion).** Know the purpose of export/import controls and transborder data flow. For Wassenaar, focus on **Category 5 only**.
+
+| [Category](https://www.wassenaar.org/control-lists/) | Remember |
 |---|---|
 | **5, Part 1** | **Telecommunications** equipment and technology. |
-| **5, Part 2** | **Information security**, including certain encryption products. |
+| **5, Part 2** | **Information security**, including controlled encryption products. |
 
-
-**Explicit exam scope (Dion).** Focus on **Category 5 only** — Part 1 telecommunications, Part 2 information security (including controlled cryptographic technology). The other categories are reference material.
+Other categories are reference material.
 
 ### Transborder data flow
 
-- **[Cross-border transfer](https://www.edpb.europa.eu/sme/be-compliant/international-data-transfers_en)** — Identify where data goes and who can access it. Check each relevant jurisdiction’s transfer rules.
-- **[Data localization](https://www.oecd.org/en/publications/economic-implications-of-data-regulation_aa285504-en/full-report/component-5.html)** — A rule may require local storage, local processing or both. Check the locations of cloud processing and storage, including outsourced providers.
-- **Data trading** — Buying or selling data. Data may be traded lawfully or illicitly; assess privacy, authorization and transfer restrictions before sharing or acquiring it.
+| Concept | What to remember |
+|---|---|
+| **[Cross-border transfer](https://www.edpb.europa.eu/sme/be-compliant/international-data-transfers_en)** | Identify where data goes and who can access it. Check applicable jurisdictions' transfer rules. |
+| **[Data localization](https://www.oecd.org/en/publications/economic-implications-of-data-regulation_aa285504-en/full-report/component-5.html)** | Laws may require local storage, local processing or both. Verify where cloud and outsourced services store and process data. |
+| **Data trading** | Buying/selling data may be lawful or illicit. Check privacy, authorization and transfer restrictions. |
 
-**Exam cue.** A German employer stores payroll records in Germany. Giving a vendor in India remote access can still count as an **international transfer**, even without a download.
+**Exam cue.** If a German employer stores payroll data in Germany but grants an Indian vendor remote access, that access can still count as an international transfer even without a download.
 
 ### Cybercrime and threat actors
 
-**Exam focus (Dion).** Distinguish cybercrime from a data breach, know the actor and attack types, and recognize intentional disruption, intentional destruction and hacktivism.
+**CISSP exam focus (Dion).** Distinguish cybercrime from a data breach, recognize threat actor and attack types, and understand intentional disruption, intentional destruction and hacktivism.
 
-| Concept | What to remember |
+| Concept | Distinguishing feature |
 |---|---|
-| **Cybercrime** | Criminal conduct using or targeting computing systems (e.g., unauthorized intrusion or intentional disruption). |
-| **Data breach** | Unauthorized access to or disclosure of protected information. Can occur through an external attack, insider action or mistake, even without criminal intent. |
+| **Cybercrime** | Criminal conduct using or targeting computing systems (e.g., unauthorized intrusion or service disruption). |
+| **Data breach** | Unauthorized access to or disclosure of protected information; may result from an external attacker, insider or mistake. |
 
-**Exam cue.** A cybercrime can disrupt service without exposing data. A data breach may occur without a deliberate cybercrime.
+**Exam cue.** A cybercrime can disrupt service without exposing data; a data breach can occur without criminal intent.
 
-- **Attacker** — Seeks unauthorized access, disruption or destruction. A **hacker** can also perform authorized security testing.
-- **Script kiddie** — Relies on ready-made tools with little understanding of how they work.
-- **Insider threat** — Someone with legitimate internal access causes harm deliberately or unintentionally.
-- **State actor** — Acts on behalf of a government. **Cyber warfare** involves nation-state conflict in cyberspace.
-- **Hacktivist** — Uses hacking to promote a political, ideological or religious cause.
+#### Threat actors
+
+| Actor | Distinguishing feature |
+|---|---|
+| **Attacker** | Seeks unauthorized access, disruption or destruction. |
+| **Hacker** | May perform authorized security testing or unauthorized activity. |
+| **Script kiddie** | Uses ready-made tools with limited technical understanding. |
+| **Insider threat** | Has legitimate internal access and causes harm intentionally or unintentionally. |
+| **State actor** | Acts on behalf of a government. Cyber warfare involves nation-state conflict in cyberspace. |
+| **Hacktivist** | Hacking motivated by a political, ideological or religious cause. |
+
+#### Attack types
 
 | Attack type | Distinguishing feature |
 |---|---|
-| **Passive** | Gathers information without altering the target, such as eavesdropping. |
-| **Active** | Attempts exploitation, unauthorized modification/access or disruption. |
+| **Passive** | Gathers information without altering the target (e.g., eavesdropping). |
+| **Active** | Attempts exploitation, unauthorized access/modification or disruption. |
 | **[Zero-day](https://csrc.nist.gov/glossary/term/Zero_Day_Attack)** | Exploits a previously unknown vulnerability, typically before a fix is available. |
+
+#### Crime categories
+
+| Crime | Unique objective | Example |
+|---|---|---|
+| **Intentional disruption** | Prevent authorized access to a service or resource. | Denial-of-service attack. |
+| **Intentional destruction** | Deliberately destroy organizational assets/data. | Maliciously wiping records. |
+| **Hacktivism** | Advance a political, ideological or religious cause. | Website defacement or doxxing. |
+
+#### Attack examples and security impact
 
 | Attack | What happens | Security impact |
 |---|---|---|
-| **Denial of Service (DoS)** | Overwhelms or otherwise disrupts a service. | **Availability** |
-| [Distributed Denial of Service (DDoS)](https://www.cyber.gc.ca/en/guidance/security-considerations-edge-devices-itsm80101) | Many devices, often compromised **bots** or **zombies**, overwhelm a service. | **Availability** |
-| [Domain Name System (DNS) cache poisoning](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-81r3.pdf#page=37) | A false record points a legitimate name to the wrong Internet Protocol (IP) address. | **Integrity** of the record. Access may also fail. |
-| [Website defacement](https://attack.mitre.org/techniques/T1491/002/) | Someone changes a site without permission, often to display a protest message. | **Integrity** |
-| [Doxxing](https://www.cisa.gov/sites/default/files/2024-06/personal-security-considerations-action-guide-critical-infrastructure-workers_06-07-2024_508.pdf#page=7) | Someone publicly exposes private information without consent. | **Confidentiality** |
+| **Denial of Service (DoS)** | Disrupts or overwhelms a service. | **Availability** |
+| [Distributed Denial of Service (DDoS)](https://www.cyber.gc.ca/en/guidance/security-considerations-edge-devices-itsm80101) | Many devices, often compromised bots or zombies, overwhelm a service. | **Availability** |
+| [Domain Name System (DNS) cache poisoning](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-81r3.pdf#page=37) | False DNS record directs a legitimate name to the wrong Internet Protocol (IP) address. | **Integrity**; availability may also be affected. |
+| [Website defacement](https://attack.mitre.org/techniques/T1491/002/) | Unauthorized change to website content. | **Integrity** |
+| [Doxxing](https://www.cisa.gov/sites/default/files/2024-06/personal-security-considerations-action-guide-critical-infrastructure-workers_06-07-2024_508.pdf#page=7) | Public exposure of private information without consent. | **Confidentiality** |
 
-| Crime category | Unique objective |
-|---|---|
-| **Intentional disruption** | Prevent authorized access to a service or resource, such as a denial-of-service attack. |
-| **Intentional destruction** | Deliberately destroy assets or data, such as maliciously wiping records. |
-| **Hacktivism** | Advance a political, ideological or religious cause, such as website defacement or doxxing. |
-
-Approved **[media sanitization](https://csrc.nist.gov/pubs/sp/800/88/r2/final)** protects confidentiality. Unauthorized destruction harms organizational assets.
-
-**Exam cue.** A group replaces a homepage with a political slogan. The motive is **hacktivism**, the method is **defacement** and the affected property is **integrity**.
+**Exam traps:**
+- Political slogan replacing a homepage: motive = hacktivism; method = defacement; affected property = integrity.
+- Approved [media sanitization](https://csrc.nist.gov/pubs/sp/800/88/r2/final) protects confidentiality; unauthorized data destruction harms organizational assets.
 
 ## 1.5 Investigation types and requirements
 
