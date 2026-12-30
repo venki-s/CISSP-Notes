@@ -186,12 +186,27 @@ The CISO role may not exist in every organization. The CIO or other leadership c
 
 ### Due care and due diligence
 
-*Jason Dion · Section 3*
+*Jason Dion · Section 3 · Lecture 15*
+
+**CISSP exam focus (Dion).** Know both definitions, distinguish them in scenarios, and understand the implications of failing to exercise reasonable care and diligence.
+
+Both concepts have legal and ethical roots and are applied to security governance. Failure to take reasonable precautions or adequately assess and maintain them may contribute to negligence or liability, depending on the circumstances.
 
 | Concept | What to remember | Payroll example |
 |---|---|---|
-| **Due care** | **Do protect.** Put reasonable safeguards in place. | Restrict salary exports to authorized staff. |
-| **Due diligence** | **Do maintain.** Assess risks, research safeguards and verify they keep working. | Check who needs access, then test regularly that others are blocked. |
+| **[Due care](https://www.law.cornell.edu/wex/due_care)** | **Do protect.** Take reasonable measures to prevent foreseeable harm to people and assets. The prudent-person standard asks what a reasonable person would do in similar circumstances. | Restrict salary exports to authorized staff. |
+| **[Due diligence](https://www.law.cornell.edu/wex/due_diligence)** | **Do research and maintain.** Investigate requirements and risks, evaluate safeguards before selection, then monitor, test and improve them to ensure continued effectiveness and compliance. | Check who needs access, then test regularly that others are blocked. |
+
+**Flow to remember**
+
+| Step | Example — 24/7 data center guards |
+|---|---|
+| 1. Identify the requirement | Provide continuous guard coverage at facility access points. |
+| 2. **Due diligence — Research** | Evaluate and select a qualified guard company. |
+| 3. **Due care — Protect** | Deploy the guards to fulfill the requirement. |
+| 4. **Due diligence — Maintain** | Verify coverage, train guards and improve procedures after incidents. |
+
+**Exam cue.** Due diligence occurs **before and after** due care. Researching control requirements or vendors is due diligence. Implementing the appropriate controls is due care. Reviewing, maintaining and verifying them over time is due diligence.
 
 ### Security control frameworks
 
