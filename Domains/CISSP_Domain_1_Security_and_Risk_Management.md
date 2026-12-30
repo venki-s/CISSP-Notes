@@ -69,17 +69,32 @@ All four canons are mandatory. Dion emphasizes that the situation determines whi
 
 ## 1.2 Information security concepts
 
-*Jason Dion · Section 2 · Lecture 5 overview*
+*Jason Dion · Section 2 · Lecture 7*
 
-**Exam focus.** Apply all five [security properties](https://www.isc2.org/certifications/cissp/cissp-certification-exam-outline). The first three form the **Confidentiality, Integrity and Availability (CIA) triad**.
+**CISSP exam focus (Dion).** Understand the purpose of all five [security properties](https://www.isc2.org/certifications/cissp/cissp-certification-exam-outline) and recognize their application in scenarios. Detailed cryptographic mechanisms are taught in later lectures.
 
-| Security property | Payroll practice question |
-|---|---|
-| **Confidentiality** | Could someone without permission see salary details? |
-| **Integrity** | Has anyone changed the approved amount without authorization? |
-| **Availability** | Can staff access payroll in time to meet the bank cutoff? |
-| **[Authenticity](https://csrc.nist.gov/glossary/term/authenticity)** | Did the request to change bank details really come from the employee? |
-| **[Non-repudiation](https://csrc.nist.gov/glossary/term/non_repudiation)** | If the manager later denies approving the change, what evidence proves the approval? |
+### Confidentiality, Integrity and Availability (CIA) triad
+
+| Security property | Purpose | Typical controls | Payroll practice question |
+|---|---|---|---|
+| **Confidentiality** | Prevent unauthorized disclosure (reading or viewing). | Encrypt data at rest, verify identity and enforce access permissions. | Could someone without permission see salary details? |
+| **Integrity** | Prevent or detect unauthorized alteration (including accidental changes). | Compare hashes against a trusted reference, restrict modification rights, and use change and configuration management. | Has anyone changed the approved amount without authorization? |
+| **Availability** | Ensure timely access for authorized users and processes. | Redundant network links, denial-of-service protection and recovery capabilities. | Can staff access payroll in time to meet the bank cutoff? |
+
+**DAD (Disclosure, Alteration, Destruction/Deletion).** Unauthorized disclosure violates confidentiality, unauthorized alteration violates integrity, and deletion or disruption that prevents timely access violates availability. A Denial of Service (DoS) attack affects availability even when data remains intact.
+
+**Availability example.** Redundant links between the Demilitarized Zone (DMZ) and internal network reduce outage risk. Also consider dependencies such as authentication servers and administrator workstations needed to restore services. Determine how quickly data must be accessible based on business needs.
+
+### Authenticity and non-repudiation
+
+| Security property | Purpose | Typical mechanism | Payroll practice question |
+|---|---|---|---|
+| **[Authenticity](https://csrc.nist.gov/glossary/term/authenticity)** | Establish that a subject, source or action is genuine. | Authentication verifies a claimed identity or source. | Did the request to change bank details really come from the employee? |
+| **[Non-repudiation](https://csrc.nist.gov/glossary/term/non_repudiation)** | Provide evidence linking an action or message to its originator so they cannot credibly deny it later. | Digital signatures, with trustworthy identity binding and key protection. | If the manager later denies approving the change, what evidence proves the approval? |
+
+**Identification vs. authentication.** Entering a username claims an identity (identification). Providing a password or other authentication factor verifies that claim (authentication). Authenticity is the property of being genuine.
+
+**Exam cue.** Hashing checks whether content changed when compared with a trusted digest. Authentication establishes identity or source. A digital signature can support integrity, authenticity and non-repudiation. If the scenario specifically asks for evidence against later denial, choose **non-repudiation**.
 
 ## 1.3 Security governance
 
