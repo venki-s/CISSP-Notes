@@ -100,31 +100,87 @@ All four canons are mandatory. Dion emphasizes that the situation determines whi
 
 ### Aligning security with business objectives
 
-**Exam cue (Dion, Section 2, Lecture 5).** Expect questions about **balancing security with business objectives**. Identify the business goal and the risk, then choose a safeguard that fits the organization’s culture and operations.
+*Jason Dion · Section 2 · Lecture 8*
+
+**CISSP exam focus (Dion).** Security supports the business, governance flows from the top down, know the purpose and timeframes of the three security plans, and assess security risks in acquisitions, divestitures and other organizational changes.
+
+**Governance** sets direction and accountability, aligns security with business goals, and guides ethical decisions consistent with laws, regulations and standards. **Compliance** verifies adherence to applicable requirements. Security should enable the business while managing risk and avoiding unnecessary disruption. Select safeguards that fit business objectives, culture and operations.
+
+- **Senior management — Define and approve policy.** Set the security vision, objectives, direction and resources. Business leadership retains overall accountability.
+- **Middle management — Translate policy into action.** Develop standards, processes, procedures and other artifacts.
+- **Security personnel and staff — Implement and operate.** Put approved requirements into practice and follow them.
+
+**Top-down approach.** Senior management support is essential. Integrate security into change management, the System Development Life Cycle (SDLC), software development and Development and Operations (DevOps), with planning, training, assessments and audits.
+
+| Plan | Dion's timeframe | Unique purpose | Payroll example |
+|---|---|---|---|
+| **Strategic** | **3–5 years** | Long-term vision and business-aligned security goals. | Modernize the organization's payroll platform securely over five years. |
+| **Tactical** | **About 1 year (9–12 months)** | Medium-term projects and milestones to achieve strategic goals. | Migrate payroll to a secure cloud platform over the next year. |
+| **Operational** | **1–3 months** | Short-term activities that deliver a tactical plan. | Configure access controls and test backup restoration for the migration. |
+
+**Plan flow.** Strategic goals → Tactical projects → Operational tasks. Operational results contribute toward tactical milestones and strategic goals. Plans should adapt as the business changes.
 
 **Payroll example.** Require a second approver for changes to bank details. Let unaffected payments proceed so a suspicious request won’t delay everyone’s pay.
+
+#### Organizational changes
+
+| Process | Security responsibility |
+|---|---|
+| **Acquisition** | Evaluate the incoming organization's risks, controls, data and compliance before integration. Align acquired systems and responsibilities with organizational security policies. |
+| **Divestiture** | Securely transfer or remove data and systems, revoke unnecessary access, and address retention, legal obligations and shared dependencies. |
+| **Governance committee** | Oversee purchases, sales and transitions, review legal and regulatory obligations, and coordinate transfer of roles and responsibilities. |
+
+**Exam cue.** A purchase, sale or organizational restructuring triggers review and update of applicable **strategic, tactical and operational security plans**.
 
 ### Organizational roles and responsibilities
 
 *Jason Dion · Section 2 · Lecture 9 and quiz*
 
+**CISSP exam focus (Dion).** Know the responsibilities in four categories — executive, security, data and system roles. Pay particular attention to the **data owner, data custodian and data steward**. Authority and accountability originate with executive leadership, while responsibilities are delegated to specialists.
+
+#### Executive roles
+
 | Role | Main responsibility | Example in a payroll system |
 |---|---|---|
-| **Security Manager** | Develops and manages the security program and leads the people involved. | Assigns staff and resources to protect payroll. |
-| **Security Officer** | Puts the approved security strategy into practice and maintains the program. | Sets up quarterly access reviews and follows up on missed reviews. |
-| **Security Analyst** | Detects, investigates and responds to threats and attacks. | Investigates an alert about an unusual export of salary records. |
-| **Security Engineer** | Designs, tests and deploys technical security solutions. | Builds and tests the alert for unusual salary exports. |
-| **Information System Owner** | Oversees **one system’s lifecycle** from procurement and development through integration, operation and maintenance. | Ensures the payroll system still meets security requirements after an upgrade. |
-| **Data Owner** | Classifies the data and is accountable for deciding how it must be protected. | Classifies salaries as confidential and decides who may export them. |
-| **Data Custodian** | Implements and maintains the safeguards the data owner requires. | Applies approved export permissions and encrypts payroll backups. |
-| **Data Steward** | Provides expertise on what the data means, its quality and how to use it correctly. | Defines gross and net pay and flags records that mix them up. |
-| **Administrator** | Uses privileged access to set up and maintain the information system. | Installs the payroll application and patches its servers. |
-| **Auditor** | Independently checks evidence of compliance with security policy. | Compares dated approvals with policy deadlines to verify that each quarterly review took place on time. |
-| **User** | Accesses the system to perform authorized tasks. | A payroll clerk processes salaries using approved access. |
+| **Chief Executive Officer (CEO)** | Overall business leadership, mission, vision and executive accountability for security. Delegates responsibility while retaining accountability. | Sponsors secure payroll and ensures it meets business and compliance objectives. |
+| **Chief Financial Officer (CFO)** | Financial strategy, assets and liabilities, accounting, investment and budgets. | Approves payroll security funding in coordination with security leadership. |
+| **Chief Information Officer (CIO)** | Organization-wide information technology and information systems vision and strategy. | Sets the strategy for payroll's technology and cloud migration. |
+| **Chief Information Security Officer (CISO)** | Security program vision and strategy, top-down security direction, Governance, Risk and Compliance (GRC), and adequate security resources. | Sets payroll security objectives and works with the CFO to fund safeguards. |
+| **Board or committee** | Governance oversight and decisions. May commission specialized working groups (tiger teams or trade study teams) to assess proposals and report costs, resources and feasibility. | Reviews a payroll cloud migration proposal and decides whether to proceed or defer. |
 
-**Exam cue.** When several roles “implement” something, look at **what** they implement. The **officer** puts the program into practice, the **engineer** builds the technical solution, the **custodian** applies safeguards to the data, and the **administrator** maintains the system.
+The CISO role may not exist in every organization. The CIO or other leadership can designate someone to oversee the security program.
 
-**Quick recall.** Who may export salary data? The **data owner** decides. What does each field mean? The **steward** explains. Who enforces the decision? The **custodian** applies the permissions.
+#### Security roles
+
+| Role | Main responsibility | Example in a payroll system |
+|---|---|---|
+| **Security Manager (Information System Security Manager, ISSM)** | **Manages the program.** Develops the security program and manages people, budgeting and resources. Acts as liaison to executives and translates technical assessment results into business risk and executive summaries. | Assigns staff and resources to protect payroll and presents findings to leadership. |
+| **Security Officer (Information System Security Officer, ISSO)** | **Implements and maintains the program.** Coordinates changes, maintenance, patching and upgrades so they preserve security requirements and the CIA triad. | Sets up quarterly access reviews and follows up on missed reviews. |
+| **Security Analyst** | **Detects, analyzes and responds** to threats and attacks. Examines audit logs, system logs and security alerts. | Investigates an alert about an unusual export of salary records. |
+| **Security Engineer** | **Builds technical controls.** Defines technical security requirements, researches, designs, integrates, deploys and tests security solutions. | Builds and tests the alert for unusual salary exports. |
+
+**Explicit exam cue (Dion).** Detailed risk analysis, vulnerability assessment and other security assessment reports are normally intended for the **Security Manager**, who interprets findings and communicates the business impact in an executive summary to leadership.
+
+#### Data roles
+
+| Role | Main responsibility | Example in a payroll system |
+|---|---|---|
+| **Data Owner** | **Decides classification and protection.** Understands the impact of data compromise and is accountable for deciding the required level of protection. Can be an executive or another designated owner. | Classifies salaries as confidential and decides who may export them. |
+| **Data Custodian** | **Implements protection.** Performs keyboard-level configuration and maintains the safeguards specified by the owner. | Applies approved export permissions and encrypts payroll backups. |
+| **Data Steward** | **Provides subject matter expertise.** Advises the owner and custodian on the data's meaning, quality, appropriate use and protection requirements. | Defines gross and net pay, flags inconsistent records, and advises on privacy requirements for payroll data. |
+
+**Quick recall.** Who may export salary data? The **data owner** decides. What does each field mean, and what privacy requirements apply? The **steward** advises. Who enforces the decision? The **custodian** applies the permissions.
+
+#### System roles
+
+| Role | Main responsibility | Example in a payroll system |
+|---|---|---|
+| **Information System Owner** (additional role) | **Owns one system's lifecycle** from procurement and development through integration, operation and maintenance. | Ensures the payroll system still meets security requirements after an upgrade. |
+| **Administrator** | **Operates and maintains the system.** Uses privileged access (such as administrator or root access), and may also perform data custodian duties. | Installs the payroll application and patches its servers. |
+| **Auditor** | **Independently verifies compliance** with security policy and may audit performance or other system metrics. | Compares dated approvals with policy deadlines to verify that each quarterly review took place on time. |
+| **User** | **Uses the system** and its data for authorized tasks. | A payroll clerk processes salaries using approved access. |
+
+**Exam cue.** When several roles implement security, identify what they implement. The **manager** manages the program, the **officer** coordinates and operates it, the **engineer** builds technical controls, the **custodian** configures data protection, and the **administrator** operates the system. Job titles and reporting structures vary by organization.
 
 [National Institute of Standards and Technology (NIST) Special Publication 800-18, Revision 1, §1.7.2](https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-18r1.pdf#page=12)
 
