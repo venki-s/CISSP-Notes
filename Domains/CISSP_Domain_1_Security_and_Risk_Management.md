@@ -23,6 +23,15 @@ Security management helps an organization meet its goals and maintain client tru
 
 *Jason Dion · Section 2 · Lecture 6*
 
+**Ethics** are the moral principles that guide professional conduct and decisions.
+
+**CISSP exam focus (Dion).** Know all four canons and apply them to organizational scenarios. Understand the importance of **integrity and accountability** in ethical decisions.
+
+**Code and preamble.** Maintaining high ethical standards toward society, principals and fellow professionals is a condition of ISC2 certification.
+
+- Members must support and follow the Code. Knowing or intentional violations can lead to peer review and possible certification revocation.
+- Members who observe another ISC2 member violating the Code must follow the ethics complaint procedure. Failure to do so may itself breach **Canon IV**.
+
 **PAPA** helps recall the four mandatory canons in order — **P**rotect → **A**ct → **P**rovide → **A**dvance.
 
 | Canon | ISC2 wording | Dion’s memory aid |
@@ -30,9 +39,20 @@ Security management helps an organization meet its goals and maintain client tru
 | I | **Protect** society, the common good, necessary public trust and confidence, and the infrastructure. | Protect everything you are responsible for. |
 | II | **Act** honorably, honestly, justly, responsibly, and legally. | Act with good intentions. |
 | III | **Provide** diligent and competent service to principals. | Provide your best efforts. |
-| IV | **Advance** and protect the profession. | Advance your knowledge and skills. |
+| IV | **Advance** and protect the profession. | Advance your skills and help others develop theirs. |
 
 **Principals** are the employers or clients you serve. **Principles** are the rules or values that guide your conduct.
+
+All four canons are mandatory. Dion emphasizes that the situation determines which canon applies.
+
+| Canon | Application in practice |
+|---|---|
+| I | Evaluate societal impact, safeguard public welfare and recommend appropriate controls. |
+| II | Be honest about security limitations and breaches, own mistakes, and comply with applicable requirements. |
+| III | Maintain competence, avoid conflicts of interest and deliver reliable, high-quality service to principals. |
+| IV | Share knowledge, mentor others, promote ethical conduct and contribute to the cybersecurity profession. |
+
+**Dion’s example — Cambridge Analytica.** Before permitting access to users’ personal data, assess the purpose, authorization, consent and societal impact. Protect privacy and challenge unauthorized access (Canon I). The settlement details are background to the ethical scenario.
 
 **Section 2 quiz.** A virus on an internal server could spread and disrupt services others rely on. Preventing wider harm to people and infrastructure points to **Canon I**.
 
@@ -43,7 +63,7 @@ Security management helps an organization meet its goals and maintain client tru
 - **III — Competent service.** Bring in a qualified specialist if you lack the expertise to validate the fix.
 - **IV — The profession.** Teach peers what the team learned while protecting confidential information.
 
-**Exam cue.** If two canons seem relevant, identify the exact duty the question asks about. The danger to patients points to **I**. Falsifying the test report points to **II**.
+**Exam cue.** If two canons seem relevant, identify the exact duty the question asks about. The danger to patients points to **I**. Falsifying the test report points to **II**. Learning a new technology to deliver competent service points to **III**. Mentoring other professionals points to **IV**. Failure to follow the ethics complaint procedure may also violate **IV**.
 
 [ISC2 Code of Ethics](https://www.isc2.org/ethics) · [CISSP exam outline](https://www.isc2.org/certifications/cissp/cissp-certification-exam-outline)
 
