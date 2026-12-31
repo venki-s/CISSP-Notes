@@ -953,6 +953,12 @@ Document these elements and targets in the continuous monitoring plan. Consider 
 
 **Related standard:** [ISO/IEC 27004](https://www.iso.org/standard/64120.html) (International Organization for Standardization / International Electrotechnical Commission) — monitoring, measurement, analysis and evaluation of information security performance and Information Security Management System (ISMS) effectiveness.
 
+**Purpose and continuous flow:** ISO/IEC 27004 helps determine whether information security controls, processes and the Information Security Management System (ISMS) are effective. **Monitor** how controls and processes operate, **measure** their performance using defined metrics, **analyze** the results to identify gaps and trends, and **evaluate** whether the results meet security objectives. Use the findings to improve the ISMS and repeat the cycle.
+
+**Example:** Track the percentage of servers patched within the required timeframe, analyze missed deadlines, compare performance with the target, and improve the patching process if the target is not met.
+
+**Remember:** Monitor → Measure → Analyze → Evaluate (conceptual flow, not a mandatory numbered process).
+
 > **Exam focus (Dion):** Know the purpose and six steps of ISCM. The three tiers (organization → mission/business processes → information systems) explain the flow of strategy and monitoring feedback; detailed tier responsibilities need not be memorized.
 
 **Reference table:** [Continuous monitoring process and strategy](CISSP_Domain_1_Reference_Tables.md#continuous-monitoring).
