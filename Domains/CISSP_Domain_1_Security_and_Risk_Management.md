@@ -1116,19 +1116,27 @@ A risk management framework provides a consistent approach to assessing, treatin
 
 #### NIST Cybersecurity Framework (CSF)
 
-The CSF draws on standards and industry practices to help organizations manage and reduce cybersecurity risk. [Most organizations use it voluntarily](https://www.nist.gov/cyberframework/faqs), although a government or customer can require it.
+*Jason Dion · Section 5 · Lecture 30*
+
+The CSF draws on standards and industry practices to help organizations **manage and reduce cybersecurity risk** and communicate security outcomes to internal and external stakeholders. [Most organizations use it voluntarily](https://www.nist.gov/cyberframework/faqs), although a government or customer can require it.
+
+**CSF vs. RMF:** The CSF describes desired cybersecurity outcomes across the organization; the Risk Management Framework (RMF, SP 800-37) provides a structured process to manage system and organizational security and privacy risk, including control assessment and authorization. They can be used together.
 
 **Three components**
 
 | Component | What it tells you |
 |---|---|
-| **Core** | Which outcomes matter? Functions group related Categories, which contain specific outcomes called Subcategories. |
-| **Organizational Profiles** | Where are the gaps? Compare the **Current Profile** with the **Target Profile**, which reflects business priorities, requirements and risk tolerance. |
-| **Tiers** | How consistently and rigorously does the organization govern and manage cybersecurity risk? |
+| **Core** | **What outcomes** should we achieve? Functions group related categories, which contain specific outcomes (subcategories). |
+| **Tiers** | **How rigorously** do we govern and manage cybersecurity risk? |
+| **Organizational Profiles** | **Where are we now and where do we want to be?** Compare current and target outcomes to identify gaps. |
+
+**Profile example.** Current: only payroll administrators use Multi-Factor Authentication (MFA). Target: all payroll users use MFA. Prioritize the gap based on business objectives, threats, stakeholder expectations, applicable requirements and risk tolerance. Implement the improvements and update the profile.
+
+Informative references map Core outcomes to existing standards and control catalogs (e.g., NIST SP 800-53 or ISO/IEC 27001). The CSF is outcome-based; it does not prescribe a single set of implementation controls.
 
 **[Four tiers](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.1302.pdf)**
 
-Version 1.1 considers the risk management process, coordination across the organization and participation with external partners.
+Version 1.1 considers the risk management process, coordination across the organization and participation with external partners. **Tiers are not maturity levels, assurance levels or percentages of Core implementation.** Choose a tier appropriate to risk, business needs and resources; Tier 4 is not mandatory.
 
 | Tier | How to recognize it |
 |---|---|
@@ -1144,13 +1152,15 @@ Version 1.1 considers the risk management process, coordination across the organ
 | Function | Purpose | Payroll example |
 |---|---|---|
 | **Govern** (2.0) | Set strategy, policy, responsibilities and oversight. | Name the payroll owner and require a second person to approve bank changes. |
-| **Identify** | Inventory assets, map data flows and assess risks. | Document how salary files reach the bank. |
-| **Protect** | Control access, secure data, patch devices and train staff. | Limit payroll access. Create and test backups. |
-| **Detect** | Test alerts, monitor logs for unusual activity and assess its impact. | Flag a salary file sent to an unfamiliar destination. |
-| **Respond** | Investigate, contain the incident and coordinate with stakeholders. | Suspend the transfer and notify the bank. |
-| **Recover** | Restore services, verify results and communicate progress. | Restore a clean file, reconcile payments and update employees. |
+| **Identify** | Identify critical business functions, inventory hardware and software, map data flows and assess risks. | Document how salary files reach the bank. |
+| **Protect** | Manage access, protect data at rest, in transit and in use, maintain devices and patches, back up data and train staff. | Limit payroll access. Create and test backups. |
+| **Detect** | Monitor logs and traffic against expected behavior, identify events, analyze impact and alert responders. | Flag a salary file sent to an unfamiliar destination. |
+| **Respond** | Execute incident response plans, analyze and contain incidents, and coordinate with stakeholders. | Suspend the transfer and notify the bank. |
+| **Recover** | Restore normal operations, verify results and communicate recovery status to stakeholders. | Restore a clean file, reconcile payments and update employees. |
 
 **Exam cue.** Creating a backup is **Protect**. Restoring from it is **Recover**. The 1.1 slides group plan updates with **Respond** and **Recover**. In 2.0, improving plans after an exercise falls under **Identify → Improvement**. **Respond** and **Recover** cover putting those plans into action.
+
+**Exam focus (Dion):** Understand the purpose of the CSF, the three components, the four tiers and what each Core function does. Detailed categories, subcategories and control-reference mappings are not required for memorization. The lecture uses CSF 1.1; know the additional **Govern** function in CSF 2.0. The functions work together continuously, not as a mandatory sequential process.
 
 #### ISO/IEC 27001:2022 and ISO/IEC 27002:2022
 
