@@ -368,7 +368,7 @@ European Union (EU) privacy regulation. Adopted in 2016; applicable since **25 M
 
 ### Payment Card Industry Data Security Standard (PCI DSS)
 
-*Jason Dion · Section 5 · Lecture 32 — Understanding PCI DSS*
+*Jason Dion · Section 5 · Lecture 32 — Understanding PCI DSS; Section 6 · Lecture 39 — PCI DSS Assessment*
 
 **Purpose:** Protect payment card data from unauthorized access and disclosure. PCI DSS is an **industry standard, not itself a law or regulation**, generally enforced through acquiring-bank or card-brand contracts. Some laws also require compliance, e.g., [Nevada law §603A.215](https://www.leg.state.nv.us/Division/Legal/LawLibrary/NRs/NRS-603A.html#NRS603ASec215).
 
@@ -408,14 +408,18 @@ European Union (EU) privacy regulation. Adopted in 2016; applicable since **25 M
 
 **Due care** — implement appropriate controls and document the approved procedures. **Due diligence** — regularly verify their effectiveness and keep controls and documentation current; documentation alone is not proof of effectiveness.
 
-#### Ongoing compliance
+#### Ongoing compliance and assessment
 
-The [PCI DSS Quick Reference Guide](https://www.pcisecuritystandards.org/document_library/) describes a continuous cycle:
+**Exam focus (Lecture 39).** Know the four-step ongoing compliance process, three assessment methods, Report on Compliance (ROC) vs. Self-Assessment Questionnaire (SAQ), and merchant levels. Be familiar with the assessment sequence; detailed testing procedures and attestation forms are not a memorization priority.
 
-1. **Assess** — Locate payment data, inventory systems and processes, identify vulnerabilities, update controls and complete assessment.
-2. **Remediate** — Fix control gaps, remove unnecessary stored data securely and correct unsafe processes.
-3. **Report** — Document findings and fixes; submit required evidence to the acquiring bank or payment brand.
-4. **Monitor and maintain** — Keep controls effective during daily operations and after changes.
+**ARRM (Dion’s memory aid)** — Assess → Remediate → Report → Monitor and maintain. The [PCI DSS Quick Reference Guide](https://www.pcisecuritystandards.org/document_library/) describes ongoing compliance:
+
+1. **Assess** — First confirm scope: inventory all locations where payment data is stored, processed or transmitted (including backups, logs, archives and interfaces). Assess the CDE and systems that affect its security against applicable requirements.
+2. **Remediate** — Prioritize findings by severity, fix control gaps, remove unnecessary stored data securely and retest.
+3. **Report** — Document original findings and fixes honestly, even when resolved before submission. Submit the required ROC or SAQ and supporting evidence to the requesting party.
+4. **Monitor and maintain** — Verify controls remain effective and compliant during daily operations and after changes.
+
+**Assessment flow:** Confirm scope → assess against applicable requirements → complete the appropriate report → submit required documentation → address remaining findings. Do not confuse this reporting workflow with the ongoing ARRM cycle.
 
 #### Assessment methods
 
@@ -427,20 +431,27 @@ The [PCI DSS Quick Reference Guide](https://www.pcisecuritystandards.org/documen
 
 **Exam trap.** [PCI DSS](https://www.pcisecuritystandards.org/documents/PCI-DSS-v4-0-SAQ-D-Merchant.pdf#page=5) uses **examine, observe and interview**. [National Institute of Standards and Technology (NIST) Special Publication (SP) 800-53A](https://csrc.nist.gov/pubs/sp/800/53/a/r5/final) uses **examine, interview and test**. Testing compares actual and expected behavior.
 
-#### PCI DSS reference details
+#### Merchant levels and validation
 
-##### Merchant levels and validation
+| Report | Purpose |
+|---|---|
+| **Report on Compliance (ROC)** | Formal, detailed assessment report documenting compliance with applicable requirements; required for Level 1 merchants under the usual validation model. |
+| **Self-Assessment Questionnaire (SAQ)** | Standardized self-assessment and reporting method for eligible merchants and service providers. It is not automatically an independent assessment. |
+
+**Qualified Security Assessor (QSA)** — A PCI-approved assessor qualified to evaluate compliance. An **Internal Security Assessor (ISA)** may also be permitted under applicable payment-brand rules.
 
 Under [Mastercard’s rules](https://www.mastercard.com/content/mccom/global/en/business/cybersecurity-fraud-prevention/site-data-protection-pci.html), count Mastercard and Maestro transactions over the past **52 weeks**; apply the first matching level. Visa criteria or Mastercard risk decisions can also determine the level.
 
 | Level | Transaction volume | Typical annual validation |
 |---|---|---|
-| **1** | Over **6,000,000** across all channels | Report on Compliance (ROC), typically prepared by a Qualified Security Assessor (QSA). |
+| **1** | Over **6,000,000** across all channels | Report on Compliance (ROC); assessor requirements are set by the payment brand. |
 | **2** | **1,000,001–6,000,000** across all channels | Self-Assessment Questionnaire (SAQ); some forms require assessor validation. |
-| **3** | **20,001–1,000,000** e-commerce transactions | Self-Assessment Questionnaire (SAQ). |
+| **3** | **20,001–1,000,000** e-commerce transactions | Self-Assessment Questionnaire (SAQ) if validation is required. |
 | **4** | All remaining merchants | Self-Assessment Questionnaire (SAQ) if validation is required. |
 
-A [Self-Assessment Questionnaire (SAQ)](https://www.pcisecuritystandards.org/faqs/1215/) allows eligible merchants and service providers to report their own results when permitted by the acquirer or payment brand. Level 4 merchants still need to comply even when no report is due.
+**Exam cue (Dion):** Level 1 → ROC; levels 2–4 → generally SAQ. Memorize the volume bands, but distinguish the course’s simplified rule from actual brand-specific validation requirements. Level 3 uses e-commerce volume, not all channels.
+
+**Real-world qualification:** [SAQ eligibility](https://www.pcisecuritystandards.org/faqs/1215/) and validation obligations depend on the payment brand and acquirer. Mastercard permits an ISA in certain assessments, requires assessor involvement for certain Level 2 SAQs, and does not generally require Level 3 or 4 merchants to validate directly to Mastercard. All applicable merchants must still comply. A merchant may also choose an ROC where permitted.
 
 **Example.** Exactly 1,000,000 online payments and no other transactions = Level 3 by volume. One additional in-store payment = Level 2 (1,000,001 total).
 
@@ -1144,7 +1155,7 @@ A risk management framework provides a consistent approach to assessing, treatin
 
 **Exam focus (Lecture 29).** Know the seven NIST RMF steps in order and what happens in each. Understand the eight ISO 31000 principles and the five COSO ERM components; Dion says detailed ISO 31000 framework and process steps need not be memorized.
 
-**Lecture 32:** [PCI DSS requirements](#payment-card-industry-data-security-standard-pci-dss) and related assessment notes are covered in Section 1.4 to avoid repeating the same industry standard here.
+**Lectures 32 and 39:** [PCI DSS requirements and assessments](#payment-card-industry-data-security-standard-pci-dss) are covered together in Section 1.4 to avoid duplicating the same industry standard.
 
 #### National Institute of Standards and Technology (NIST) Risk Management Framework (RMF)
 
