@@ -485,6 +485,8 @@ Under [Mastercard’s rules](https://www.mastercard.com/content/mccom/global/en/
 - Uploading the video and crediting Jason Dion — attribution only, not permission.
 - Obtaining the copyright holder's authorization — permission; follow license conditions, including attribution if required.
 
+**Reference table:** [Intellectual property and licensing](CISSP_Domain_1_Reference_Tables.md#intellectual-property-and-licensing).
+
 > **Exam cue:** Giving credit does not authorize reuse. Obtain permission or a license (e.g., an applicable Creative Commons license), unless a legal exception such as fair use applies.
 
 #### License types
@@ -507,6 +509,8 @@ Under [Mastercard’s rules](https://www.mastercard.com/content/mccom/global/en/
 **Purpose:** Prevent unauthorized transfers of controlled technologies and sensitive information across borders. Applies to hardware, software, technical information, data and computing services, including overseas outsourcing.
 
 **Sequence:** Identify item, destination, end user and intended use → Check applicable rules and obtain approval/licenses → Apply administrative, technical and physical controls.
+
+If uncertain, consult the applicable government authority. Administrative controls include approvals and contracts; technical controls include access restrictions; physical controls include shipment and facility restrictions.
 
 #### Wassenaar Arrangement
 
@@ -1062,6 +1066,8 @@ Tiers describe rigor; they are not maturity ratings, assurance levels or percent
 **Eight principles (Clause 4)**
 
 **Integrated; Structured and comprehensive; Customized; Inclusive; Dynamic; Best available information; Human and cultural factors; Continual improvement.**
+
+**Best available information** — Use evidence while recognizing uncertainty.
 
 **Framework (Clause 5):** Leadership and commitment drive integration, design, implementation, evaluation and improvement.
 
