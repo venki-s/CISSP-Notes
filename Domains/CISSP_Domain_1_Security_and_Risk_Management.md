@@ -368,22 +368,26 @@ European Union (EU) privacy regulation. Adopted in 2016; applicable since **25 M
 
 ### Payment Card Industry Data Security Standard (PCI DSS)
 
-**Purpose:** Protect payment card data. PCI DSS is an **industry standard**, generally enforced through acquiring-bank or card-brand contracts. Some laws also require compliance, e.g., [Nevada law §603A.215](https://www.leg.state.nv.us/Division/Legal/LawLibrary/NRs/NRS-603A.html#NRS603ASec215).
+*Jason Dion · Section 5 · Lecture 32 — Understanding PCI DSS*
 
-**CISSP exam focus (Dion).** Know the purpose of the 12 requirements and recognize them in scenarios; exact wording is unnecessary. Older firewall/default-password wording maps to current requirements 1 and 2.
+**Purpose:** Protect payment card data from unauthorized access and disclosure. PCI DSS is an **industry standard, not itself a law or regulation**, generally enforced through acquiring-bank or card-brand contracts. Some laws also require compliance, e.g., [Nevada law §603A.215](https://www.leg.state.nv.us/Division/Legal/LawLibrary/NRs/NRS-603A.html#NRS603ASec215).
+
+**CISSP exam focus (Dion).** Know the difference between Cardholder Data (CHD) and Sensitive Authentication Data (SAD), the Cardholder Data Environment (CDE) and its scope, and recognize the 12 high-level requirements in scenarios. Detailed sub-requirements and supporting guidance documents need not be memorized. Older firewall/default-password wording maps to current requirements 1 and 2.
 
 #### Account data and scope
 
 | Account data | Includes | Merchant storage after authorization |
 |---|---|---|
-| **Cardholder Data (CHD)** | Full **Primary Account Number (PAN)**, alone or with name, expiration date or service code. | Retain only what business/legal obligations require, for as long as needed. [Stored PAN must be unreadable](https://www.pcisecuritystandards.org/faqs/1222/). |
+| **Cardholder Data (CHD)** | Full **Primary Account Number (PAN)** (card number), alone or with cardholder name, expiration date or service code. | Retain only what business/legal obligations require, for as long as needed. [Stored PAN must be unreadable](https://www.pcisecuritystandards.org/faqs/1222/). |
 | **Sensitive Authentication Data (SAD)** | Full magnetic-stripe track data or chip equivalent, card verification code (e.g., **Card Verification Value (CVV)**), and **Personal Identification Number (PIN)** or PIN block. | [Do not retain after authorization](https://www.pcisecuritystandards.org/faqs/1533/) — **even if encrypted** or stored separately from the PAN. |
 
 **[Cardholder Data Environment (CDE)](https://www.pcisecuritystandards.org/glossary/)** — People, processes and systems that **store, process or transmit** CHD/SAD, plus systems with unrestricted connectivity to them.
 
 **[PCI DSS scope](https://www.pcisecuritystandards.org/standards/PCI-DSS/)** — The CDE **and** people, processes and systems that can affect its security. Example: an identity server authenticating payment administrators is in scope even if it never handles card data.
 
-**Exam trap.** Service code = CHD; card verification code = SAD. A merchant cannot save the verification code for repeat purchases.
+**Outsourced payment gateway.** Using a third-party payment processor can reduce the merchant's scope but [does not remove its PCI DSS responsibilities](https://www.pcisecuritystandards.org/faqs/does-pci-dss-apply-to-merchants-who-outsource-all-payment-processing-operations-and-never-store-process-or-transmit-cardholder-data/). Protect payment data sent to the provider, check the provider's compliance and define shared responsibilities.
+
+**Exam traps.** Service code = CHD; card verification code = SAD. A merchant cannot save the verification code for repeat purchases. An ordinary bank account number is not a PAN; [PCI DSS applies to payment card data](https://www.pcisecuritystandards.org/faqs/1335/), not bank account data generally.
 
 #### Six goals and 12 requirements
 
@@ -401,6 +405,8 @@ European Union (EU) privacy regulation. Adopted in 2016; applicable since **25 M
 | Monitor and test | **10** | Log and monitor access to systems and cardholder data. |
 | | **11** | Regularly test security of systems and networks. |
 | Maintain a security policy | **12** | Support information security with organization-wide policies and programs. |
+
+**Due care** — implement appropriate controls and document the approved procedures. **Due diligence** — regularly verify their effectiveness and keep controls and documentation current; documentation alone is not proof of effectiveness.
 
 #### Ongoing compliance
 
@@ -1092,6 +1098,8 @@ Follow the approved plan. Obtain approval before expanding the scope. Choose the
 A risk management framework provides a consistent approach to assessing, treating, monitoring and reviewing organizational risks.
 
 **Exam focus (Lecture 29).** Know the seven NIST RMF steps in order and what happens in each. Understand the eight ISO 31000 principles and the five COSO ERM components; Dion says detailed ISO 31000 framework and process steps need not be memorized.
+
+**Lectures 32–33:** [PCI DSS requirements and assessment](#payment-card-industry-data-security-standard-pci-dss) are covered in Section 1.4 to avoid repeating the same industry standard here.
 
 #### National Institute of Standards and Technology (NIST) Risk Management Framework (RMF)
 
