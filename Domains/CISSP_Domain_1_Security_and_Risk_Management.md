@@ -1054,6 +1054,8 @@ Tiers describe rigor; they are not maturity ratings, assurance levels or percent
 
 **Govern, Identify, Protect, Detect, Respond, Recover** (six concurrent functions, not workflow steps).
 
+**Purpose and conceptual flow:** NIST Cybersecurity Framework (CSF) 2.0 helps organizations manage and reduce cybersecurity risk. **Govern** by setting cybersecurity strategy, policies, responsibilities and risk priorities; **Identify** the assets, suppliers and risks that need attention; **Protect** them through appropriate safeguards; **Detect** suspicious activity and security incidents; **Respond** by containing and managing incidents and communicating with stakeholders; and **Recover** by restoring affected systems and services and communicating recovery progress. The six functions work together continuously, not as fixed sequential steps; Govern guides the other five.
+
 > **Exam cues:** Creating backups = Protect; restoring from backup = Recover. In CSF 2.0, improvement from exercises is **Identify → Improvement**; putting response/recovery plans into action is Respond/Recover. Know components, tiers and functions, not detailed category or control mappings.
 
 #### ISO/IEC 27001:2022 and ISO/IEC 27002:2022
