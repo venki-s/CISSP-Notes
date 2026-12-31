@@ -558,6 +558,16 @@ Other categories are reference material.
 
 > **Exam cue:** If a German employer stores payroll data in Germany but grants an Indian vendor remote access, that access can still count as an international transfer even without a download.
 
+#### GDPR international data transfer mechanisms (practice question)
+
+- **[Binding Corporate Rules (BCRs)](https://commission.europa.eu/law/law-topic/data-protection/international-dimension-data-protection/binding-corporate-rules-bcr_en)** — Approved and enforceable privacy rules for international transfers within a multinational corporate group.
+- **[Standard Contractual Clauses (SCCs)](https://commission.europa.eu/law/law-topic/data-protection/international-dimension-data-protection/standard-contractual-clauses-scc_en)** — European Commission-approved contractual clauses providing safeguards for transfers to organizations outside the European Economic Area. Appropriate for transfers between independent business partners; additional assessment and safeguards may be required.
+- **EU–US Safe Harbor** — Former transfer mechanism; invalidated in 2015.
+- **EU–US Privacy Shield** — Replaced Safe Harbor; invalidated in 2020.
+- **[EU–US Data Privacy Framework (DPF)](https://commission.europa.eu/law/law-topic/data-protection/international-dimension-data-protection/eu-us-data-transfers_en)** — Adequacy-based transfer mechanism introduced in 2023 for eligible, participating US organizations.
+
+> **Exam cue:** Intra-group international transfer → BCR; transfer between independent business partners → SCC (where appropriate); Safe Harbor and Privacy Shield → obsolete. The DPF is distinct from Privacy Shield.
+
 ### Cybercrime and threat actors
 
 > **CISSP exam focus (Dion):** Distinguish cybercrime from a data breach, recognize threat actor and attack types, and understand intentional disruption, intentional destruction and hacktivism.
