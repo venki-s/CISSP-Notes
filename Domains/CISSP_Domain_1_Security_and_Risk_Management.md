@@ -70,6 +70,18 @@ All four canons are mandatory. Dion emphasizes that the situation determines whi
 
 **Reference table:** [Four ethical canons](CISSP_Domain_1_Reference_Tables.md#ethical-canons).
 
+### Ethics complaints — standing of the complainant
+
+Under [ISC2's Ethical Complaint Procedures](https://www.isc2.org/ethics), who can file a complaint depends on the canon allegedly violated. The complainant must claim to have been harmed by the alleged conduct.
+
+- **Canons I and II** — Any member of the public.
+- **Canon III** — Principals (those with an employer or contractor relationship with the certificate holder).
+- **Canon IV** — Other certified or licensed professionals who also subscribe to a professional code of ethics.
+
+Complaints must identify the relevant canon and be submitted in writing as a sworn affidavit.
+
+> **Exam cue (practice question):** I and II → Public; III → Principals; IV → Professionals. Disclosing confidential CISSP exam content violates Canon IV; a qualifying professional can file an ethics complaint.
+
 ### Applying the canons to a software release
 
 - **I — Public safety.** Escalate a defect that could put patients at risk, even if the release is delayed.
