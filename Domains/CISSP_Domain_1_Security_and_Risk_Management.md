@@ -821,505 +821,426 @@ Have employees acknowledge and sign applicable agreements before granting access
 
 ## 1.9 Risk management concepts
 
-*Jason Dion · Section 4*
+*Jason Dion · Sections 4–6 · Lectures 23–26, 29–34, 36–39*
 
 ### Purpose and exam focus
 
-*Jason Dion · Section 4 · Lecture 23*
+*Lecture 23 — Risk Management Concepts*
 
-**CISSP exam focus (Dion).** Understand the purpose of risk management, definitions of threat and vulnerability, the conceptual risk formula, and the four activities (Frame, Assess, Respond, Monitor).
+**Risk management** identifies, assesses, responds to and monitors risks to reduce them to an acceptable level and support business objectives.
 
-**Risk management** identifies, assesses, responds to and monitors risk to reduce it to an acceptable level while supporting business objectives and demonstrating due care and due diligence.
+- **Risk appetite** — overall amount and types of risk the organization is willing to take to achieve its objectives.
+- **Risk tolerance** — acceptable limits for a particular risk or objective.
+- **Risk ownership** — senior management establishes appetite and tolerance; authorized business/risk owners choose responses and accept residual risk. Security professionals assess risk and recommend controls.
+- **Due care** — implement reasonable protection; **due diligence** — assess, monitor and improve that protection over time.
 
 ### Risk formula
 
-Dion’s shorthand is **Risk = Threat × Vulnerability**. This is a **conceptual relationship**, not a numerical calculation: a threat can cause harm when it exploits a weakness.
+**Risk = Threat × Vulnerability** (Dion's conceptual formula, not a numerical calculation).
 
-| Concept | What to ask | Payroll example |
+| Concept | Unique meaning | Payroll example |
 |---|---|---|
-| [Threat](https://csrc.nist.gov/glossary/term/threat) | What could harm people or assets? | A power outage. |
-| [Vulnerability](https://csrc.nist.gov/glossary/term/vulnerability) | What weakness makes harm possible? | The payroll server has no backup power. |
-| [Risk](https://csrc.nist.gov/glossary/term/risk) | What loss could result? | An outage could delay salary payments. |
+| [**Threat**](https://csrc.nist.gov/glossary/term/threat) | Potential cause of harm. | Power outage. |
+| [**Vulnerability**](https://csrc.nist.gov/glossary/term/vulnerability) | Weakness that permits harm. | No backup power. |
+| [**Risk**](https://csrc.nist.gov/glossary/term/risk) | Potential loss when a threat exploits a weakness. | Delayed salary payments. |
 
-**Exam cue.** To assess the risk level, consider **likelihood** (how likely a delay is) and **impact** (how much harm it would cause). A threat without a relevant weakness, or a weakness without a relevant threat, does not establish a specific risk scenario; unknown threats and vulnerabilities may still exist.
+**Exam cue.** A risk scenario requires a relevant threat and vulnerability. Assess the risk level using **likelihood and impact**. Unknown threats or weaknesses may still exist.
 
 ### Four risk management activities
 
-[National Institute of Standards and Technology (NIST) Special Publication (SP) 800-39](https://csrc.nist.gov/pubs/sp/800/39/final) describes **Frame → Assess → Respond → Monitor**, an ongoing cycle. Risk framing produces the organization's risk management strategy and informs all other activities.
-
-| Activity | Unique purpose | Payroll example |
-|---|---|---|
-| **Frame** | Define the risk strategy, context, priorities and tolerance. | Agree what level of payroll disruption is acceptable. |
-| **Assess** | Identify threats, vulnerabilities, likelihood and impact. | Determine the likelihood and impact of a power outage. |
-| **Respond** | Choose and implement an appropriate risk response. | Install backup power or arrange alternate processing. |
-| **Monitor** | Verify effectiveness and compliance; reassess as risks change. | Test backup power and review outage results. |
-
-**Risk appetite** — the overall types and amount of risk the organization is willing to accept in pursuit of its objectives. **Risk tolerance** — the acceptable level or limits of risk for those objectives.
-
-**Exam cue.** Senior management establishes risk appetite and tolerance. Business/risk owners and authorized decision-makers decide how to respond to or accept risk; security professionals identify, assess and recommend safeguards. Do not independently accept risk on management's behalf.
-
-### Risk assessment
-
-*Jason Dion · Section 6 · Lecture 34 — Understanding Risk Assessments*
-
-**Purpose:** Identify and analyze risks affecting organizational assets and business objectives so management can make informed risk decisions. Evaluate likelihood and business impact against risk tolerance; consider whether the same risk affects other systems or business functions.
-
-**Risk assessment vs. risk analysis:** The assessment identifies, analyzes and evaluates risks; analysis estimates their likelihood and impact. Dion notes that the terms are often used interchangeably in exam questions.
-
-[National Institute of Standards and Technology (NIST) Special Publication (SP) 800-30, Revision 1](https://csrc.nist.gov/pubs/sp/800/30/r1/final) breaks the **Assess** activity of risk management into four steps.
-
-| Step | What to do |
-|---|---|
-| 1. **Prepare** | Start with the organization’s risk frame. Define the purpose, scope, assumptions, constraints, information sources and assessment method. |
-| 2. **Conduct** | Identify **threat sources and events**, then **vulnerabilities and predisposing conditions**. Estimate the **likelihood** of harm and the **magnitude of impact**. Combine them to determine and prioritize **risks**. |
-| 3. **Communicate and share results** | Report risks, business impacts and uncertainties in clear business language to senior management or authorized risk decision-makers. |
-| 4. **Maintain** | Monitor changes in threats, systems and controls; verify the effectiveness of risk responses and update the assessment as risks change. |
-
-**Conducting the assessment:** Threat source → threat event → vulnerability and predisposing conditions → likelihood → impact → risk.
-
-| Risk factor | Payroll example |
-|---|---|
-| **Threat source** — what can cause harm? | A storm; for an adversary, consider capability, intent and targeting. |
-| **Threat event** — what could happen? | A power outage. |
-| **Vulnerability** — what weakness makes harm possible? | The payroll server lacks backup power. |
-| **Predisposing condition** — what increases or decreases susceptibility? | The site is in a storm-prone region. |
-| **Likelihood** — how likely is the event, and how likely is harm if it occurs? | Estimate the chance of an outage and resulting payroll disruption, considering existing safeguards. |
-| **Impact** — how serious is the business harm? | Delayed salaries and disruption to other services using the same power supply. |
-| **Risk** — combine likelihood and impact. | Prioritize the outage risk and compare it with acceptable downtime and risk tolerance. |
-
-**Exam focus (Dion):** Know the purpose of risk assessment and the four NIST SP 800-30 steps in order. The assessment informs management's risk response; it does not authorize the assessor to accept risk.
-
-### Risk analysis methods
-
-*Jason Dion · Section 6 · Lecture 36 — Conducting Risk Assessments*
-
-| Method | When to use | Example |
-|---|---|---|
-| **Qualitative** | Quickly prioritize risks using expert judgment, evidence and defined categories (low, moderate, high). Useful when reliable monetary estimates are unavailable. | A payroll delay has **high** impact. |
-| **Quantitative** | Estimate frequency and loss in measurable units (often money); compare the costs and benefits of safeguards. More data and effort are needed. | A web server incident costs **\$15,000** on average. |
-| **Hybrid** | Combine qualitative ranking with quantitative estimates, where data and policy permit. | Rank risks first, then estimate annual losses for the highest priorities. |
-
-**Delphi technique.** A diverse group of subject matter experts answers questionnaires independently and anonymously. A facilitator shares a summary after each round so experts can revise their estimates toward consensus without pressure from senior or outspoken colleagues.
-
-**Plot qualitative results:** Use the [likelihood and impact matrix](#likelihood-and-impact-matrix). For example, very high likelihood (5) × moderate impact (3) = **15** in the illustrative matrix. Numerical rankings are **semi-quantitative** (ordinal scores), not monetary loss estimates. Follow the organization's risk criteria rather than arbitrarily rounding scores.
-
-#### Cost–benefit analysis (CBA)
-
-**Dion's web server example:** A server is valued at \$30,000; an incident causes an estimated 50% loss. A Web Application Firewall (WAF) costing \$30,000 per year reduces expected incidents from 10 to 3.
-
-| Measure | Calculation or meaning | Before safeguard | After safeguard |
-|---|---|---:|---:|
-| **Asset Value (AV)** | Total monetary value, including relevant hardware, software, labor, restoration and maintenance costs. | \$30,000 | \$30,000 |
-| **Exposure Factor (EF)** | Proportion of value lost in one incident. Convert 50% to 0.50. | 50% | 50% |
-| **Single Loss Expectancy (SLE)** | SLE = AV × EF | \$15,000 | \$15,000 |
-| **Annualized Rate of Occurrence (ARO)** | Expected incidents per year (once every four years = 0.25). | 10 | 3 |
-| **Annualized Loss Expectancy (ALE)** | ALE = SLE × ARO | \$150,000 | \$45,000 |
-
-**Annual Cost of Safeguard (ACS)** = \$30,000/year.
-
-- **Annual loss avoided** = ALE before − ALE after = \$150,000 − \$45,000 = **\$105,000**.
-- **Net annual benefit** = (ALE before − ALE after) − ACS = \$105,000 − \$30,000 = **\$75,000**.
-- **Total annual expected cost after treatment** = residual ALE + ACS = \$45,000 + \$30,000 = **\$75,000**.
-
-**Exam cues.** The WAF reduces **frequency**, not loss per incident. The break-even annual safeguard cost is **\$105,000**, the expected annual loss reduction. ALE is an estimate, not a guaranteed loss or required cash reserve.
-
-Dion's rule of thumb is to avoid disproportionate safeguard spending relative to asset value. Do not treat the asset's purchase price as an absolute cap: recurring losses, business impact, mandatory requirements and safety may justify additional spending. Management compares alternatives and accepts the remaining risk only if authorized and appropriate.
-
-**Exam focus (Dion):** Know when to use each assessment method, the quantitative formulas (AV, EF, SLE, ARO, ALE and ACS), the Delphi technique and how to interpret qualitative matrix results.
-
-### Risk responses
-
-*Jason Dion · Section 4 · Lecture 24 — Risk Response and Monitoring*
-
-**CISSP exam focus (Dion).** Know each response and when it is appropriate, the purpose of monitoring and continuous improvement, and how risk heat maps support decisions. Management decides and is accountable; security professionals provide assessment findings and recommendations.
-
-| Response | When to use | Payroll example |
-|---|---|---|
-| **Mitigation (reduction)** | Reduce the likelihood or impact to an acceptable level. | Install backup power to reduce payroll outages. |
-| **Transfer (assignment)** | Shift specified financial losses or contractual responsibilities to another party. | Purchase insurance covering eligible losses or contract with a service provider. |
-| **Deterrence** | Discourage an attempted harmful action; a form of mitigation. | Display a warning that unauthorized access is monitored. |
-| **Avoidance** | Eliminate the specific risk by not undertaking or by discontinuing the activity that creates it. | Do not deploy an unnecessary internet-facing payroll server. |
-| **Acceptance** | Make an informed decision to retain risk within tolerance when further treatment is not justified. | Management accepts the remaining outage risk after reasonable safeguards. |
-
-**Exam distinctions:**
-
-- **Transfer** does not eliminate risk or transfer the organization's ultimate accountability.
-- **Mitigation** reduces risk; **avoidance** removes the activity creating the specific risk.
-- **Residual risk** is the risk remaining after treatment. Authorized management must explicitly accept it or choose further treatment. Simply ignoring a known risk is not sound risk management.
-
-### Risk monitoring and continuous improvement
+[National Institute of Standards and Technology (NIST) Special Publication (SP) 800-39](https://csrc.nist.gov/pubs/sp/800/39/final) — **Frame → Assess → Respond → Monitor**. Framing guides the other activities throughout the cycle.
 
 | Activity | Purpose |
 |---|---|
-| **Monitor and measure** | Verify controls remain effective and [residual risk](https://csrc.nist.gov/glossary/term/residual_risk) remains within tolerance. Check logs, metrics, and compliance with policies, laws and regulations. |
-| **Reassess** | Perform follow-on assessments periodically and after business, technology or threat changes. Re-evaluate likelihood, impact and cost–benefit as new information becomes available. |
-| **Improve** | Update the response and controls when needed, verify the changes, and repeat monitoring. |
+| **Frame** | Set the risk strategy, context, priorities and tolerance. |
+| **Assess** | Identify threats and vulnerabilities; estimate likelihood and impact. |
+| **Respond** | Choose and implement a risk response. |
+| **Monitor** | Verify effectiveness and compliance; reassess as risks change. |
 
-**Example.** After installing a web application firewall, review its logs and retest protections. If a new application or interface changes the risk, reassess and update the firewall rules.
+### Risk assessment
 
-**Exam cue.** Risk management is continuous, not a one-time activity. Ongoing monitoring and improvement demonstrate due diligence.
+*Lecture 34 — Understanding Risk Assessments*
 
-### Information Security Continuous Monitoring (ISCM)
+**Purpose:** Provide management with evidence for informed risk decisions. Risk assessment identifies, analyzes and evaluates risks; risk analysis estimates likelihood and impact. Dion notes that the terms are often used interchangeably on the exam.
 
-*Jason Dion · Section 4 · Lecture 26 — Continuous Monitoring*
+[NIST SP 800-30, Revision 1](https://csrc.nist.gov/pubs/sp/800/30/r1/final) — four steps in order:
 
-Maintain ongoing awareness of organizational risk and security posture by evaluating the effectiveness of **administrative, technical (logical) and physical controls against current threats and vulnerabilities**.
-
-- **Continuous monitoring vs. log monitoring:** Security Information and Event Management (SIEM) and log reviews provide evidence, but ISCM evaluates all control types, not just system events.
-- **Due care** implements appropriate safeguards; **due diligence** regularly checks their effectiveness and improves them as risks change.
-- Monitoring records (control baseline, previous results and last review) support audits, security tests and risk assessments.
-
-**Continuous** means checking often enough to act in time. Monitoring frequency depends on risk and control criticality; not every control needs real-time monitoring.
-
-#### Monitoring strategy
-
-| Element | Question | Example for critical patches |
-|---|---|---|
-| **Scope** | What do we check? | All 50 internet-facing web servers. |
-| **Method** | How do we check (automated or manual)? | Scan for missing patches and validate the results where necessary. |
-| **Frequency** | How often do we check? | Daily and after major changes. |
-| **Metric** | How do we measure success or compliance? | Percentage of servers with no overdue critical patches. |
-
-Document these four elements and the success targets in the **continuous monitoring plan**. Include production, recovery sites and third-party services where relevant.
-
-#### Six-step monitoring cycle (NIST SP 800-137)
-
-1. **Define** a strategy based on risk tolerance, asset criticality and business impact.
-2. **Establish** the monitoring program: scope, methods, frequencies, metrics and targets.
-3. **Implement** the monitoring program: perform checks and collect evidence.
-4. **Analyze and report** findings to senior management. If 47 of 50 servers meet the deadline, compliance is **94%** against an example target of **100%**.
-5. **Respond** to findings based on authorized risk decisions; for example, install overdue patches on the three affected servers and verify the fixes.
-6. **Review and update** the strategy and program as risks and business needs change, then repeat the cycle.
-
-#### Continuous monitoring references
-
-- [National Institute of Standards and Technology (NIST) Special Publication (SP) 800-137](https://csrc.nist.gov/pubs/sp/800/137/final) explains how to build and run a **continuous monitoring program**.
-- [ISO/IEC 27004](https://www.iso.org/standard/64120.html) from the International Organization for Standardization (ISO) and the International Electrotechnical Commission (IEC) covers **monitoring, measurement, analysis and evaluation** of security performance and the effectiveness of an Information Security Management System (ISMS).
-
-**Exam cue (Dion):** Understand ISCM's purpose and remember the six NIST steps in order. The three tiers (organization → mission/business processes → information systems) explain how strategy guides controls and monitoring feeds back into strategy; Dion explicitly says the tier details need not be memorized.
-
-
-### Risk maturity and heat maps
-
-A [Risk Maturity Model (RMM)](https://www.rims.org/resources-and-tools/tools/risk-maturity-model) assesses how well an organization manages risk. A **heat map** uses color to display results.
-
-| Chart | What to read |
+| Step | Unique purpose |
 |---|---|
-| Dion’s maturity heat map | Horizontal axis = **proactivity**, vertical axis = **effectiveness**, color = **average coverage score**. |
-| Typical risk heat map | **Likelihood** and **impact** determine the risk rating shown by color. |
+| 1. **Prepare** | Define purpose, scope, assumptions, constraints, information sources and assessment approach. |
+| 2. **Conduct** | Identify and analyze risks; determine and prioritize their level. |
+| 3. **Communicate and share results** | Present findings, uncertainties and business impact to decision-makers. |
+| 4. **Maintain** | Monitor risk and update the assessment when conditions change. |
+
+**Conducting the assessment:** Threat source → threat event → vulnerabilities and predisposing conditions → likelihood → impact → risk.
+
+| Factor | Example |
+|---|---|
+| **Threat source** | Storm; for an adversary, consider capability, intent and targeting. |
+| **Threat event** | Power outage. |
+| **Vulnerability** | Payroll server has no backup power. |
+| **Predisposing condition** | Site is in a storm-prone region. |
+| **Likelihood** | Chance of an outage and resulting payroll disruption, considering controls. |
+| **Impact** | Delayed salaries and disruption of dependent services. |
+
+Combine likelihood and impact; compare risks with business risk tolerance. The assessment informs a decision, but does not authorize the assessor to accept risk.
+
+### Risk analysis methods
+
+*Lecture 36 — Conducting Risk Assessments*
+
+| Method | When to use | Output |
+|---|---|---|
+| **Qualitative** | Quick prioritization using expert judgment and defined categories; useful when monetary data is limited. | Low, moderate, high. |
+| **Quantitative** | Estimate measurable frequency and financial loss; compare safeguard costs and benefits. | Expected annual monetary loss. |
+| **Hybrid** | Combine qualitative ranking with quantitative estimates where reliable data exists. | Prioritized risks and selected financial estimates. |
+
+**Delphi technique** — experts submit anonymous, independent estimates in repeated rounds. A facilitator summarizes responses to help the group reach consensus without peer or authority bias.
+
+#### Cost–benefit analysis (CBA)
+
+**Example from Dion:** A web server is worth \$30,000; an incident causes 50% loss. A Web Application Firewall (WAF) costing \$30,000/year reduces expected incidents from 10 to 3 per year.
+
+| Measure | Formula or meaning | Before | After |
+|---|---|---:|---:|
+| **Asset Value (AV)** | Monetary value, including relevant replacement, restoration and business costs. | \$30,000 | \$30,000 |
+| **Exposure Factor (EF)** | Proportion lost per incident. | 50% | 50% |
+| **Single Loss Expectancy (SLE)** | AV × EF | \$15,000 | \$15,000 |
+| **Annualized Rate of Occurrence (ARO)** | Expected incidents/year (once in 4 years = 0.25). | 10 | 3 |
+| **Annualized Loss Expectancy (ALE)** | SLE × ARO | \$150,000 | \$45,000 |
+
+**Annual Cost of Safeguard (ACS)** = \$30,000/year.
+
+- **Annual loss avoided** = ALE before − ALE after = \$105,000.
+- **Net annual benefit** = (ALE before − ALE after) − ACS = **\$75,000**.
+- **Total annual expected cost after treatment** = residual ALE + ACS = \$75,000.
+
+**Exam cues.** The WAF reduces **frequency (ARO)**, not loss per incident (SLE). The break-even safeguard cost is \$105,000/year. ALE estimates expected loss, not guaranteed loss.
+
+For discretionary controls, weigh **cost, benefit and security**. Spend less than the expected benefit where practical; consider business impact and mandatory requirements, not just the purchase price of the asset.
+
+### Risk responses
+
+*Lecture 24 — Risk Response and Monitoring*
+
+| Response | Unique purpose | Example |
+|---|---|---|
+| **Mitigation (reduction)** | Reduce likelihood or impact. | Install backup power. |
+| **Transfer (assignment)** | Shift specified financial loss or contractual responsibility. | Purchase insurance. |
+| **Deterrence** | Discourage harmful action; a form of mitigation. | Display a login warning banner. |
+| **Avoidance** | Stop or do not undertake the activity creating the risk. | Do not deploy an unnecessary internet-facing server. |
+| **Acceptance** | Make an informed decision to retain risk within authorized limits. | Accept remaining outage risk after safeguards. |
+
+- **Mitigation vs. avoidance:** Reduce risk vs. remove the activity creating the specific risk.
+- **Transfer** does not transfer ultimate organizational accountability.
+- **[Residual risk](https://csrc.nist.gov/glossary/term/residual_risk)** — risk remaining after treatment. Management accepts it explicitly or chooses further treatment; ignoring risk is not sound acceptance.
+
+### Risk monitoring and continuous improvement
+
+Monitor control effectiveness and compliance; reassess likelihood, impact and cost–benefit periodically and after changes; improve controls and retest. For example, review the WAF's effectiveness when a new application is deployed.
+
+#### Risk maturity and heat maps
+
+A [Risk Maturity Model (RMM)](https://www.rims.org/resources-and-tools/tools/risk-maturity-model) assesses how well an organization manages risk. Dion's maturity heat map shows **proactivity × effectiveness**, with color indicating average coverage. A typical risk heat map instead shows **likelihood × impact**.
 
 #### Likelihood and impact matrix
 
-Find the **likelihood** row and the **impact** column. The labels are qualitative. Multiplying their 1–5 ratings gives a **semi-quantitative** score for comparing priorities. The colors follow the course example.
+Ratings from 1 to 5 give an illustrative **semi-quantitative** score (not a monetary loss estimate).
 
 | Likelihood ↓ / Impact → | Very low (1) | Low (2) | Moderate (3) | High (4) | Very high (5) |
 |---|:---:|:---:|:---:|:---:|:---:|
-| **Very high (5)** | 🟨 5 | 🟧 10 | 🟧 **15** | 🟥 20 | 🟥 25 |
+| **Very high (5)** | 🟨 5 | 🟧 10 | 🟧 15 | 🟥 20 | 🟥 25 |
 | **High (4)** | 🟨 4 | 🟨 8 | 🟧 12 | 🟧 16 | 🟥 20 |
 | **Moderate (3)** | 🟩 3 | 🟨 6 | 🟨 9 | 🟧 12 | 🟧 15 |
 | **Low (2)** | 🟩 2 | 🟨 4 | 🟨 6 | 🟨 8 | 🟧 10 |
 | **Very low (1)** | 🟩 1 | 🟩 2 | 🟩 3 | 🟨 4 | 🟨 5 |
 
-**Exam cue.** Very high likelihood (5) × moderate impact (3) = **15** (orange). Reversing the ratings gives the same score, but the second scenario has more severe consequences.
-
-**Monitoring cue.** Re-score risks as conditions change. Prioritize risks outside the organization’s risk tolerance (often orange/red in the course example) for review and treatment. Color thresholds are organization-specific, not universal.
+**Exam cue.** Likelihood 5 × impact 3 = 15; reversing them gives the same score but more severe consequences. Re-score risks when conditions change; prioritize risks outside tolerance. Color thresholds depend on organizational criteria.
 
 ### Defense in depth and security controls
 
-*Jason Dion · Section 4 · Lecture 25 — Controls and Countermeasures*
+*Lecture 25 — Controls and Countermeasures*
 
-**CISSP exam focus (Dion).** Know the three control categories, seven control functions and how to select the appropriate safeguard for a scenario. Controls must reduce risk, support the business and comply with governance. Evaluate **cost, benefit and security** (see [Control evaluation](#control-evaluation)).
-
-[Defense in depth](https://csrc.nist.gov/glossary/term/defense_in_depth) combines layers of administrative, technical and physical controls. If an intruder passes the data center door, technical access controls can still protect the server.
+[**Defense in depth**](https://csrc.nist.gov/glossary/term/defense_in_depth) — use multiple layers of protection so that failure of one does not expose the asset. Controls must reduce risk, support the business and comply with governance.
 
 #### Three control categories — how they work
 
 | Category | Unique characteristic | Example |
 |---|---|---|
-| **Administrative (soft/process)** | Policies, standards, procedures and management actions. | Configuration standards and manual audit-log review. |
-| **Technical (logical)** | Technology-based safeguards enforced by systems. | Identity and Access Management (IAM), firewalls and authentication. |
-| **Physical** | Protect facilities, equipment and people through physical measures. | Locks, alarms and security guards. |
+| **Administrative (soft/process)** | Policies, procedures and people-based processes. | Configuration standards; manual log review. |
+| **Technical (logical)** | Technology-enforced safeguards. | Identity and Access Management (IAM); firewalls. |
+| **Physical** | Protect people, facilities and equipment. | Locks, alarms, guards. |
 
 #### Seven control functions — what they do
 
-| Function | Unique purpose | Example and category |
+| Function | Unique purpose | Example |
 |---|---|---|
-| **Deterrent** | Discourage an unauthorized action. | Restricted-area sign (physical); login warning banner (technical). |
-| **Preventive** | Stop an unauthorized action before it occurs. | IAM denies unauthorized access (technical); configuration standard requires disabling unused services (administrative). |
-| **Detective** | Discover unauthorized activity or a violation. | Door alarm (physical); automated logging (technical); auditor reviewing logs (administrative). |
-| **Corrective** | Correct a detected problem or violation. | Guard removes an intruder (physical); manager reprimands an employee for misuse (administrative). |
-| **[Compensating](https://csrc.nist.gov/glossary/term/compensating_security_control)** | Provide comparable protection when a required control cannot be implemented as specified. | Gateway enforces Multi-Factor Authentication (MFA) for a legacy application that cannot implement it directly (technical). |
-| **Directive** | Instruct personnel to follow required behavior. | Security policy directs employees to report incidents (administrative). |
-| **Recovery** | Restore data, systems or operations after disruption. | Restore a failed server from backup (technical). |
+| **Deterrent** | Discourage unauthorized action. | Warning sign or login banner. |
+| **Preventive** | Stop unauthorized action before it occurs. | Deny unauthorized access. |
+| **Detective** | Identify unauthorized activity. | Door alarm or log review. |
+| **Corrective** | Correct a detected problem. | Guard removes an intruder. |
+| **[Compensating](https://csrc.nist.gov/glossary/term/compensating_security_control)** | Provide comparable protection when the required control cannot be implemented as specified. | Gateway enforces Multi-Factor Authentication (MFA) for a legacy application that cannot support it directly. |
+| **Directive** | Instruct people to follow required behavior. | Policy mandates incident reporting. |
+| **Recovery** | Restore data, systems or operations. | Restore a server from backup. |
 
 **Exam distinctions:**
 
-- A single control can serve multiple functions. Classify the **specific action and intended purpose** in the question.
-- A visible guard **deters**, an alarm **detects**, and a responding guard **corrects**.
-- A policy **directs** behavior; stated penalties can **deter** violations.
-- MFA is normally **preventive**; it is **compensating** when used as an alternative to a required control that cannot be implemented directly.
-- **Corrective** addresses the problem; **recovery** restores normal operations.
+- Category is **how** a control works; function is **what** it achieves. The same control can have multiple functions.
+- Visible guard = deterrent; door alarm = detective; responding guard = corrective.
+- Policy instructs = directive; stated penalties discourage = deterrent.
+- MFA is normally preventive; it is compensating when used as an alternative to a required control that cannot be implemented directly.
+- Corrective fixes a problem; recovery restores operations.
+
+### Information Security Continuous Monitoring (ISCM)
+
+*Lecture 26 — Continuous Monitoring*
+
+Maintain ongoing awareness of security posture by assessing **all three control categories** against current threats and vulnerabilities. Security Information and Event Management (SIEM) and logs contribute evidence, but ISCM is not merely log monitoring. Continuous means frequent enough to respond to risk, not necessarily real-time.
+
+#### Monitoring strategy
+
+| Element | Question | Patch-management example |
+|---|---|---|
+| **Scope** | What is monitored? | Internet-facing servers. |
+| **Method** | How is it assessed? | Scans and manual validation. |
+| **Frequency** | How often? | Daily, and after major changes. |
+| **Metric** | How is effectiveness measured? | Percentage of servers without overdue critical patches. |
+
+Document these elements and targets in the continuous monitoring plan. Consider production, recovery and third-party environments as applicable.
+
+#### Six-step monitoring cycle (NIST SP 800-137)
+
+[NIST SP 800-137](https://csrc.nist.gov/pubs/sp/800/137/final) — know the steps in order.
+
+| Step | Purpose |
+|---|---|
+| 1. **Define** | Set the strategy based on risk tolerance and asset criticality. |
+| 2. **Establish** | Define scope, methods, frequencies, metrics and targets. |
+| 3. **Implement** | Collect monitoring data and evidence. |
+| 4. **Analyze and report** | Evaluate results and communicate findings to management. |
+| 5. **Respond** | Act on authorized risk decisions and verify corrective actions. |
+| 6. **Review and update** | Adjust the strategy and program as risks change; repeat. |
+
+**Related standard:** [ISO/IEC 27004](https://www.iso.org/standard/64120.html) (International Organization for Standardization / International Electrotechnical Commission) — monitoring, measurement, analysis and evaluation of information security performance and Information Security Management System (ISMS) effectiveness.
+
+**Exam focus (Dion):** Know the purpose and six steps of ISCM. The three tiers (organization → mission/business processes → information systems) explain the flow of strategy and monitoring feedback; detailed tier responsibilities need not be memorized.
 
 ### Control assessments
 
-*Jason Dion · Section 6 · Lecture 37 — Control Assessments; Lecture 38 — Privacy Control Assessments*
+*Lectures 37–38 — Control Assessments and Privacy Control Assessments*
 
-A **control assessment** formally evaluates whether a control is correctly implemented, effective and meets requirements. Assess during development and before production deployment; continue assessing through [continuous monitoring](#information-security-continuous-monitoring-iscm) after deployment.
+A control assessment verifies whether a control is correctly implemented, effective and meets requirements. Assess before production and throughout the system life cycle.
 
-**Exam focus (Dion):** Distinguish security and privacy assessments, know the privacy assessment sequence (PTA → PIA → PCA), the four NIST SP 800-53A activities, and the three assessment methods: examine, interview and test. For privacy laws, focus particularly on General Data Protection Regulation (GDPR) and Health Insurance Portability and Accountability Act (HIPAA).
+**Privacy focus:** [Personally Identifiable Information (PII)](https://csrc.nist.gov/glossary/term/personally_identifiable_information) identifies a person alone or in combination with other data. Dion emphasizes the General Data Protection Regulation (GDPR) and Health Insurance Portability and Accountability Act (HIPAA).
 
-[**Personally Identifiable Information (PII)**](https://csrc.nist.gov/glossary/term/personally_identifiable_information) can identify someone on its own or in combination with other data.
-
-| Assessment | What it checks | Payroll example |
+| Assessment | Unique purpose | Payroll example |
 |---|---|---|
-| **[Security Control Assessment (SCA)](https://csrc.nist.gov/glossary/term/security_control_assessment)** | Throughout the system life cycle, verify that controls are implemented correctly, work as intended and meet security objectives. | Can a clerk approve their own change to an employee’s bank details? |
-| **[Privacy Threshold Analysis (PTA)](https://www.aphis.usda.gov/privacy/pta-pia-sorn)** | Screen a proposed system, project or process for Personally Identifiable Information (PII). Apply privacy requirements to decide **whether a Privacy Impact Assessment (PIA) is needed**. | Will the new management report link employees’ names to bank account numbers? |
-| **[Privacy Impact Assessment (PIA)](https://csrc.nist.gov/glossary/term/privacy_impact_assessment)** | Assess the **likelihood and severity of harm to individuals** from collecting or processing personal data. Compare safeguards against legal, regulatory and policy requirements. | Could exposing account numbers lead to fraud? Could the report omit them? |
-| **[Privacy Control Assessment (PCA)](https://csrc.nist.gov/glossary/term/privacy_control_assessment)** | Check whether **controls and procedures work** and protect personal data as required by regulations and organizational policies. | Does the report hide account numbers from managers both on screen and in downloads? |
+| **[Security Control Assessment (SCA)](https://csrc.nist.gov/glossary/term/security_control_assessment)** | Verify security control implementation and effectiveness. | Check that self-approval of bank changes is blocked. |
+| **[Privacy Threshold Analysis (PTA)](https://www.aphis.usda.gov/privacy/pta-pia-sorn)** | Screen for PII and decide whether a Privacy Impact Assessment is required. | Will a new report include employees' account numbers? |
+| **[Privacy Impact Assessment (PIA)](https://csrc.nist.gov/glossary/term/privacy_impact_assessment)** | Assess likelihood and severity of harm to individuals from personal data processing. | Could exposing those numbers lead to fraud? |
+| **[Privacy Control Assessment (PCA)](https://csrc.nist.gov/glossary/term/privacy_control_assessment)** | Verify privacy controls work and meet regulatory and policy requirements. | Are account numbers hidden from managers in screens and exports? |
 
-**Privacy assessment flow:** Suspect PII in a new or changed system → **PTA** (is a PIA required?) → **PIA** (what are the privacy risks?) → select and implement controls → **PCA** (do the controls work and meet privacy requirements?) → remediate, retest and monitor. Security and privacy controls may overlap; the difference is the objective being assessed.
+**Privacy flow:** Suspect PII → PTA → PIA (if required) → select and implement controls → PCA → remediate, retest and monitor.
 
 #### Privacy impact assessment checklist
 
-[NIST SP 800-122, Section 4.2.2](https://csrc.nist.gov/pubs/sp/800/122/final) recommends reviewing privacy risks, including loss of confidentiality, throughout the **System Development Life Cycle (SDLC)**.
-
-- **Collection and purpose** — What will the system collect? Why is each field needed? How will it be used?
-- **Sharing and protection** — Who receives the data, where is it stored and how is it secured?
-- **Evidence and decisions** — How can privacy protection be verified (e.g., access or audit logs)? Which alternatives reduce risk? Record how the assessment changed the system design or data collected.
-
-**Payroll decision.** Send account numbers to the bank for salary payments. Give managers only the departmental totals they need to review spending.
+[NIST SP 800-122](https://csrc.nist.gov/pubs/sp/800/122/final) — throughout the System Development Life Cycle (SDLC), ask: What personal data is collected, why and how is it used? Who receives it, where is it stored and how is it protected? Could less data be collected or shared? Document risks, alternatives and decisions.
 
 #### Control evaluation
 
-- **Cost** — For a discretionary control, aim to spend less than the expected benefit and keep the cost proportionate to the asset’s value. Mandatory requirements still apply.
-- **Benefit** — What business problem does the control solve? Independent approval helps prevent salary diversion.
-- **Security** — Does the control consistently reduce risk and meet governance requirements?
+Evaluate **cost** (proportionate to expected benefit), **benefit** (business problem solved) and **security** (risk reduction and compliance). Mandatory controls still apply.
 
 #### Security and privacy control assessment process
 
-[NIST SP 800-53A, Revision 5, Figure 7](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53Ar5.pdf#page=30) shows **four activities**. [Figure 8](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53Ar5.pdf#page=47) groups them into **three phases**. Preparation and planning both happen before testing begins. The process is the same for both security and privacy control assessments.
+[NIST SP 800-53A, Revision 5](https://csrc.nist.gov/pubs/sp/800/53/a/r5/final) uses the same four activities for security and privacy assessments; the first two are pre-assessment activities.
 
-**Memory aid (Dion):** Privacy Drives Continuous Assessment (PDCA) → **Prepare → Develop the plan → Conduct the assessment → Analyze the results.** Do not confuse this with the Plan–Do–Check–Act improvement cycle.
+**Memory aid (Dion):** Privacy Drives Continuous Assessment (PDCA) — **Prepare → Develop → Conduct → Analyze**. Different from the Plan–Do–Check–Act cycle.
 
-| Phase and activity | Organization | Assessment team |
-|---|---|---|
-| Pre-assessment · **1. Prepare** | Implement controls from the approved plans. Set objectives, scope and milestones. Assign staff and resources, notify stakeholders and agree on secure collaboration and communication (including protection of assessment evidence containing PII). | Confirm contacts and timing. Gather data flow diagrams and sample reports. Review business processes, system architecture, selected controls and relevant standards. |
-| Pre-assessment · **2. Develop the plan** | Involve senior leadership, weigh cost, schedule and performance, then **approve the assessment plan**. | Draft the plan from the security and privacy plans. Document the controls, tailored procedures, tests, evidence and schedule. |
-| Assessment · **3. Conduct** | Review the draft report and provide comments. | Follow the approved plan. Document gaps, threats, vulnerabilities and privacy risks. Recommend fixes in the draft and include the organization’s comments in the **final assessment report**. |
-| Post-assessment · **4. Analyze results** | Evaluate the risk of each finding, choose a response and update the risk assessment, security and privacy plans, and **Plan of Action and Milestones (POA&M)**. | Explain which controls fell short and recommend changes to reduce risk and meet privacy requirements. |
+| Step | What happens |
+|---|---|
+| 1. **Prepare** | Define objectives, scope, schedule and stakeholders; collect security/privacy plans and evidence. |
+| 2. **Develop the assessment plan** | Identify controls, procedures, test criteria and resources. Obtain approval before testing. |
+| 3. **Conduct** | Follow the approved plan, test controls, document findings and prepare the assessment report. |
+| 4. **Analyze results** | Evaluate deficiencies and risks; recommend remediation, prioritize by severity, update plans and obtain management decisions. |
 
-**Exam cue.** The **assessment report** records what the assessor found. The [**Plan of Action and Milestones (POA&M)**](https://pages.nist.gov/OSCAL/learn/concepts/layer/assessment/poam/) tracks the corrective work, who owns it and when it is due. The [**authorization package**](https://csrc.nist.gov/pubs/sp/800/37/r2/final) includes both, along with the updated security and privacy plans and an executive summary.
-
-#### Assessment planning
-
-| Plan element | Question | Payroll example |
-|---|---|---|
-| **Purpose and scope** | What will we assess and why? | Check approvals for bank account changes to prevent salary diversion. |
-| **Personnel** | Who is needed? | An assessor, a payroll clerk and an authorized approver. |
-| **Test criteria** | What counts as a pass or failure against the applicable requirements? | Pass only if the system blocks self-approval and allows a second authorized person to approve. |
-| **Procedures** | How will we check? | Submit two test changes. Try self-approval on one and independent approval on the other. |
-| **Dependencies** | What must be available first? | A test environment, two test accounts, fictitious records and access to logs. |
-| **Reference material** | Which rules and assessment standards apply? | Payroll policy, the separation of duties standard and applicable privacy regulations. |
-
-**Planning rule:** Agree on objective pass/fail criteria and obtain management approval before testing. Use repeatable procedures to compare results across releases and assessments. A scanner alone cannot verify privacy practices or prove compliance. For inherited cloud controls, confirm responsibility and obtain assurance rather than duplicating the provider’s tests unnecessarily.
+**Assessment planning:** Specify objectives and scope, personnel, objective pass/fail criteria, repeatable procedures, dependencies and reference standards. Protect assessment artifacts containing PII. Escalate out-of-scope findings before expanding tests.
 
 #### Conducting the assessment
 
-Follow the approved plan. Document an unexpected out-of-scope concern and escalate it for authorization before investigating further. Choose the appropriate [assessment methods from NIST SP 800-53A, Revision 5](https://csrc.nist.gov/pubs/sp/800/53/a/r5/final).
-
-| Method | How to gather evidence | Payroll example |
+| Method | How evidence is obtained | Example |
 |---|---|---|
-| **Examine** | Inspect existing records, policies or settings, usually without changing the system. | Read a log entry showing that the system blocked self-approval. |
-| **Interview** | Ask personnel how the control works. | Ask the clerk who can approve a change. |
-| **Test** | Exercise the control and compare actual and expected behavior. | Attempt self-approval with a test account and verify that the system blocks it. |
+| **Examine** | Inspect documentation, logs and configurations. | Review the approval audit log. |
+| **Interview** | Ask staff about the control or process. | Ask who can approve bank changes. |
+| **Test** | Exercise a control and compare actual with expected results. | Verify that the system blocks self-approval. |
 
-**Document** the expected and actual results for each check, supporting evidence, pass/fail decision and any gaps. Record necessary changes to test procedures rather than silently altering them mid-assessment.
-
-**Report** the scope, assessment approach, requirements tested, findings, evidence, identified risks and business impact to senior management or relevant stakeholders so risk owners can decide how to respond.
+**Exam trap:** NIST uses examine, interview and **test**; Payment Card Industry Data Security Standard (PCI DSS) uses examine, interview and **observe**. A scan alone does not establish compliance.
 
 #### Privacy remediation and monitoring
 
-**Finding.** The screen shows only departmental totals, but the spreadsheet a manager downloads still contains employee account numbers.
+- **Assessment report** — scope, approach, evidence, actual vs. expected results, findings, risks and business impact.
+- **[Plan of Action and Milestones (POA&M)](https://pages.nist.gov/OSCAL/learn/concepts/layer/assessment/poam/)** — tracks corrective actions prioritized by severity, owners, deadlines and resources (including applicable regulatory deadlines).
+- **Retest and monitor** — verify fixes using repeatable tests and Key Performance Indicators (KPIs). Example: after removing account numbers from a manager's payroll export, measure the percentage of exports exposing prohibited fields (target 0%).
 
-1. **Plan remediation (POA&M).** Prioritize findings by severity and risk to individuals. Assign each fix an owner, deadline and resources; account for any applicable regulatory deadlines.
-2. **Implement and retest.** Remove account numbers from the spreadsheet. Retest both views as a manager and confirm payroll can still pay employees.
-3. **Monitor and report.** Sample downloads periodically and repeat the same test after changes. Track a **Key Performance Indicator (KPI)**, such as the percentage of files containing prohibited fields (target: 0%), and report effectiveness and overdue fixes.
-
-**Exam cue.** Implementing privacy safeguards demonstrates due care; reassessing, correcting and monitoring them demonstrates due diligence. Know the process, not the specific collaboration tools or every supporting role in NIST’s tables.
+The assessor reports findings and recommends action; management makes risk decisions. Detailed assessment role assignments, collaboration tools and report templates are not memorization priorities.
 
 ### Risk management frameworks
 
-*Jason Dion · Section 5 · Lectures 29–33*
+*Lectures 29–33 — Risk and security frameworks*
 
-A risk management framework provides a consistent approach to assessing, treating, monitoring and reviewing organizational risks.
+| Framework or standard | Unique purpose |
+|---|---|
+| **NIST Risk Management Framework (RMF)** | Manage system and organizational security/privacy risk through control assessment and authorization. |
+| **NIST Cybersecurity Framework (CSF)** | Describe and communicate desired cybersecurity outcomes. |
+| **ISO/IEC 27001** | Requirements for a certifiable ISMS. |
+| **ISO/IEC 27002** | Guidance for selecting and implementing information security controls. |
+| **ISO 31000** | Guidance for managing all types of organizational risk. |
+| **COSO Enterprise Risk Management (ERM)** — Committee of Sponsoring Organizations of the Treadway Commission | Integrate enterprise risk with governance, strategy and performance. |
+| **Sherwood Applied Business Security Architecture (SABSA)** | Trace security architecture to business objectives. |
 
-**Exam focus (Lecture 29).** Know the seven NIST RMF steps in order and what happens in each. Understand the eight ISO 31000 principles and the five COSO ERM components; Dion says detailed ISO 31000 framework and process steps need not be memorized.
-
-**Lectures 32 and 39:** [PCI DSS requirements and assessments](#payment-card-industry-data-security-standard-pci-dss) are covered together in Section 1.4 to avoid duplicating the same industry standard.
+*Lectures 32 and 39:* [PCI DSS requirements and assessments](#payment-card-industry-data-security-standard-pci-dss) are consolidated in Section 1.4.
 
 #### National Institute of Standards and Technology (NIST) Risk Management Framework (RMF)
 
-[Special Publication (SP) 800-37, Revision 2](https://csrc.nist.gov/pubs/sp/800/37/r2/final) integrates security and privacy into the system life cycle. Revision 2 added **Prepare** to the six existing steps and made privacy risk explicit. Revisit earlier steps as risks change.
+*Lecture 29*
 
-| Step | What to do | Payroll example |
-|---|---|---|
-| 1. **Prepare** | Define the risk strategy, assign roles and identify shared control providers. | Name the payroll system owner and the team that manages access. |
-| 2. **Categorize** | Identify information types and rate and document the impact of losing confidentiality, integrity or availability as low, moderate or high. | If changing bank details could cause serious harm by redirecting salaries, rate the **integrity** impact **moderate**. |
-| 3. **Select** | Choose and tailor controls based on impact, risks and applicable requirements. | Require a second person to approve bank changes. |
-| 4. **Implement** | Put the controls in place and document how they work. | Configure the approval workflow and record the settings. |
-| 5. **Assess** | Test whether controls work as intended. | Verify that a clerk cannot approve their own change. |
-| 6. **Authorize** | The **Authorizing Official (AO)** decides whether to accept residual risk and permit operation. | The designated senior official approves or denies the payroll launch. |
-| 7. **Monitor** | Track changes in risks and control effectiveness over time. | Watch for self-approvals, especially after software updates. |
+[NIST SP 800-37, Revision 2](https://csrc.nist.gov/pubs/sp/800/37/r2/final) integrates security and privacy throughout the system life cycle. Revision 2 added **Prepare** to the earlier six steps.
 
-- **Inherited (common) controls:** Identify shared controls and their providers during Prepare, then select applicable controls. For example, a hosted payroll server can inherit the data center's door access control and fire suppression. Verify the coverage and evidence; the provider manages those controls, but the system owner remains responsible for addressing gaps.
-- **Authorization to Operate (ATO):** The Authorizing Official (AO), not the assessor, accepts residual risk and authorizes operation subject to conditions. Authorization may expire on a defined date or continue through ongoing authorization supported by monitoring; there is no universal duration.
-- **Continuous cycle:** If monitoring reveals that a control is ineffective, revisit Select (or an earlier step if necessary), implement and assess the revised controls, seek reauthorization when required, then continue monitoring.
-- **Due care** — select and implement appropriate protection; **due diligence** — assess and continually verify that the protection remains effective.
+| Step | Purpose |
+|---|---|
+| 1. **Prepare** | Establish risk strategy, responsibilities and common controls. |
+| 2. **Categorize** | Rate the impact of loss of Confidentiality, Integrity and Availability (CIA) as low, moderate or high. |
+| 3. **Select** | Select and tailor security/privacy controls based on risks, impact and requirements. |
+| 4. **Implement** | Deploy controls and document implementation. |
+| 5. **Assess** | Verify controls are correctly implemented and effective. |
+| 6. **Authorize** | Authorizing Official (AO) decides whether residual risk is acceptable and whether to authorize operation. |
+| 7. **Monitor** | Track risk, changes and control effectiveness; revisit earlier steps when needed. |
 
-**Exam trap.** In the [four risk management activities (SP 800-39)](#four-risk-management-activities), **Assess** estimates risk. In the seven-step Risk Management Framework, **Assess** tests security and privacy controls.
+- **Inherited (common) controls:** A hosted server may inherit access controls and fire suppression from the data center. Identify the provider, verify coverage and address gaps.
+- **Authorization to Operate (ATO):** The AO, not the assessor, authorizes operation. No universal authorization duration. The [authorization package](https://csrc.nist.gov/pubs/sp/800/37/r2/final) includes security/privacy plans, assessment reports, POA&M and an executive summary.
+- **Exam trap:** SP 800-39 **Assess** estimates risk; RMF **Assess** evaluates controls. Know all seven RMF steps in order.
 
 #### NIST Cybersecurity Framework (CSF)
 
-*Jason Dion · Section 5 · Lecture 30*
+*Lecture 30*
 
-The CSF draws on standards and industry practices to help organizations **manage and reduce cybersecurity risk** and communicate security outcomes to internal and external stakeholders. [Most organizations use it voluntarily](https://www.nist.gov/cyberframework/faqs), although a government or customer can require it.
-
-**CSF vs. RMF:** The CSF describes desired cybersecurity outcomes across the organization; the Risk Management Framework (RMF, SP 800-37) provides a structured process to manage system and organizational security and privacy risk, including control assessment and authorization. They can be used together.
+The CSF helps organizations manage and communicate cybersecurity risk and outcomes. It is generally voluntary unless required. CSF defines outcomes; RMF defines a risk management and authorization process. They can be used together.
 
 **Three components**
 
-| Component | What it tells you |
+| Component | Question answered |
 |---|---|
-| **Core** | **What outcomes** should we achieve? Functions group related categories, which contain specific outcomes (subcategories). |
-| **Tiers** | **How rigorously** do we govern and manage cybersecurity risk? |
-| **Organizational Profiles** | **Where are we now and where do we want to be?** Compare current and target outcomes to identify gaps. |
+| **Core** | What outcomes should we achieve? Functions → categories → subcategories. |
+| **Tiers** | How rigorously do we govern and manage cybersecurity risk? |
+| **Organizational Profiles** | Where are we now (current) and where do we want to be (target)? |
 
-**Profile example.** Current: only payroll administrators use Multi-Factor Authentication (MFA). Target: all payroll users use MFA. Prioritize the gap based on business objectives, threats, stakeholder expectations, applicable requirements and risk tolerance. Implement the improvements and update the profile.
-
-Informative references map Core outcomes to existing standards and control catalogs (e.g., NIST SP 800-53 or ISO/IEC 27001). The CSF is outcome-based; it does not prescribe a single set of implementation controls.
+**Profile example:** Current — only administrators use MFA. Target — all payroll users use MFA. The gap guides improvement priorities. Informative references map outcomes to supporting standards and controls.
 
 **[Four tiers](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.1302.pdf)**
 
-Version 1.1 considers the risk management process, coordination across the organization and participation with external partners. **Tiers are not maturity levels, assurance levels or percentages of Core implementation.** Choose a tier appropriate to risk, business needs and resources; Tier 4 is not mandatory.
-
-| Tier | How to recognize it |
+| Tier | Unique characteristic |
 |---|---|
-| **1 · Partial** | Teams react to events case by case. |
-| **2 · Risk Informed** | Management approves practices, but teams apply them unevenly. |
-| **3 · Repeatable** | Formal policies guide consistent practices across the organization. |
-| **4 · Adaptive** | Teams continually adjust practices using lessons learned and emerging threat information. |
+| **1 · Partial** | Ad hoc and reactive. |
+| **2 · Risk Informed** | Risk practices are approved but inconsistently applied. |
+| **3 · Repeatable** | Formal, consistent organization-wide practices. |
+| **4 · Adaptive** | Continually adapt using lessons and emerging threats. |
 
-**Core functions**
+Tiers describe rigor; they are not maturity ratings, assurance levels or percentages of implementation. Tier 4 is not mandatory.
 
-[Version 1.1](https://nvlpubs.nist.gov/nistpubs/cswp/nist.cswp.04162018.pdf) has **five functions** and places governance under **Identify**. [Version 2.0](https://doi.org/10.6028/NIST.CSWP.29) adds **Govern** as a separate function. All six work together.
+**Core functions:** [CSF 1.1](https://nvlpubs.nist.gov/nistpubs/cswp/nist.cswp.04162018.pdf), used by Dion, has five functions; [CSF 2.0](https://doi.org/10.6028/NIST.CSWP.29) adds **Govern**, previously part of Identify. Functions work together continuously, not as a fixed sequence.
 
-| Function | Purpose | Payroll example |
+| Function | Unique purpose | Example |
 |---|---|---|
-| **Govern** (2.0) | Set strategy, policy, responsibilities and oversight. | Name the payroll owner and require a second person to approve bank changes. |
-| **Identify** | Identify critical business functions, inventory hardware and software, map data flows and assess risks. | Document how salary files reach the bank. |
-| **Protect** | Manage access, protect data at rest, in transit and in use, maintain devices and patches, back up data and train staff. | Limit payroll access. Create and test backups. |
-| **Detect** | Monitor logs and traffic against expected behavior, identify events, analyze impact and alert responders. | Flag a salary file sent to an unfamiliar destination. |
-| **Respond** | Execute incident response plans, analyze and contain incidents, and coordinate with stakeholders. | Suspend the transfer and notify the bank. |
-| **Recover** | Restore normal operations, verify results and communicate recovery status to stakeholders. | Restore a clean file, reconcile payments and update employees. |
+| **Govern (2.0)** | Set strategy, policy, responsibility and oversight. | Assign payroll ownership. |
+| **Identify** | Understand assets, business functions, data flows and risks. | Inventory payroll systems. |
+| **Protect** | Safeguard assets and data. | Access control, training, patching, backups. |
+| **Detect** | Discover and analyze security events. | Alert on an abnormal salary transfer. |
+| **Respond** | Contain/manage incidents and communicate. | Suspend the transfer and notify the bank. |
+| **Recover** | Restore services and communicate recovery. | Restore payroll and reconcile payments. |
 
-**Exam cue.** Creating a backup is **Protect**. Restoring from it is **Recover**. The 1.1 slides group plan updates with **Respond** and **Recover**. In 2.0, improving plans after an exercise falls under **Identify → Improvement**. **Respond** and **Recover** cover putting those plans into action.
-
-**Exam focus (Dion):** Understand the purpose of the CSF, the three components, the four tiers and what each Core function does. Detailed categories, subcategories and control-reference mappings are not required for memorization. The lecture uses CSF 1.1; know the additional **Govern** function in CSF 2.0. The functions work together continuously, not as a mandatory sequential process.
+**Exam cues:** Creating backups = Protect; restoring from backup = Recover. In CSF 2.0, improvement from exercises is **Identify → Improvement**; putting response/recovery plans into action is Respond/Recover. Know components, tiers and functions, not detailed category or control mappings.
 
 #### ISO/IEC 27001:2022 and ISO/IEC 27002:2022
 
-*Jason Dion · Section 5 · Lecture 31*
+*Lecture 31*
 
-[ISO/IEC 27001](https://www.iso.org/standard/27001) is an **international standard** that sets requirements for establishing, implementing, maintaining and continually improving an **Information Security Management System (ISMS)**. Its purpose is to manage information security risk and preserve **confidentiality, integrity and availability (CIA)** of information. Organizations of any size or sector can seek certification for their scoped ISMS.
-
-| Standard | Unique purpose |
+| Standard | Purpose |
 |---|---|
-| **ISO/IEC 27001** | Defines **what the ISMS must achieve** — certifiable management-system requirements. |
-| **[ISO/IEC 27002](https://www.iso.org/standard/75652.html)** | Provides guidance on **how to implement security controls** — not a standalone certification standard. |
+| **[ISO/IEC 27001](https://www.iso.org/standard/27001)** | Certifiable requirements for establishing, implementing, maintaining and improving an Information Security Management System (ISMS) to protect CIA and manage risk. |
+| **[ISO/IEC 27002](https://www.iso.org/standard/75652.html)** | Guidance on information security controls; not a standalone certification standard. |
 
-**Memory aid:** ISO/IEC 27001 and 27002 complement one another, similar to the relationship between NIST SP 800-37 (Risk Management Framework) and NIST SP 800-53 (security and privacy control catalog). The standards are not interchangeable.
+**Remember:** 27001 defines ISMS requirements; 27002 provides control guidance. Clauses 4–10 contain mandatory management-system requirements (0–3 are introductory).
 
-Clauses **0–3** introduce the standard, its scope, references and terminology. **Clauses 4–10** contain the mandatory requirements for certification.
+| Clause | Unique purpose |
+|---|---|
+| **4 · Context** | Define organizational context, interested parties, requirements and scope. |
+| **5 · Leadership** | Management commitment, policy and responsibilities. |
+| **6 · Planning** | Security objectives, risk assessment and risk treatment planning. |
+| **7 · Support** | Resources, competence, awareness, communication and documentation. |
+| **8 · Operation** | Implement and operate controls; assess and treat risk. |
+| **9 · Performance evaluation** | Monitor, measure, audit and conduct management review. |
+| **10 · Improvement** | Correct nonconformities, address causes and verify corrective actions. |
 
-| Clause | What the organization does | Payroll example |
-|---|---|---|
-| **4 · Context of the organization** | Identify internal and external issues, interested parties and their requirements. Define the scope. | Include payroll processing and identify what employees and the bank require. |
-| **5 · Leadership** | Top management sets policy, assigns responsibilities and gives people authority to act. | Name the payroll owner and specify who can approve account changes. |
-| **6 · Planning** | Set measurable security objectives (where practicable), define how to assess and prioritize risks, and plan risk treatment. | To prevent salary diversion, require independent approval for every bank account change. |
-| **7 · Support** | Provide staff, funding, competence, training and awareness. Communicate procedures and maintain documented information. | Train approvers and publish the approval procedure. |
-| **8 · Operation** | Implement and operate the planned controls, reassess risks periodically and after significant changes, and carry out risk treatment. | Enforce independent approval and log each decision. |
-| **9 · Performance evaluation** | Measure effectiveness, conduct internal audits and hold management reviews. | An audit finds that bulk uploads bypass approval. |
-| **10 · Improvement** | Correct nonconformities, address their causes and verify that corrective actions work. Use feedback and incident lessons to improve. | Fix the bulk upload process and retest it to confirm it blocks unapproved changes. |
+**Annex A and the [Statement of Applicability (SoA)](https://committee.iso.org/files/live/sites/jtc1sc27/files/resources/ISO-IECJTC1-SC27-WG1_N3298_Auditing%20Practices%20Note%20-%20SoA.pdf).** Annex A has 93 reference controls across four themes: organizational, people, physical and technological. Select necessary controls based on risk and obligations, compare with Annex A (Clause 6.1.3) to avoid omissions, and document necessary controls, inclusion/exclusion justification and implementation status in the SoA. Not every Annex A control is mandatory.
 
-**Annex A and the Statement of Applicability (SoA)**
-
-Annex A contains **93 reference controls** across four themes — organizational, people, physical and technological. Under **Clause 6.1.3**, select controls based on risks and obligations, then compare them with Annex A to catch omissions. The [Statement of Applicability](https://committee.iso.org/files/live/sites/jtc1sc27/files/resources/ISO-IECJTC1-SC27-WG1_N3298_Auditing%20Practices%20Note%20-%20SoA.pdf) lists necessary controls, why each is needed, whether it is in place and why any Annex A controls were excluded.
-
-**Exam cue.** The Annex A comparison is mandatory. Which controls apply depends on the organization’s risks and requirements. **Clause 9** finds the gap through evaluation. **Clause 10** addresses its cause and checks the fix.
-
-**Exam focus (Dion):** Associate ISMS with ISO/IEC 27001; know its CIA objective and the high-level flow of Clauses 4–10 — scope → leadership → plan → resources → operate → evaluate → improve. Detailed clause and subclause wording need not be memorized.
+**Exam focus:** Know the scope → leadership → plan → support → operate → evaluate → improve flow, not individual subclauses or controls. Clause 9 finds a gap; Clause 10 fixes its cause and verifies the correction.
 
 #### International Organization for Standardization (ISO) 31000:2018
 
-[ISO 31000](https://www.iso.org/standard/31000) gives organizations guidance for managing any type of risk to their objectives.
+[ISO 31000](https://www.iso.org/standard/31000) provides guidance for managing any type of risk. Goal: **create and protect value**.
 
-**Eight principles (Clause 4)** — the goal is to **create and protect value**.
+**Eight principles (Clause 4)**
 
-| Principle | What to remember |
+| Principle | Meaning |
 |---|---|
 | **Integrated** | Embed risk management in business activities. |
-| **Structured and comprehensive** | Assess risks systematically and consistently. |
-| **Customized** | Tailor the approach to organizational needs and risk. |
-| **Inclusive** | Involve relevant stakeholders in risk decisions. |
-| **Dynamic** | Anticipate and respond to changing risks. |
-| **Best available information** | Use current evidence and account for uncertainties and limitations. |
-| **Human and cultural factors** | Consider how behavior and organizational culture affect risk. |
-| **Continual improvement** | Learn from experience and improve the approach. |
+| **Structured and comprehensive** | Systematic and consistent approach. |
+| **Customized** | Tailored to the organization. |
+| **Inclusive** | Involve relevant stakeholders. |
+| **Dynamic** | Adapt to changing risks. |
+| **Best available information** | Use evidence while recognizing uncertainty. |
+| **Human and cultural factors** | Consider behavior and culture. |
+| **Continual improvement** | Learn from experience. |
 
-**Framework (Clause 5).** Leadership and commitment drive integration, design, implementation, evaluation and improvement.
+**Framework (Clause 5):** Leadership and commitment drive integration, design, implementation, evaluation and improvement.
 
-**Process (Clause 6).** Establish scope, context and criteria; assess and treat risks. Communicate, consult, monitor, review, record and report throughout.
+**Process (Clause 6):** Scope, context and criteria → risk assessment (identify → analyze → evaluate) → treatment. Communication, monitoring, review, recording and reporting occur throughout.
 
-**Exam cue.** Risk assessment includes **identification** (what could happen), **analysis** (likelihood and consequences) and **evaluation** (compare with criteria). **Treatment** follows when action is needed.
+**Exam focus (Dion):** Know the principles and the overall purpose; no need to memorize detailed framework or process steps.
 
 #### Committee of Sponsoring Organizations of the Treadway Commission (COSO)
 
-The [Enterprise Risk Management (ERM) framework](https://www.coso.org/enterprise-risk-management) connects corporate governance, strategy and performance to create and protect business value. Its five components work together as leaders translate the organization’s mission into business objectives.
+[COSO Enterprise Risk Management (ERM)](https://www.coso.org/enterprise-risk-management) integrates risk with strategy and business performance.
 
-| Component | Purpose |
+| Five components | Unique purpose |
 |---|---|
-| **Governance and culture** | Establish risk oversight, responsibilities and expected conduct. |
-| **Strategy and objective-setting** | Align business objectives with risk appetite. |
-| **Performance** | Assess and prioritize risks that could affect business objectives; choose responses. |
-| **Review and revision** | Check risk management performance and revise the approach as needed. |
-| **Information, communication and reporting** | Share risk information and performance results with management and stakeholders. |
+| **Governance and culture** | Oversight, responsibilities and expected conduct. |
+| **Strategy and objective-setting** | Align objectives with risk appetite. |
+| **Performance** | Assess/prioritize risks and choose responses. |
+| **Review and revision** | Evaluate performance and adjust the approach. |
+| **Information, communication and reporting** | Share risk information with stakeholders. |
 
-**Exam cue.** [Section 404 of the Sarbanes-Oxley Act (SOX)](https://www.sec.gov/files/rules/final/33-8238.htm) concerns **internal control over financial reporting**. Companies can use COSO’s separate [Internal Control—Integrated Framework](https://www.coso.org/internal-control) for this assessment. Other suitable, recognized frameworks are also permitted.
+**Exam trap:** COSO ERM manages enterprise risk; COSO's separate [Internal Control—Integrated Framework](https://www.coso.org/internal-control) supports internal control over financial reporting under Sarbanes-Oxley Act (SOX) Section 404. See Section 1.3.
 
 #### Sherwood Applied Business Security Architecture (SABSA)
 
-*Jason Dion · Section 5 · Lecture 33*
+*Lecture 33*
 
-[SABSA](https://sabsa.org/sabsa-executive-summary/) is a **business-driven, risk- and opportunity-focused** methodology for designing enterprise or solution-level security architecture. **Business objectives drive security**, not the other way around. SABSA integrates existing standards and frameworks (e.g., NIST Risk Management Framework and ISO/IEC 27001) rather than replacing them.
+[SABSA](https://sabsa.org/sabsa-executive-summary/) is a business-driven, risk-focused enterprise security architecture methodology. **Traceability** connects every security requirement and design decision to a business objective. It integrates existing standards rather than replacing them.
 
-**Traceability** means linking every security requirement and design decision back to a business objective, and identifying gaps or unnecessary controls.
+**Life cycle:** Strategy & Planning → Design → Implement → Manage & Measure (feedback to planning).
 
-**Life cycle.** Strategy & Planning → Design → Implement → Manage & Measure. Results feed back into the next round of planning.
+| Layer | Viewpoint | Unique purpose |
+|---|---|---|
+| **Contextual** | Business | Business needs, scope and risks — pay employees accurately and on time. |
+| **Conceptual** | Architect | Security objectives and principles — ensure integrity and separation of duties. |
+| **Logical** | Designer | Product-independent security services and rules — independent approval workflow. |
+| **Physical** | Builder | Actual architecture and technologies — payroll application, identity service and protected database. |
+| **Component** | Tradesman | Specific products, configuration and integration — configure roles and approval rules. |
+| **Service Management** | Manager | Operate, monitor and improve security services — review logs and track performance. |
 
-**Six views of the architecture**
+**SABSA matrix:** Six layers × six questions — **What** (assets), **Why** (motivation), **How** (processes), **Who** (people), **Where** (location), **When** (time). Understand how requirements trace from business needs to implementation.
 
-| Architecture layer | Viewpoint | Unique focus | Payroll example |
-|---|---|---|---|
-| **Contextual** | Business | Business context, scope, goals, stakeholders and risks. **Why does the business need this?** | Pay employees accurately and on time; prevent salary diversion. |
-| **Conceptual** | Architect | Translate business goals into security objectives, principles and high-level strategy. | Require integrity and separation of duties for bank account changes. |
-| **Logical** | Designer | Define security services, access rules, information flows and policies without choosing specific products. | Define requester and approver roles and an independent approval workflow. |
-| **Physical** | Builder | Design the actual infrastructure, technologies, mechanisms and interfaces (including cloud and virtual systems). | Design a payroll application connected to an identity service and protected database. |
-| **Component** | Tradesman | Select, configure and integrate specific products, tools and controls. | Configure role mappings, approval workflow settings and database access controls. |
-| **Service Management** | Manager | Operate, monitor, maintain and improve security services. | Review approval logs, patch systems, respond to incidents and track payroll performance. |
-
-**SABSA matrix.** The six layers are the rows; the six questions are the columns: **What** (assets), **Why** (motivation), **How** (processes), **Who** (people), **Where** (location), and **When** (time). Each cell applies a question to a particular viewpoint. For example, contextual When asks when employees must receive their pay; physical When asks when the payroll job must run to meet that deadline. The matrix helps trace requirements from business needs to implementation and ongoing operations.
-
-**Exam focus (Dion):** Know SABSA's purpose and recognize the six layers, their corresponding viewpoints and what each contributes to the architecture. Understand the life cycle and matrix concept; the detailed contents of every matrix cell do not need to be memorized.
+**Exam focus (Dion):** Know the six layers, their viewpoints and unique purposes, life cycle and matrix concept; not every matrix cell.
 
 ## 1.10 Threat modeling
 
