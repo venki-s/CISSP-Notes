@@ -431,7 +431,7 @@ European Union (EU) privacy regulation. Adopted in 2016; applicable since **25 M
 
 Under [Mastercard’s rules](https://www.mastercard.com/content/mccom/global/en/business/cybersecurity-fraud-prevention/site-data-protection-pci.html), count Mastercard and Maestro transactions over the past **52 weeks**; apply the first matching level. Visa criteria or Mastercard risk decisions can also determine the level.
 
-**Merchant levels (Dion/Mastercard example):** Level 1 > 6 million all-channel transactions (ROC); Level 2 > 1 million through 6 million all-channel (generally SAQ); Level 3 > 20,000 through 1 million e-commerce (generally SAQ); Level 4 — remaining merchants (generally SAQ).
+**Merchant levels (Dion/Mastercard example):** Level 1 > 6 million all-channel transactions (ROC); Level 2 > 1 million through 6 million all-channel (generally SAQ; some SAQ forms require assessor validation); Level 3 > 20,000 through 1 million e-commerce (generally SAQ); Level 4 — remaining merchants (generally SAQ).
 
 > **Exam cue (Dion):** Level 1 → ROC; levels 2–4 → generally SAQ. Memorize the volume bands, but distinguish the course’s simplified rule from actual brand-specific validation requirements. Level 3 uses e-commerce volume, not all channels.
 
