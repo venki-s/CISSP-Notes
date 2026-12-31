@@ -745,11 +745,62 @@ Suppose payroll fails at **10:00**. Use these [recovery measures](https://nvlpub
 
 ## 1.8 Personnel security policies
 
-**Exam scope (Dion, Section 2, Lecture 5).** Know how personnel policies apply across the **employment lifecycle**, from pre-employment screening to post-employment restrictions. For example, review access when an employee changes roles and revoke it when they leave.
+*Jason Dion · Section 2 · Lecture 12 — Personnel Security Policies*
 
-*Jason Dion · Section 2 · Lecture 12*
+**CISSP exam focus (Dion).** Understand the three personnel control principles, the security benefits of candidate screening and hiring, employee agreements, and onboarding and offboarding. Apply personnel security throughout the employment lifecycle, including role changes.
 
-- **Gift policy** — Limits what employees may give or accept as gifts to prevent conflicts of interest.
+### Personnel security principles
+
+| Control | Unique responsibility | Payroll example |
+|---|---|---|
+| **Separation of Duties (SoD)** | Divide sensitive tasks among different people so no individual has excessive control. | One employee requests a bank-account change; another approves it. |
+| **Least privilege** | Grant only the minimum permissions needed to perform assigned duties. | A payroll clerk can update payroll records but cannot administer the server. |
+| **Need-to-know** | Grant access only to the specific information required for assigned duties. | A clerk can view records for their assigned employees, not everyone in the company. |
+
+**Exam cue.** SoD divides **responsibilities**; least privilege limits **permissions**; need-to-know limits **information access**.
+
+### Candidate screening and hiring
+
+| Activity | Security purpose |
+|---|---|
+| **Job description** | Define minimum and preferred knowledge, skills, attributes and responsibilities before recruiting. |
+| **Screen and interview** | Ask job-related questions; verify résumé, references and qualifications. Use consistent criteria to assess suitability. |
+| **Background investigation** | Perform lawful, role-appropriate checks (e.g., employment history, criminal records or other checks relevant to trusted positions). |
+
+**Exam cue.** Follow privacy, employment and anti-discrimination requirements. Publicly available information is not automatically unrestricted for hiring decisions. Use only relevant, legally permitted checks.
+
+### Employment agreements and policies
+
+Have employees acknowledge and sign applicable agreements before granting access. Document responsibilities, compliance obligations and consequences of violations. A signed acknowledgement provides evidence that the employee accepted the requirements.
+
+| Agreement or policy | Unique purpose | Example |
+|---|---|---|
+| **Non-Disclosure Agreement (NDA)** | Protect confidential information, including after employment ends, according to its terms. Identify protected information, permitted disclosures and duration. | Employee cannot disclose a confidential design to a new employer. |
+| **Non-compete agreement** | Restrict specified competitive employment or activities after departure, where legally enforceable. | Employee may be restricted from joining a defined competitor for a specified period. |
+| **Acceptable Use Policy (AUP)** | Define permitted and prohibited use of organizational assets. | Prohibit unauthorized software installation on company laptops. |
+| **Gift policy** | Limit gifts given or received to prevent improper influence, bribery and conflicts of interest. | Reject a supplier's gift that exceeds the permitted limit. |
+| **Conflict of interest policy** | Identify and disclose personal interests that may compromise unbiased business decisions. | Disclose a family relationship with a potential supplier and follow the required approval process. |
+
+**Exam cue.** NDA restricts **disclosure of information**; a non-compete restricts **competitive activities**. Non-compete enforceability varies by jurisdiction; do not memorize a fixed duration.
+
+### Employment lifecycle — onboarding, transfers and offboarding
+
+| Stage | Key security action |
+|---|---|
+| **Onboarding** | Complete required screening and agreements, provide security awareness training, obtain policy acknowledgement, then authorize only required access. |
+| **Transfer / role change** | Review access; revoke privileges from the former role and grant only those needed for the new role. Prevent privilege accumulation. |
+| **Voluntary termination** | Revoke system and facility access at the agreed effective departure time, following termination policy. |
+| **Involuntary termination** | Coordinate with Human Resources (HR) and security; revoke access immediately at the approved termination point, before or alongside notification as appropriate. |
+
+#### Offboarding checklist
+
+- Revoke logical and physical access, including accounts, active sessions, tokens, keys and badges.
+- Collect organizational property, such as laptops and mobile devices.
+- Change shared passwords or other shared access credentials the departing employee knew, according to the required time in the termination policy.
+- Remind the employee of continuing NDA and other applicable obligations; complete required exit documentation.
+- Conduct the process with dignity, confidentiality and appropriate witnesses. Dion recommends two or more people witnessing involuntary termination to reduce disputes and confrontation.
+
+**Exam cue.** Prioritize timely access revocation; do not wait for the employee to return equipment. Use least privilege and formal authorization throughout the lifecycle. Similar security and access requirements should be included in applicable vendor, consultant and contractor agreements (see [Supply Chain Risk Management](#111-supply-chain-risk-management-scrm)).
 
 ## 1.9 Risk management concepts
 
