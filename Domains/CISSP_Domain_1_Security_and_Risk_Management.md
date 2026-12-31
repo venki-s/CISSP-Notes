@@ -806,9 +806,17 @@ Have employees acknowledge and sign applicable agreements before granting access
 
 *Jason Dion · Section 4*
 
+### Purpose and exam focus
+
+*Jason Dion · Section 4 · Lecture 23*
+
+**CISSP exam focus (Dion).** Understand the purpose of risk management, definitions of threat and vulnerability, the conceptual risk formula, and the four activities (Frame, Assess, Respond, Monitor).
+
+**Risk management** identifies, assesses, responds to and monitors risk to reduce it to an acceptable level while supporting business objectives and demonstrating due care and due diligence.
+
 ### Risk formula
 
-Dion’s shorthand is **Risk = Threat × Vulnerability**. Use it to identify how harm could occur.
+Dion’s shorthand is **Risk = Threat × Vulnerability**. This is a **conceptual relationship**, not a numerical calculation: a threat can cause harm when it exploits a weakness.
 
 | Concept | What to ask | Payroll example |
 |---|---|---|
@@ -816,7 +824,22 @@ Dion’s shorthand is **Risk = Threat × Vulnerability**. Use it to identify how
 | [Vulnerability](https://csrc.nist.gov/glossary/term/vulnerability) | What weakness makes harm possible? | The payroll server has no backup power. |
 | [Risk](https://csrc.nist.gov/glossary/term/risk) | What loss could result? | An outage could delay salary payments. |
 
-**Exam cue.** To assess the risk level, consider **likelihood** (how likely a delay is) and **impact** (how much harm it would cause).
+**Exam cue.** To assess the risk level, consider **likelihood** (how likely a delay is) and **impact** (how much harm it would cause). A threat without a relevant weakness, or a weakness without a relevant threat, does not establish a specific risk scenario; unknown threats and vulnerabilities may still exist.
+
+### Four risk management activities
+
+[National Institute of Standards and Technology (NIST) Special Publication (SP) 800-39](https://csrc.nist.gov/pubs/sp/800/39/final) describes **Frame → Assess → Respond → Monitor**, an ongoing cycle. Risk framing produces the organization's risk management strategy and informs all other activities.
+
+| Activity | Unique purpose | Payroll example |
+|---|---|---|
+| **Frame** | Define the risk strategy, context, priorities and tolerance. | Agree what level of payroll disruption is acceptable. |
+| **Assess** | Identify threats, vulnerabilities, likelihood and impact. | Determine the likelihood and impact of a power outage. |
+| **Respond** | Choose and implement an appropriate risk response. | Install backup power or arrange alternate processing. |
+| **Monitor** | Verify effectiveness and compliance; reassess as risks change. | Test backup power and review outage results. |
+
+**Risk appetite** — the overall types and amount of risk the organization is willing to accept in pursuit of its objectives. **Risk tolerance** — the acceptable level or limits of risk for those objectives.
+
+**Exam cue.** Senior management establishes risk appetite and tolerance. Business/risk owners and authorized decision-makers decide how to respond to or accept risk; security professionals identify, assess and recommend safeguards. Do not independently accept risk on management's behalf.
 
 ### Risk assessment
 
@@ -1026,7 +1049,7 @@ Follow the approved plan. Obtain approval before expanding the scope. Choose the
 | 6. **Authorize** | The **Authorizing Official (AO)** decides whether to accept residual risk and permit operation. | The designated senior official approves or denies the payroll launch. |
 | 7. **Monitor** | Track changes in risks and control effectiveness over time. | Watch for self-approvals, especially after software updates. |
 
-**Exam cue.** [SP 800-39](https://csrc.nist.gov/pubs/sp/800/39/final) describes four activities also discussed in [SP 800-30, Revision 1](https://csrc.nist.gov/pubs/sp/800/30/r1/final). **Frame** sets the context, **Assess** estimates risk, **Respond** addresses it and **Monitor** checks results over time. In the seven-step framework, **Assess** tests controls.
+**Exam trap.** In the [four risk management activities (SP 800-39)](#four-risk-management-activities), **Assess** estimates risk. In the seven-step Risk Management Framework, **Assess** tests security and privacy controls.
 
 #### NIST Cybersecurity Framework (CSF)
 
