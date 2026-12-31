@@ -865,12 +865,12 @@ Have employees acknowledge and sign applicable agreements before granting access
 
 [NIST SP 800-30, Revision 1](https://csrc.nist.gov/pubs/sp/800/30/r1/final) — four steps in order:
 
-| Step | Unique purpose |
+| Step | Purpose |
 |---|---|
-| 1. **Prepare** | Define purpose, scope, assumptions, constraints, information sources and assessment approach. |
-| 2. **Conduct** | Identify and analyze risks; determine and prioritize their level. |
-| 3. **Communicate and share results** | Present findings, uncertainties and business impact to decision-makers. |
-| 4. **Maintain** | Monitor risk and update the assessment when conditions change. |
+| 1. **Prepare** | Define assessment purpose, scope and approach. |
+| 2. **Conduct** | Identify threats and vulnerabilities; evaluate likelihood and impact. |
+| 3. **Communicate and share results** | Report findings to management. |
+| 4. **Maintain** | Monitor risks and update the assessment. |
 
 **Conducting the assessment:** Threat source → threat event → vulnerabilities and predisposing conditions → likelihood → impact → risk.
 
