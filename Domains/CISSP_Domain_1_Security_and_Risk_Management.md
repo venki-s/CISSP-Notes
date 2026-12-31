@@ -915,30 +915,43 @@ The **Annual Cost of Safeguard (ACS)** is \$30,000. **Net annual benefit = (ALE 
 
 ### Information Security Continuous Monitoring (ISCM)
 
-Track assets, threats, vulnerabilities and control effectiveness to guide risk decisions. **Continuous** means checking often enough to act in time. Some controls need real-time alerts, while others allow scheduled checks.
+*Jason Dion · Section 4 · Lecture 26 — Continuous Monitoring*
+
+Maintain ongoing awareness of organizational risk and security posture by evaluating the effectiveness of **administrative, technical (logical) and physical controls against current threats and vulnerabilities**.
+
+- **Continuous monitoring vs. log monitoring:** Security Information and Event Management (SIEM) and log reviews provide evidence, but ISCM evaluates all control types, not just system events.
+- **Due care** implements appropriate safeguards; **due diligence** regularly checks their effectiveness and improves them as risks change.
+- Monitoring records (control baseline, previous results and last review) support audits, security tests and risk assessments.
+
+**Continuous** means checking often enough to act in time. Monitoring frequency depends on risk and control criticality; not every control needs real-time monitoring.
 
 #### Monitoring strategy
 
 | Element | Question | Example for critical patches |
 |---|---|---|
 | **Scope** | What do we check? | All 50 internet-facing web servers. |
-| **Method** | How do we check? | Compare installed patches with required patches and their deadlines. |
+| **Method** | How do we check (automated or manual)? | Scan for missing patches and validate the results where necessary. |
 | **Frequency** | How often do we check? | Daily and after major changes. |
-| **Metric** | What result do we track? | Percentage of servers with no overdue critical patches. |
+| **Metric** | How do we measure success or compliance? | Percentage of servers with no overdue critical patches. |
 
-#### Six-step monitoring cycle
+Document these four elements and the success targets in the **continuous monitoring plan**. Include production, recovery sites and third-party services where relevant.
+
+#### Six-step monitoring cycle (NIST SP 800-137)
 
 1. **Define** a strategy based on risk tolerance, asset criticality and business impact.
-2. **Establish** the scope, methods, frequencies, metrics and targets.
-3. **Implement** the checks and collect evidence.
+2. **Establish** the monitoring program: scope, methods, frequencies, metrics and targets.
+3. **Implement** the monitoring program: perform checks and collect evidence.
 4. **Analyze and report** findings to senior management. If 47 of 50 servers meet the deadline, compliance is **94%** against an example target of **100%**.
-5. **Respond** by installing the overdue patches on the three affected servers and verifying the fixes.
-6. **Review and update** the strategy as risks and business needs change, then repeat the cycle.
+5. **Respond** to findings based on authorized risk decisions; for example, install overdue patches on the three affected servers and verify the fixes.
+6. **Review and update** the strategy and program as risks and business needs change, then repeat the cycle.
 
 #### Continuous monitoring references
 
 - [National Institute of Standards and Technology (NIST) Special Publication (SP) 800-137](https://csrc.nist.gov/pubs/sp/800/137/final) explains how to build and run a **continuous monitoring program**.
 - [ISO/IEC 27004](https://www.iso.org/standard/64120.html) from the International Organization for Standardization (ISO) and the International Electrotechnical Commission (IEC) covers **monitoring, measurement, analysis and evaluation** of security performance and the effectiveness of an Information Security Management System (ISMS).
+
+**Exam cue (Dion):** Understand ISCM's purpose and remember the six NIST steps in order. The three tiers (organization → mission/business processes → information systems) explain how strategy guides controls and monitoring feeds back into strategy; Dion explicitly says the tier details need not be memorized.
+
 
 ### Risk maturity and heat maps
 
