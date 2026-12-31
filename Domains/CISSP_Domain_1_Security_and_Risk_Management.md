@@ -880,30 +880,41 @@ Dion’s shorthand is **Risk = Threat × Vulnerability**. This is a **conceptual
 
 ### Risk analysis methods
 
-| Method | How to recognize it | Example |
-|---|---|---|
-| **Qualitative** | Experts use judgment to rank likelihood and impact in categories. | A payroll delay has **high** impact. |
-| **Quantitative** | Estimate losses using measurable values such as cost and frequency. | A web server incident costs **\$15,000** on average. |
-| **Hybrid** | Combine expert ratings with numerical estimates. | Rank risks first, then estimate annual losses for the highest priorities. |
+*Jason Dion · Section 6 · Lecture 36 — Conducting Risk Assessments*
 
-**Delphi technique.** Experts answer questionnaires independently and anonymously. A facilitator shares a summary after each round so participants can revise their estimates and work toward consensus without pressure from senior or outspoken colleagues.
+| Method | When to use | Example |
+|---|---|---|
+| **Qualitative** | Quickly prioritize risks using expert judgment, evidence and defined categories (low, moderate, high). Useful when reliable monetary estimates are unavailable. | A payroll delay has **high** impact. |
+| **Quantitative** | Estimate frequency and loss in measurable units (often money); compare the costs and benefits of safeguards. More data and effort are needed. | A web server incident costs **\$15,000** on average. |
+| **Hybrid** | Combine qualitative ranking with quantitative estimates, where data and policy permit. | Rank risks first, then estimate annual losses for the highest priorities. |
+
+**Delphi technique.** A diverse group of subject matter experts answers questionnaires independently and anonymously. A facilitator shares a summary after each round so experts can revise their estimates toward consensus without pressure from senior or outspoken colleagues.
+
+**Plot qualitative results:** Use the [likelihood and impact matrix](#likelihood-and-impact-matrix). For example, very high likelihood (5) × moderate impact (3) = **15** in the illustrative matrix. Numerical rankings are **semi-quantitative** (ordinal scores), not monetary loss estimates. Follow the organization's risk criteria rather than arbitrarily rounding scores.
 
 #### Cost–benefit analysis (CBA)
 
-**Asset Value (AV)** is the asset’s monetary worth. **Exposure Factor (EF)** is the share lost in one incident. Use 0.30 for a 30% loss. The web server example gives the loss per incident directly.
+**Dion's web server example:** A server is valued at \$30,000; an incident causes an estimated 50% loss. A Web Application Firewall (WAF) costing \$30,000 per year reduces expected incidents from 10 to 3.
 
 | Measure | Calculation or meaning | Before safeguard | After safeguard |
 |---|---|---:|---:|
-| **Single Loss Expectancy (SLE)** | SLE = AV × EF (loss per incident) | \$15,000 | \$15,000 |
-| **Annual Rate of Occurrence (ARO)** | Expected incidents per year (once every four years = 0.25) | 10 | 3 |
-| **Annual Loss Expectancy (ALE)** | ALE = SLE × ARO | \$150,000 | \$45,000 |
+| **Asset Value (AV)** | Total monetary value, including relevant hardware, software, labor, restoration and maintenance costs. | \$30,000 | \$30,000 |
+| **Exposure Factor (EF)** | Proportion of value lost in one incident. Convert 50% to 0.50. | 50% | 50% |
+| **Single Loss Expectancy (SLE)** | SLE = AV × EF | \$15,000 | \$15,000 |
+| **Annualized Rate of Occurrence (ARO)** | Expected incidents per year (once every four years = 0.25). | 10 | 3 |
+| **Annualized Loss Expectancy (ALE)** | ALE = SLE × ARO | \$150,000 | \$45,000 |
 
-The **Annual Cost of Safeguard (ACS)** is \$30,000. **Net annual benefit = (ALE before − ALE after) − ACS**.
+**Annual Cost of Safeguard (ACS)** = \$30,000/year.
 
-- **Annual loss avoided** = \$150,000 − \$45,000 = **\$105,000**.
-- **Net annual benefit** = \$105,000 − \$30,000 = **\$75,000**.
+- **Annual loss avoided** = ALE before − ALE after = \$150,000 − \$45,000 = **\$105,000**.
+- **Net annual benefit** = (ALE before − ALE after) − ACS = \$105,000 − \$30,000 = **\$75,000**.
+- **Total annual expected cost after treatment** = residual ALE + ACS = \$45,000 + \$30,000 = **\$75,000**.
 
-**Exam cue.** The safeguard reduces **frequency**. Each incident still costs \$15,000. The break-even annual cost is **\$105,000**, the full reduction in expected losses.
+**Exam cues.** The WAF reduces **frequency**, not loss per incident. The break-even annual safeguard cost is **\$105,000**, the expected annual loss reduction. ALE is an estimate, not a guaranteed loss or required cash reserve.
+
+Dion's rule of thumb is to avoid disproportionate safeguard spending relative to asset value. Do not treat the asset's purchase price as an absolute cap: recurring losses, business impact, mandatory requirements and safety may justify additional spending. Management compares alternatives and accepts the remaining risk only if authorized and appropriate.
+
+**Exam focus (Dion):** Know when to use each assessment method, the quantitative formulas (AV, EF, SLE, ARO, ALE and ACS), the Delphi technique and how to interpret qualitative matrix results.
 
 ### Risk responses
 
