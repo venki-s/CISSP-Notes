@@ -967,21 +967,39 @@ Find the **likelihood** row and the **impact** column. The labels are qualitativ
 
 ### Defense in depth and security controls
 
-[Defense in depth](https://csrc.nist.gov/glossary/term/defense_in_depth) layers physical, technical and administrative controls around an asset. If someone gets past the server room door, access controls still restrict what they can do on the server.
+*Jason Dion · Section 4 · Lecture 25 — Controls and Countermeasures*
 
-| Category (how it works) | Function (what it does) | Web server example |
+**CISSP exam focus (Dion).** Know the three control categories, seven control functions and how to select the appropriate safeguard for a scenario. Controls must reduce risk, support the business and comply with governance. Evaluate **cost, benefit and security** (see [Control evaluation](#control-evaluation)).
+
+[Defense in depth](https://csrc.nist.gov/glossary/term/defense_in_depth) combines layers of administrative, technical and physical controls. If an intruder passes the data center door, technical access controls can still protect the server.
+
+#### Three control categories — how they work
+
+| Category | Unique characteristic | Example |
 |---|---|---|
-| Physical | Deterrent | A restricted-area sign discourages entry. |
-| Physical | Detective | A data center alarm signals unauthorized entry. |
-| Physical | Corrective | A guard removes an intruder and secures the door. |
-| Technical (logical) | Deterrent | A login banner warns against unauthorized use. |
-| Technical (logical) | Preventive | Identity and Access Management (IAM) blocks unauthorized access. |
-| Technical (logical) | [Compensating](https://csrc.nist.gov/glossary/term/compensating_security_control) | A gateway enforces Multi-Factor Authentication (MFA) on every login to a legacy application that lacks it. |
-| Administrative | Detective | An auditor reviews access logs for violations. |
-| Administrative | Preventive | A configuration standard requires teams to disable unused services. |
-| Administrative | Corrective | A manager reprimands an employee after a policy violation. |
+| **Administrative (soft/process)** | Policies, standards, procedures and management actions. | Configuration standards and manual audit-log review. |
+| **Technical (logical)** | Technology-based safeguards enforced by systems. | Identity and Access Management (IAM), firewalls and authentication. |
+| **Physical** | Protect facilities, equipment and people through physical measures. | Locks, alarms and security guards. |
 
-**Exam cue.** Classify the action in the question. A visible guard **deters**. A guard who spots an intruder **detects**. Multi-Factor Authentication (MFA) is usually **preventive**. It also **compensates** when it provides comparable protection in place of a required control that cannot be implemented.
+#### Seven control functions — what they do
+
+| Function | Unique purpose | Example and category |
+|---|---|---|
+| **Deterrent** | Discourage an unauthorized action. | Restricted-area sign (physical); login warning banner (technical). |
+| **Preventive** | Stop an unauthorized action before it occurs. | IAM denies unauthorized access (technical); configuration standard requires disabling unused services (administrative). |
+| **Detective** | Discover unauthorized activity or a violation. | Door alarm (physical); automated logging (technical); auditor reviewing logs (administrative). |
+| **Corrective** | Correct a detected problem or violation. | Guard removes an intruder (physical); manager reprimands an employee for misuse (administrative). |
+| **[Compensating](https://csrc.nist.gov/glossary/term/compensating_security_control)** | Provide comparable protection when a required control cannot be implemented as specified. | Gateway enforces Multi-Factor Authentication (MFA) for a legacy application that cannot implement it directly (technical). |
+| **Directive** | Instruct personnel to follow required behavior. | Security policy directs employees to report incidents (administrative). |
+| **Recovery** | Restore data, systems or operations after disruption. | Restore a failed server from backup (technical). |
+
+**Exam distinctions:**
+
+- A single control can serve multiple functions. Classify the **specific action and intended purpose** in the question.
+- A visible guard **deters**, an alarm **detects**, and a responding guard **corrects**.
+- A policy **directs** behavior; stated penalties can **deter** violations.
+- MFA is normally **preventive**; it is **compensating** when used as an alternative to a required control that cannot be implemented directly.
+- **Corrective** addresses the problem; **recovery** restores normal operations.
 
 ### Control assessments
 
