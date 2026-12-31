@@ -917,7 +917,7 @@ Combine likelihood and impact; compare risks with business risk tolerance. The a
 
 **Exam cues.** The WAF reduces **frequency (ARO)**, not loss per incident (SLE). The break-even safeguard cost is \$105,000/year. ALE estimates expected loss, not guaranteed loss.
 
-For discretionary controls, weigh **cost, benefit and security**. Spend less than the expected benefit where practical; consider business impact and mandatory requirements, not just the purchase price of the asset.
+For discretionary controls, weigh **cost** (proportionate to benefit), **benefit** (business problem solved) and **security** (risk reduction and compliance). Consider business impact, not just the asset purchase price; mandatory requirements still apply.
 
 ### Risk responses
 
@@ -1014,12 +1014,12 @@ Document these elements and targets in the continuous monitoring plan. Consider 
 
 | Step | Purpose |
 |---|---|
-| 1. **Define** | Set the strategy based on risk tolerance and asset criticality. |
-| 2. **Establish** | Define scope, methods, frequencies, metrics and targets. |
-| 3. **Implement** | Collect monitoring data and evidence. |
-| 4. **Analyze and report** | Evaluate results and communicate findings to management. |
-| 5. **Respond** | Act on authorized risk decisions and verify corrective actions. |
-| 6. **Review and update** | Adjust the strategy and program as risks change; repeat. |
+| 1. **Define** | Set the monitoring strategy based on risk tolerance. |
+| 2. **Establish** | Determine scope, methods, frequency and metrics. |
+| 3. **Implement** | Collect monitoring data. |
+| 4. **Analyze and report** | Evaluate and communicate findings. |
+| 5. **Respond** | Act on authorized risk decisions. |
+| 6. **Review and update** | Improve the monitoring program. |
 
 **Related standard:** [ISO/IEC 27004](https://www.iso.org/standard/64120.html) (International Organization for Standardization / International Electrotechnical Commission) — monitoring, measurement, analysis and evaluation of information security performance and Information Security Management System (ISMS) effectiveness.
 
@@ -1046,24 +1046,20 @@ A control assessment verifies whether a control is correctly implemented, effect
 
 [NIST SP 800-122](https://csrc.nist.gov/pubs/sp/800/122/final) — throughout the System Development Life Cycle (SDLC), ask: What personal data is collected, why and how is it used? Who receives it, where is it stored and how is it protected? Could less data be collected or shared? Document risks, alternatives and decisions.
 
-#### Control evaluation
-
-Evaluate **cost** (proportionate to expected benefit), **benefit** (business problem solved) and **security** (risk reduction and compliance). Mandatory controls still apply.
-
 #### Security and privacy control assessment process
 
 [NIST SP 800-53A, Revision 5](https://csrc.nist.gov/pubs/sp/800/53/a/r5/final) uses the same four activities for security and privacy assessments; the first two are pre-assessment activities.
 
 **Memory aid (Dion):** Privacy Drives Continuous Assessment (PDCA) — **Prepare → Develop → Conduct → Analyze**. Different from the Plan–Do–Check–Act cycle.
 
-| Step | What happens |
+| Step | Unique purpose |
 |---|---|
-| 1. **Prepare** | Define objectives, scope, schedule and stakeholders; collect security/privacy plans and evidence. |
-| 2. **Develop the assessment plan** | Identify controls, procedures, test criteria and resources. Obtain approval before testing. |
-| 3. **Conduct** | Follow the approved plan, test controls, document findings and prepare the assessment report. |
-| 4. **Analyze results** | Evaluate deficiencies and risks; recommend remediation, prioritize by severity, update plans and obtain management decisions. |
+| 1. **Prepare** | Define assessment objectives and scope. |
+| 2. **Develop the assessment plan** | Create and approve the plan and objective test criteria. |
+| 3. **Conduct** | Assess controls and document findings. |
+| 4. **Analyze results** | Evaluate findings and recommend corrective actions. |
 
-**Assessment planning:** Specify objectives and scope, personnel, objective pass/fail criteria, repeatable procedures, dependencies and reference standards. Protect assessment artifacts containing PII. Escalate out-of-scope findings before expanding tests.
+**Exam cue:** Obtain approval before testing; follow the approved scope and protect sensitive evidence. Assessors recommend remediation; management makes risk decisions.
 
 #### Conducting the assessment
 
@@ -1172,17 +1168,17 @@ Tiers describe rigor; they are not maturity ratings, assurance levels or percent
 
 | Clause | Unique purpose |
 |---|---|
-| **4 · Context** | Define organizational context, interested parties, requirements and scope. |
-| **5 · Leadership** | Management commitment, policy and responsibilities. |
-| **6 · Planning** | Security objectives, risk assessment and risk treatment planning. |
-| **7 · Support** | Resources, competence, awareness, communication and documentation. |
-| **8 · Operation** | Implement and operate controls; assess and treat risk. |
-| **9 · Performance evaluation** | Monitor, measure, audit and conduct management review. |
-| **10 · Improvement** | Correct nonconformities, address causes and verify corrective actions. |
+| **4 · Context** | Define context and scope. |
+| **5 · Leadership** | Management commitment and policy. |
+| **6 · Planning** | Risk assessment and treatment planning. |
+| **7 · Support** | Resources and competence. |
+| **8 · Operation** | Implement and operate controls. |
+| **9 · Performance evaluation** | Measure and audit effectiveness. |
+| **10 · Improvement** | Correct deficiencies and improve. |
 
 **Annex A and the [Statement of Applicability (SoA)](https://committee.iso.org/files/live/sites/jtc1sc27/files/resources/ISO-IECJTC1-SC27-WG1_N3298_Auditing%20Practices%20Note%20-%20SoA.pdf).** Annex A has 93 reference controls across four themes: organizational, people, physical and technological. Select necessary controls based on risk and obligations, compare with Annex A (Clause 6.1.3) to avoid omissions, and document necessary controls, inclusion/exclusion justification and implementation status in the SoA. Not every Annex A control is mandatory.
 
-**Exam focus:** Know the scope → leadership → plan → support → operate → evaluate → improve flow, not individual subclauses or controls. Clause 9 finds a gap; Clause 10 fixes its cause and verifies the correction.
+**Exam focus:** Understand the scope → leadership → plan → support → operate → evaluate → improve flow and unique purpose of each clause; detailed numbering, subclauses and controls are low priority. Performance evaluation finds a gap; improvement addresses its cause and verifies the correction.
 
 #### International Organization for Standardization (ISO) 31000:2018
 
@@ -1231,12 +1227,12 @@ Tiers describe rigor; they are not maturity ratings, assurance levels or percent
 
 | Layer | Viewpoint | Unique purpose |
 |---|---|---|
-| **Contextual** | Business | Business needs, scope and risks — pay employees accurately and on time. |
-| **Conceptual** | Architect | Security objectives and principles — ensure integrity and separation of duties. |
-| **Logical** | Designer | Product-independent security services and rules — independent approval workflow. |
-| **Physical** | Builder | Actual architecture and technologies — payroll application, identity service and protected database. |
-| **Component** | Tradesman | Specific products, configuration and integration — configure roles and approval rules. |
-| **Service Management** | Manager | Operate, monitor and improve security services — review logs and track performance. |
+| **Contextual** | Business | Business needs, scope and risks. |
+| **Conceptual** | Architect | Security strategy and objectives. |
+| **Logical** | Designer | Technology-independent security design. |
+| **Physical** | Builder | Architecture and technologies. |
+| **Component** | Tradesman | Specific products and configurations. |
+| **Service Management** | Manager | Operate and improve security services. |
 
 **SABSA matrix:** Six layers × six questions — **What** (assets), **Why** (motivation), **How** (processes), **Who** (people), **Where** (location), **When** (time). Understand how requirements trace from business needs to implementation.
 
