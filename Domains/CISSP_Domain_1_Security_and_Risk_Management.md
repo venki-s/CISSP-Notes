@@ -1024,6 +1024,8 @@ The assessor reports findings and recommends action; management makes risk decis
 
 **Sequence:** Prepare → Categorize → Select → Implement → Assess → Authorize → Monitor.
 
+**Purpose and continuous flow:** NIST SP 800-37 Rev. 2 is the Risk Management Framework (RMF) for managing security and privacy risks throughout a system's life cycle. First, **prepare** by defining the risk context, roles and responsibilities, then **categorize** the system according to the potential impact of losing confidentiality, integrity or availability. **Select** and tailor appropriate controls, **implement** and document them, and **assess** whether they work as intended. The Authorizing Official (AO) then **authorizes** operation if the residual risk is acceptable; otherwise, further action is required. Continuously **monitor** changes, risks and control effectiveness, revisiting earlier steps when necessary.
+
 - **Inherited (common) controls:** A hosted server may inherit access controls and fire suppression from the data center. Identify the provider, verify coverage and address gaps.
 - **Authorization to Operate (ATO):** The AO, not the assessor, authorizes operation. No universal authorization duration. The [authorization package](https://csrc.nist.gov/pubs/sp/800/37/r2/final) includes security/privacy plans, assessment reports, POA&M and an executive summary.
 - **Exam trap:** SP 800-39 **Assess** estimates risk; RMF **Assess** evaluates controls. Know all seven RMF steps in order.
