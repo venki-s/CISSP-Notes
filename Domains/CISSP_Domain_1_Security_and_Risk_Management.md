@@ -278,6 +278,8 @@ The National Institute of Standards and Technology (NIST) publishes Special Publ
 - **[SP 800-53B](https://csrc.nist.gov/pubs/sp/800/53/b/final) — Baselines:** Low, moderate or high security baseline determined by system impact; privacy baseline applies across impact levels.
 - **[SP 800-53A](https://csrc.nist.gov/pubs/sp/800/53/a/r5/final) — Assessment:** Examine, interview and test controls.
 
+**Example:** AC-5 (Separation of Duties) from SP 800-53 specifies separation of requests and approvals. Select applicable baseline controls, then assess whether a test account can approve its own change.
+
 **Control selection.** Tailor the baseline to risks and priorities. Use an **overlay** to adapt controls to a sector, technology or data type.
 
 **Reference table:** [ISO and NIST control standards](CISSP_Domain_1_Reference_Tables.md#control-standards).
@@ -391,7 +393,7 @@ European Union (EU) privacy regulation. Adopted in 2016; applicable since **25 M
 
 **[Six PCI DSS goals and 12 requirements](https://www.pcisecuritystandards.org/wp-content/uploads/2022/09/1.3-PCI-DSS-v4.0-Highlights_APPROVED_5.26.pdf#page=6)** (requirements, not workflow steps):
 
-- Secure networks and systems — 1. network security controls; 2. secure configurations.
+- Secure networks and systems — 1. install and maintain network security controls (e.g., firewalls); 2. harden system components, including changing default passwords.
 - Protect account data — 3. stored account data; 4. strong cryptography over open, public networks.
 - Manage vulnerabilities — 5. malware protection; 6. secure systems and software.
 - Control access — 7. need-to-know; 8. identify/authenticate; 9. physical access.
@@ -406,7 +408,7 @@ European Union (EU) privacy regulation. Adopted in 2016; applicable since **25 M
 
 > **Exam focus (Lecture 39):** Know the four-step ongoing compliance process, three assessment methods, Report on Compliance (ROC) vs. Self-Assessment Questionnaire (SAQ), and merchant levels. Be familiar with the assessment sequence; detailed testing procedures and attestation forms are not a memorization priority.
 
-**ARRM (Dion’s memory aid): Assess → Remediate → Report → Monitor and maintain.** See the [PCI DSS Quick Reference Guide](https://www.pcisecuritystandards.org/document_library/) and study card for details.
+**ARRM (Dion’s memory aid): Assess → Remediate → Report → Monitor and maintain.** See the [PCI DSS Quick Reference Guide](https://www.pcisecuritystandards.org/document_library/) and the reference table for step details.
 
 **Assessment flow:** Confirm scope → assess against applicable requirements → complete the appropriate report → submit required documentation → address remaining findings. Do not confuse this reporting workflow with the ongoing ARRM cycle.
 
@@ -512,7 +514,9 @@ Under [Mastercard’s rules](https://www.mastercard.com/content/mccom/global/en/
 
 > **CISSP exam focus (Dion):** Know the purpose of export/import controls and transborder data flow. For Wassenaar, focus on **Category 5 only**.
 
-**[Category 5](https://www.wassenaar.org/control-lists/):** Part 1 — telecommunications; Part 2 — information security, including controlled encryption.
+**[Category 5](https://www.wassenaar.org/control-lists/):** Part 1 — telecommunications equipment and technology; Part 2 — information security, including controlled cryptographic technology.
+
+**Dion’s Lecture 18 exam emphasis:** Telecommunications, cryptography and **cyber weapons** are important export-control concerns. Cyber weapons are broader than Category 5 Part 2 alone; determine the applicable category and national export rules.
 
 Other categories are reference material.
 
@@ -820,7 +824,7 @@ Have employees acknowledge and sign applicable agreements before granting access
 
 **Conducting the assessment:** Threat source → threat event → vulnerabilities and predisposing conditions → likelihood → impact → risk.
 
-For an adversarial threat source, consider capability, intent and targeting. The same threat may affect multiple assets; evaluate likelihood and impact in context.
+For an adversarial threat source, consider capability, intent and targeting. A predisposing condition (e.g., a storm-prone location) increases susceptibility; it is distinct from a vulnerability (e.g., no backup power). The same threat may affect multiple assets; evaluate likelihood and impact in context.
 
 Combine likelihood and impact; compare risks with business risk tolerance. The assessment informs a decision, but does not authorize the assessor to accept risk.
 
@@ -931,6 +935,8 @@ Maintain ongoing awareness of security posture by assessing **all three control 
 
 Document these elements and targets in the continuous monitoring plan. Consider production, recovery and third-party environments as applicable.
 
+**Assessment evidence:** Preserve the control baseline, previous monitoring results and last review date. They support audits, security tests and risk assessments. Combine automated checks with manual inspection or interviews where necessary.
+
 #### Six-step monitoring cycle (NIST SP 800-137)
 
 [NIST SP 800-137](https://csrc.nist.gov/pubs/sp/800/137/final) — know the steps in order.
@@ -969,6 +975,8 @@ A control assessment verifies whether a control is correctly implemented, effect
 **Memory aid (Dion):** Privacy Drives Continuous Assessment (PDCA) — **Prepare → Develop the assessment plan → Conduct → Analyze results**. Different from the Plan–Do–Check–Act cycle.
 
 > **Exam cue:** Obtain approval before testing; follow the approved scope and protect sensitive evidence. Assessors recommend remediation; management makes risk decisions.
+
+Agree on objective pass/fail criteria and repeatable procedures before the assessment. A scanner alone cannot prove privacy compliance. For inherited cloud controls, verify the provider’s responsibility and assurance evidence instead of unnecessarily duplicating its tests.
 
 #### Conducting the assessment
 
@@ -1017,6 +1025,8 @@ The CSF helps organizations manage and communicate cybersecurity risk and outcom
 **Core** — outcomes (functions, categories, subcategories); **Tiers** — rigor; **Organizational Profiles** — current versus target outcomes.
 
 **Profile example:** Current — only administrators use MFA. Target — all payroll users use MFA. The gap guides improvement priorities. Informative references map outcomes to supporting standards and controls.
+
+Prioritize profile gaps using business objectives, threats, stakeholder expectations, applicable obligations, resources and risk tolerance. The CSF describes outcomes rather than prescribing one set of controls.
 
 **[Four tiers](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.1302.pdf)**
 
