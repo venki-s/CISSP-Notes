@@ -1051,11 +1051,11 @@ Find the **likelihood** row and the **impact** column. The labels are qualitativ
 
 ### Control assessments
 
-*Jason Dion · Section 6 · Lecture 37 — Control Assessments*
+*Jason Dion · Section 6 · Lecture 37 — Control Assessments; Lecture 38 — Privacy Control Assessments*
 
 A **control assessment** formally evaluates whether a control is correctly implemented, effective and meets requirements. Assess during development and before production deployment; continue assessing through [continuous monitoring](#information-security-continuous-monitoring-iscm) after deployment.
 
-**Exam focus (Dion):** Understand security control assessment and privacy impact assessment, what must be planned, how to conduct and report an assessment, and the three assessment methods: examine, interview and test.
+**Exam focus (Dion):** Distinguish security and privacy assessments, know the privacy assessment sequence (PTA → PIA → PCA), the four NIST SP 800-53A activities, and the three assessment methods: examine, interview and test. For privacy laws, focus particularly on General Data Protection Regulation (GDPR) and Health Insurance Portability and Accountability Act (HIPAA).
 
 [**Personally Identifiable Information (PII)**](https://csrc.nist.gov/glossary/term/personally_identifiable_information) can identify someone on its own or in combination with other data.
 
@@ -1064,7 +1064,9 @@ A **control assessment** formally evaluates whether a control is correctly imple
 | **[Security Control Assessment (SCA)](https://csrc.nist.gov/glossary/term/security_control_assessment)** | Throughout the system life cycle, verify that controls are implemented correctly, work as intended and meet security objectives. | Can a clerk approve their own change to an employee’s bank details? |
 | **[Privacy Threshold Analysis (PTA)](https://www.aphis.usda.gov/privacy/pta-pia-sorn)** | Screen a proposed system, project or process for Personally Identifiable Information (PII). Apply privacy requirements to decide **whether a Privacy Impact Assessment (PIA) is needed**. | Will the new management report link employees’ names to bank account numbers? |
 | **[Privacy Impact Assessment (PIA)](https://csrc.nist.gov/glossary/term/privacy_impact_assessment)** | Assess the **likelihood and severity of harm to individuals** from collecting or processing personal data. Compare safeguards against legal, regulatory and policy requirements. | Could exposing account numbers lead to fraud? Could the report omit them? |
-| **[Privacy Control Assessment](https://csrc.nist.gov/glossary/term/privacy_control_assessment)** | Check whether **controls and procedures work** and protect personal data as required by regulations and organizational policies. | Does the report hide account numbers from managers both on screen and in downloads? |
+| **[Privacy Control Assessment (PCA)](https://csrc.nist.gov/glossary/term/privacy_control_assessment)** | Check whether **controls and procedures work** and protect personal data as required by regulations and organizational policies. | Does the report hide account numbers from managers both on screen and in downloads? |
+
+**Privacy assessment flow:** Suspect PII in a new or changed system → **PTA** (is a PIA required?) → **PIA** (what are the privacy risks?) → select and implement controls → **PCA** (do the controls work and meet privacy requirements?) → remediate, retest and monitor. Security and privacy controls may overlap; the difference is the objective being assessed.
 
 #### Privacy impact assessment checklist
 
@@ -1084,11 +1086,13 @@ A **control assessment** formally evaluates whether a control is correctly imple
 
 #### Security and privacy control assessment process
 
-[NIST SP 800-53A, Revision 5, Figure 7](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53Ar5.pdf#page=30) shows **four activities**. [Figure 8](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53Ar5.pdf#page=47) groups them into **three phases**. Preparation and planning both happen before testing begins.
+[NIST SP 800-53A, Revision 5, Figure 7](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53Ar5.pdf#page=30) shows **four activities**. [Figure 8](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53Ar5.pdf#page=47) groups them into **three phases**. Preparation and planning both happen before testing begins. The process is the same for both security and privacy control assessments.
+
+**Memory aid (Dion):** Privacy Drives Continuous Assessment (PDCA) → **Prepare → Develop the plan → Conduct the assessment → Analyze the results.** Do not confuse this with the Plan–Do–Check–Act improvement cycle.
 
 | Phase and activity | Organization | Assessment team |
 |---|---|---|
-| Pre-assessment · **1. Prepare** | Implement controls from the approved plans. Set objectives, scope and milestones. Assign staff and resources, notify stakeholders and agree on how to communicate. | Confirm contacts and timing. Gather data flow diagrams and sample reports. Review business processes, system architecture, selected controls and relevant standards. |
+| Pre-assessment · **1. Prepare** | Implement controls from the approved plans. Set objectives, scope and milestones. Assign staff and resources, notify stakeholders and agree on secure collaboration and communication (including protection of assessment evidence containing PII). | Confirm contacts and timing. Gather data flow diagrams and sample reports. Review business processes, system architecture, selected controls and relevant standards. |
 | Pre-assessment · **2. Develop the plan** | Involve senior leadership, weigh cost, schedule and performance, then **approve the assessment plan**. | Draft the plan from the security and privacy plans. Document the controls, tailored procedures, tests, evidence and schedule. |
 | Assessment · **3. Conduct** | Review the draft report and provide comments. | Follow the approved plan. Document gaps, threats, vulnerabilities and privacy risks. Recommend fixes in the draft and include the organization’s comments in the **final assessment report**. |
 | Post-assessment · **4. Analyze results** | Evaluate the risk of each finding, choose a response and update the risk assessment, security and privacy plans, and **Plan of Action and Milestones (POA&M)**. | Explain which controls fell short and recommend changes to reduce risk and meet privacy requirements. |
@@ -1106,7 +1110,7 @@ A **control assessment** formally evaluates whether a control is correctly imple
 | **Dependencies** | What must be available first? | A test environment, two test accounts, fictitious records and access to logs. |
 | **Reference material** | Which rules and assessment standards apply? | Payroll policy, the separation of duties standard and applicable privacy regulations. |
 
-**Planning rule:** Agree on objective pass/fail criteria and obtain management approval before testing. Use repeatable procedures to compare results across releases and assessments. A scanner's default findings alone do not establish compliance or effectiveness.
+**Planning rule:** Agree on objective pass/fail criteria and obtain management approval before testing. Use repeatable procedures to compare results across releases and assessments. A scanner alone cannot verify privacy practices or prove compliance. For inherited cloud controls, confirm responsibility and obtain assurance rather than duplicating the provider’s tests unnecessarily.
 
 #### Conducting the assessment
 
@@ -1126,9 +1130,11 @@ Follow the approved plan. Document an unexpected out-of-scope concern and escala
 
 **Finding.** The screen shows only departmental totals, but the spreadsheet a manager downloads still contains employee account numbers.
 
-1. **Plan remediation.** Prioritize findings by severity and risk to individuals. Assign each fix an owner, deadline and resources.
+1. **Plan remediation (POA&M).** Prioritize findings by severity and risk to individuals. Assign each fix an owner, deadline and resources; account for any applicable regulatory deadlines.
 2. **Implement and retest.** Remove account numbers from the spreadsheet. Retest both views as a manager and confirm payroll can still pay employees.
-3. **Monitor and report.** Sample downloads periodically and retest after changes. Report the percentage of files containing prohibited fields and track overdue fixes.
+3. **Monitor and report.** Sample downloads periodically and repeat the same test after changes. Track a **Key Performance Indicator (KPI)**, such as the percentage of files containing prohibited fields (target: 0%), and report effectiveness and overdue fixes.
+
+**Exam cue.** Implementing privacy safeguards demonstrates due care; reassessing, correcting and monitoring them demonstrates due diligence. Know the process, not the specific collaboration tools or every supporting role in NIST’s tables.
 
 ### Risk management frameworks
 
