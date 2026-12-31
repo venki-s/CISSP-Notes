@@ -1087,21 +1087,30 @@ Follow the approved plan. Obtain approval before expanding the scope. Choose the
 
 ### Risk management frameworks
 
-*Jason Dion · Section 5*
+*Jason Dion · Section 5 · Lectures 29–33*
+
+A risk management framework provides a consistent approach to assessing, treating, monitoring and reviewing organizational risks.
+
+**Exam focus (Lecture 29).** Know the seven NIST RMF steps in order and what happens in each. Understand the eight ISO 31000 principles and the five COSO ERM components; Dion says detailed ISO 31000 framework and process steps need not be memorized.
 
 #### National Institute of Standards and Technology (NIST) Risk Management Framework (RMF)
 
-[Special Publication (SP) 800-37, Revision 2](https://csrc.nist.gov/pubs/sp/800/37/r2/final) integrates security and privacy into the system life cycle. **Prepare** sets up the other six steps. Revisit earlier steps as risks change.
+[Special Publication (SP) 800-37, Revision 2](https://csrc.nist.gov/pubs/sp/800/37/r2/final) integrates security and privacy into the system life cycle. Revision 2 added **Prepare** to the six existing steps and made privacy risk explicit. Revisit earlier steps as risks change.
 
 | Step | What to do | Payroll example |
 |---|---|---|
 | 1. **Prepare** | Define the risk strategy, assign roles and identify shared control providers. | Name the payroll system owner and the team that manages access. |
-| 2. **Categorize** | Rate and document the impact of losing confidentiality, integrity or availability as low, moderate or high. | If changing bank details could cause serious harm by redirecting salaries, rate the **integrity** impact **moderate**. |
-| 3. **Select** | Choose and tailor controls to the risks. | Require a second person to approve bank changes. |
+| 2. **Categorize** | Identify information types and rate and document the impact of losing confidentiality, integrity or availability as low, moderate or high. | If changing bank details could cause serious harm by redirecting salaries, rate the **integrity** impact **moderate**. |
+| 3. **Select** | Choose and tailor controls based on impact, risks and applicable requirements. | Require a second person to approve bank changes. |
 | 4. **Implement** | Put the controls in place and document how they work. | Configure the approval workflow and record the settings. |
 | 5. **Assess** | Test whether controls work as intended. | Verify that a clerk cannot approve their own change. |
 | 6. **Authorize** | The **Authorizing Official (AO)** decides whether to accept residual risk and permit operation. | The designated senior official approves or denies the payroll launch. |
 | 7. **Monitor** | Track changes in risks and control effectiveness over time. | Watch for self-approvals, especially after software updates. |
+
+- **Inherited (common) controls:** Identify shared controls and their providers during Prepare, then select applicable controls. For example, a hosted payroll server can inherit the data center's door access control and fire suppression. Verify the coverage and evidence; the provider manages those controls, but the system owner remains responsible for addressing gaps.
+- **Authorization to Operate (ATO):** The Authorizing Official (AO), not the assessor, accepts residual risk and authorizes operation subject to conditions. Authorization may expire on a defined date or continue through ongoing authorization supported by monitoring; there is no universal duration.
+- **Continuous cycle:** If monitoring reveals that a control is ineffective, revisit Select (or an earlier step if necessary), implement and assess the revised controls, seek reauthorization when required, then continue monitoring.
+- **Due care** — select and implement appropriate protection; **due diligence** — assess and continually verify that the protection remains effective.
 
 **Exam trap.** In the [four risk management activities (SP 800-39)](#four-risk-management-activities), **Assess** estimates risk. In the seven-step Risk Management Framework, **Assess** tests security and privacy controls.
 
@@ -1169,25 +1178,36 @@ Annex A contains **93 reference controls** across four themes — organizational
 
 [ISO 31000](https://www.iso.org/standard/31000) gives organizations guidance for managing any type of risk to their objectives.
 
-| Part | What to remember |
+**Eight principles (Clause 4)** — the goal is to **create and protect value**.
+
+| Principle | What to remember |
 |---|---|
-| **Eight principles · Clause 4** | The goal is to **create and protect value**. Risk management is integrated, structured and comprehensive, customized, inclusive and dynamic. It uses the best available information, considers human and cultural factors and improves continually. |
-| **Framework · Clause 5** | **Leadership and commitment** drive integration, design, implementation, evaluation and improvement. |
-| **Process · Clause 6** | Set the scope, context and criteria. Assess and treat risks. Consult stakeholders, monitor and review risks, and record and report results throughout. |
+| **Integrated** | Embed risk management in business activities. |
+| **Structured and comprehensive** | Assess risks systematically and consistently. |
+| **Customized** | Tailor the approach to organizational needs and risk. |
+| **Inclusive** | Involve relevant stakeholders in risk decisions. |
+| **Dynamic** | Anticipate and respond to changing risks. |
+| **Best available information** | Use current evidence and account for uncertainties and limitations. |
+| **Human and cultural factors** | Consider how behavior and organizational culture affect risk. |
+| **Continual improvement** | Learn from experience and improve the approach. |
+
+**Framework (Clause 5).** Leadership and commitment drive integration, design, implementation, evaluation and improvement.
+
+**Process (Clause 6).** Establish scope, context and criteria; assess and treat risks. Communicate, consult, monitor, review, record and report throughout.
 
 **Exam cue.** Risk assessment includes **identification** (what could happen), **analysis** (likelihood and consequences) and **evaluation** (compare with criteria). **Treatment** follows when action is needed.
 
 #### Committee of Sponsoring Organizations of the Treadway Commission (COSO)
 
-The [Enterprise Risk Management (ERM) framework](https://www.coso.org/enterprise-risk-management) connects corporate governance, strategy and performance. Its five components work together as leaders translate the organization’s mission into business objectives.
+The [Enterprise Risk Management (ERM) framework](https://www.coso.org/enterprise-risk-management) connects corporate governance, strategy and performance to create and protect business value. Its five components work together as leaders translate the organization’s mission into business objectives.
 
-| Component | Practical question |
+| Component | Purpose |
 |---|---|
-| **Governance and culture** | Who oversees risk and sets expectations for conduct? |
-| **Strategy and objective-setting** | Do the proposed objectives fit the organization’s risk appetite? |
-| **Performance** | Which risks take priority, and how should management respond? |
-| **Review and revision** | What changes or results warrant revising the approach? |
-| **Information, communication and reporting** | Who needs which risk information to make decisions? |
+| **Governance and culture** | Establish risk oversight, responsibilities and expected conduct. |
+| **Strategy and objective-setting** | Align business objectives with risk appetite. |
+| **Performance** | Assess and prioritize risks that could affect business objectives; choose responses. |
+| **Review and revision** | Check risk management performance and revise the approach as needed. |
+| **Information, communication and reporting** | Share risk information and performance results with management and stakeholders. |
 
 **Exam cue.** [Section 404 of the Sarbanes-Oxley Act (SOX)](https://www.sec.gov/files/rules/final/33-8238.htm) concerns **internal control over financial reporting**. Companies can use COSO’s separate [Internal Control—Integrated Framework](https://www.coso.org/internal-control) for this assessment. Other suitable, recognized frameworks are also permitted.
 
