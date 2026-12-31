@@ -849,16 +849,34 @@ Dion’s shorthand is **Risk = Threat × Vulnerability**. This is a **conceptual
 
 ### Risk assessment
 
+*Jason Dion · Section 6 · Lecture 34 — Understanding Risk Assessments*
+
+**Purpose:** Identify and analyze risks affecting organizational assets and business objectives so management can make informed risk decisions. Evaluate likelihood and business impact against risk tolerance; consider whether the same risk affects other systems or business functions.
+
+**Risk assessment vs. risk analysis:** The assessment identifies, analyzes and evaluates risks; analysis estimates their likelihood and impact. Dion notes that the terms are often used interchangeably in exam questions.
+
 [National Institute of Standards and Technology (NIST) Special Publication (SP) 800-30, Revision 1](https://csrc.nist.gov/pubs/sp/800/30/r1/final) breaks the **Assess** activity of risk management into four steps.
 
 | Step | What to do |
 |---|---|
 | 1. **Prepare** | Start with the organization’s risk frame. Define the purpose, scope, assumptions, constraints, information sources and assessment method. |
-| 2. **Conduct** | Identify **threat sources and events**, then **vulnerabilities and predisposing conditions**. Estimate the **likelihood** of harm and the **magnitude of impact**. Combine them to determine **risk**. |
-| 3. **Communicate results** | Share prioritized risks and uncertainties with the people who decide how to respond. |
-| 4. **Maintain** | Monitor changes in threats, systems and controls. Update the assessment when those changes affect risk. |
+| 2. **Conduct** | Identify **threat sources and events**, then **vulnerabilities and predisposing conditions**. Estimate the **likelihood** of harm and the **magnitude of impact**. Combine them to determine and prioritize **risks**. |
+| 3. **Communicate and share results** | Report risks, business impacts and uncertainties in clear business language to senior management or authorized risk decision-makers. |
+| 4. **Maintain** | Monitor changes in threats, systems and controls; verify the effectiveness of risk responses and update the assessment as risks change. |
 
-**Payroll example.** A storm (threat source) causes a power outage (event). The payroll server lacks backup power (vulnerability). Its location in a storm-prone region is a **predisposing condition** that makes a payroll delay more likely.
+**Conducting the assessment:** Threat source → threat event → vulnerability and predisposing conditions → likelihood → impact → risk.
+
+| Risk factor | Payroll example |
+|---|---|
+| **Threat source** — what can cause harm? | A storm; for an adversary, consider capability, intent and targeting. |
+| **Threat event** — what could happen? | A power outage. |
+| **Vulnerability** — what weakness makes harm possible? | The payroll server lacks backup power. |
+| **Predisposing condition** — what increases or decreases susceptibility? | The site is in a storm-prone region. |
+| **Likelihood** — how likely is the event, and how likely is harm if it occurs? | Estimate the chance of an outage and resulting payroll disruption, considering existing safeguards. |
+| **Impact** — how serious is the business harm? | Delayed salaries and disruption to other services using the same power supply. |
+| **Risk** — combine likelihood and impact. | Prioritize the outage risk and compare it with acceptable downtime and risk tolerance. |
+
+**Exam focus (Dion):** Know the purpose of risk assessment and the four NIST SP 800-30 steps in order. The assessment informs management's risk response; it does not authorize the assessor to accept risk.
 
 ### Risk analysis methods
 
