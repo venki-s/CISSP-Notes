@@ -1099,7 +1099,7 @@ A risk management framework provides a consistent approach to assessing, treatin
 
 **Exam focus (Lecture 29).** Know the seven NIST RMF steps in order and what happens in each. Understand the eight ISO 31000 principles and the five COSO ERM components; Dion says detailed ISO 31000 framework and process steps need not be memorized.
 
-**Lectures 32–33:** [PCI DSS requirements and assessment](#payment-card-industry-data-security-standard-pci-dss) are covered in Section 1.4 to avoid repeating the same industry standard here.
+**Lecture 32:** [PCI DSS requirements](#payment-card-industry-data-security-standard-pci-dss) and related assessment notes are covered in Section 1.4 to avoid repeating the same industry standard here.
 
 #### National Institute of Standards and Technology (NIST) Risk Management Framework (RMF)
 
@@ -1242,33 +1242,28 @@ The [Enterprise Risk Management (ERM) framework](https://www.coso.org/enterprise
 
 #### Sherwood Applied Business Security Architecture (SABSA)
 
-[SABSA](https://sabsa.org/sabsa-executive-summary/) is a **business-driven** method for designing security across an enterprise or for a single solution. Architects weigh **risks and opportunities** against business goals. SABSA brings existing security and risk management standards together in one architecture. **Traceability** means you can explain which business objective each security decision supports.
+*Jason Dion · Section 5 · Lecture 33*
+
+[SABSA](https://sabsa.org/sabsa-executive-summary/) is a **business-driven, risk- and opportunity-focused** methodology for designing enterprise or solution-level security architecture. **Business objectives drive security**, not the other way around. SABSA integrates existing standards and frameworks (e.g., NIST Risk Management Framework and ISO/IEC 27001) rather than replacing them.
+
+**Traceability** means linking every security requirement and design decision back to a business objective, and identifying gaps or unnecessary controls.
 
 **Life cycle.** Strategy & Planning → Design → Implement → Manage & Measure. Results feed back into the next round of planning.
 
 **Six views of the architecture**
 
-| View | Architecture layer | Focus |
-|---|---|---|
-| Business View | Contextual | Business objectives, assets, risks and constraints |
-| Architect’s View | Conceptual | Security principles, strategies and control objectives |
-| Designer’s View | Logical | Services, rules and information flows independent of technology |
-| Builder’s View | Physical | Technical mechanisms, platforms and network design |
-| Tradesman’s View | Component | Specific products, tools and configuration settings |
-| Manager’s View | Management (Service Management) | Running services, measuring performance and improving operations |
+| Architecture layer | Viewpoint | Unique focus | Payroll example |
+|---|---|---|---|
+| **Contextual** | Business | Business context, scope, goals, stakeholders and risks. **Why does the business need this?** | Pay employees accurately and on time; prevent salary diversion. |
+| **Conceptual** | Architect | Translate business goals into security objectives, principles and high-level strategy. | Require integrity and separation of duties for bank account changes. |
+| **Logical** | Designer | Define security services, access rules, information flows and policies without choosing specific products. | Define requester and approver roles and an independent approval workflow. |
+| **Physical** | Builder | Design the actual infrastructure, technologies, mechanisms and interfaces (including cloud and virtual systems). | Design a payroll application connected to an identity service and protected database. |
+| **Component** | Tradesman | Select, configure and integrate specific products, tools and controls. | Configure role mappings, approval workflow settings and database access controls. |
+| **Service Management** | Manager | Operate, monitor, maintain and improve security services. | Review approval logs, patch systems, respond to incidents and track payroll performance. |
 
-**SABSA matrix**
+**SABSA matrix.** The six layers are the rows; the six questions are the columns: **What** (assets), **Why** (motivation), **How** (processes), **Who** (people), **Where** (location), and **When** (time). Each cell applies a question to a particular viewpoint. For example, contextual When asks when employees must receive their pay; physical When asks when the payroll job must run to meet that deadline. The matrix helps trace requirements from business needs to implementation and ongoing operations.
 
-| Architecture layer | Assets (What) | Motivation (Why) | Process (How) | People (Who) | Location (Where) | Time (When) |
-|---|---|---|---|---|---|---|
-| **Contextual Architecture** | | | | | | |
-| **Conceptual Architecture** | | | | | | |
-| **Logical Architecture** | | | | | | |
-| **Physical Architecture** | | | | | | |
-| **Component Architecture** | | | | | | |
-| **Service Management Architecture** | | | | | | |
-
-**Exam cue.** The **row** sets the perspective and the **column** supplies the question. Take the **Time (When)** column for payroll. At the **Contextual** layer, ask “When must employees receive their pay?” At the **Physical** layer, ask “When must the payroll job run to meet that deadline?”
+**Exam focus (Dion):** Know SABSA's purpose and recognize the six layers, their corresponding viewpoints and what each contributes to the architecture. Understand the life cycle and matrix concept; the detailed contents of every matrix cell do not need to be memorized.
 
 ## 1.10 Threat modeling
 
