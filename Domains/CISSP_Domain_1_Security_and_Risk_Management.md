@@ -1147,6 +1147,10 @@ The [National Institute of Standards and Technology (NIST) draft Special Publica
 
 **Sequence:** Identify and characterize the system and data → Select attack vectors → Characterize security controls → Analyze the model.
 
+**Purpose and flow:** NIST draft SP 800-154 helps identify threats to specific data within a system and evaluate whether its safeguards are adequate. First, **identify and characterize** the data to protect, the systems handling it and how it flows. Then **select attack vectors** — plausible ways the data could be compromised — and **characterize security controls** that protect against those threats. Finally, **analyze the model** to identify gaps, evaluate remaining risk and prioritize improvements.
+
+**Example:** Trace employee bank details through the payroll system, identify the risk of unauthorized changes, review identity verification and independent approval controls, and determine whether additional safeguards are needed.
+
 #### Process for Attack Simulation and Threat Analysis (PASTA)
 
 [PASTA](https://versprite.com/resources/blog/what-is-pasta-threat-modeling/) links **business objectives** to technical threats and business consequences in **seven stages**.
