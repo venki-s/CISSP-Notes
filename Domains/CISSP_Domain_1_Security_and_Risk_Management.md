@@ -473,6 +473,14 @@ Under [Mastercard’s rules](https://www.mastercard.com/content/mccom/global/en/
 - [License](https://www.wipo.int/en/web/business/assignment-licensing) — **Permission to use**, subject to terms; ownership stays with the owner.  
   *Example:* Install the app on five devices.
 
+**U.S. intellectual property laws — exam distinctions (official practice question)**
+
+- **[Copyright Act](https://www.copyright.gov/title17/)** — Protects original creative expression and establishes copyright holders' rights. Example: unauthorized copying or distribution of a training video.
+- **[Digital Millennium Copyright Act (DMCA)](https://www.copyright.gov/512/)** — Amended the Copyright Act; Section 512 establishes notice-and-takedown procedures and conditional safe harbors for online service providers dealing with users' copyright infringement. Example: a hosting platform receives a copyright holder's valid takedown notice about a user's unauthorized video upload; respond expeditiously as required for the applicable safe harbor.
+- **[Lanham Act](https://uscode.house.gov/us/usc/t15/s1125/)** — U.S. federal trademark law; protects brand identifiers and addresses misleading representations about the origin, affiliation or sponsorship of goods and services. Example: a competitor uses a confusingly similar brand name or logo.
+
+> **Exam cue:** Original creative work or unauthorized copying → Copyright Act; online service provider receiving a copyright infringement complaint → DMCA; trademark, brand identity or misleading source/affiliation → Lanham Act.
+
 **Exam distinctions — video compression software**
 
 - **Copyright vs. patent** — Copyright protects the actual source code, not the compression method itself. A competitor independently writing different code to perform the same function does not infringe copyright merely by using that function. However, using a method covered by a valid patent can infringe the patent even if the competitor developed it independently. [Patent eligibility](https://www.wipo.int/web-publications/wipo-guide-to-trade-secrets-and-innovation/en/part-vii-trade-secrets-and-digital-objects.html) depends on the invention and jurisdiction.
