@@ -1,6 +1,21 @@
 # CISSP Domain 1 — Security and Risk Management
 
-**Revision companion:** [CISSP Domain 1 — Process & Framework Study Cards](CISSP_Domain_1_Process_Study_Cards.md). Use the study card for detailed steps, framework lists, unique purposes and comparisons. These main notes retain process sequences, essential concepts and exam cues without tables.
+**Read these notes in objective order.** Understand the concept and the sequence, review the highlighted exam cues, then open the relevant [Domain 1 Reference Tables](CISSP_Domain_1_Reference_Tables.md) link when you need detailed steps or comparisons. The main notes intentionally contain no tables.
+
+## Reading route
+
+- [1.1 Professional ethics](#11-professional-ethics)
+- [1.2 Information security concepts](#12-information-security-concepts)
+- [1.3 Security governance](#13-security-governance)
+- [1.4 Laws, regulations and industry standards](#14-laws-regulations-and-industry-standards)
+- [1.5 Investigation types and requirements](#15-investigation-types-and-requirements)
+- [1.6 Security policies, standards, procedures and guidelines](#16-security-policies-standards-procedures-and-guidelines)
+- [1.7 Business continuity requirements](#17-business-continuity-requirements)
+- [1.8 Personnel security policies](#18-personnel-security-policies)
+- [1.9 Risk management concepts](#19-risk-management-concepts)
+- [1.10 Threat modeling](#110-threat-modeling)
+- [1.11 Supply Chain Risk Management (SCRM)](#111-supply-chain-risk-management-scrm)
+- [1.12 Security awareness](#112-security-awareness)
 
 ## Security Management Concepts
 
@@ -17,7 +32,11 @@ Security management helps an organization meet its goals and maintain client tru
 - **Lecture 12 —** [1.8 Personnel security policy](#18-personnel-security-policies). Follow access decisions from pre-employment screening through post-employment restrictions.
 - **Lecture 13 —** [7.15 Personnel safety and security](CISSP_Domain_7_Security_Operations.md#715-personnel-safety-and-security). Review employee safety in Domain 7. Dion introduces the topic here.
 
+---
+
 ## 1.1 Professional ethics
+
+**Study flow:** Professional obligations → four canons → apply the correct duty to a scenario.
 
 ### ISC2 Code of Ethics
 
@@ -25,7 +44,7 @@ Security management helps an organization meet its goals and maintain client tru
 
 **Ethics** are the moral principles that guide professional conduct and decisions.
 
-**CISSP exam focus (Dion).** Know all four canons and apply them to organizational scenarios. Understand the importance of **integrity and accountability** in ethical decisions.
+> **CISSP exam focus (Dion):** Know all four canons and apply them to organizational scenarios. Understand the importance of **integrity and accountability** in ethical decisions.
 
 **Code and preamble.** Maintaining high ethical standards toward society, principals and fellow professionals is a condition of ISC2 certification.
 
@@ -47,7 +66,9 @@ All four canons are mandatory. Dion emphasizes that the situation determines whi
 
 **Dion’s example — Cambridge Analytica.** Before permitting access to users’ personal data, assess the purpose, authorization, consent and societal impact. Protect privacy and challenge unauthorized access (Canon I). The settlement details are background to the ethical scenario.
 
-**Section 2 quiz.** A virus on an internal server could spread and disrupt services others rely on. Preventing wider harm to people and infrastructure points to **Canon I**.
+> **Section 2 quiz:** A virus on an internal server could spread and disrupt services others rely on. Preventing wider harm to people and infrastructure points to **Canon I**.
+
+**Reference table:** [Four ethical canons](CISSP_Domain_1_Reference_Tables.md#ethical-canons).
 
 ### Applying the canons to a software release
 
@@ -56,15 +77,19 @@ All four canons are mandatory. Dion emphasizes that the situation determines whi
 - **III — Competent service.** Bring in a qualified specialist if you lack the expertise to validate the fix.
 - **IV — The profession.** Teach peers what the team learned while protecting confidential information.
 
-**Exam cue.** If two canons seem relevant, identify the exact duty the question asks about. The danger to patients points to **I**. Falsifying the test report points to **II**. Learning a new technology to deliver competent service points to **III**. Mentoring other professionals points to **IV**. Failure to follow the ethics complaint procedure may also violate **IV**.
+> **Exam cue:** If two canons seem relevant, identify the exact duty the question asks about. The danger to patients points to **I**. Falsifying the test report points to **II**. Learning a new technology to deliver competent service points to **III**. Mentoring other professionals points to **IV**. Failure to follow the ethics complaint procedure may also violate **IV**.
 
 [ISC2 Code of Ethics](https://www.isc2.org/ethics) · [CISSP exam outline](https://www.isc2.org/certifications/cissp/cissp-certification-exam-outline)
 
+---
+
 ## 1.2 Information security concepts
+
+**Study flow:** Confidentiality, integrity and availability → authenticity and non-repudiation → identify the property affected.
 
 *Jason Dion · Section 2 · Lecture 7*
 
-**CISSP exam focus (Dion).** Understand the purpose of all five [security properties](https://www.isc2.org/certifications/cissp/cissp-certification-exam-outline) and recognize their application in scenarios. Detailed cryptographic mechanisms are taught in later lectures.
+> **CISSP exam focus (Dion):** Understand the purpose of all five [security properties](https://www.isc2.org/certifications/cissp/cissp-certification-exam-outline) and recognize their application in scenarios. Detailed cryptographic mechanisms are taught in later lectures.
 
 ### Confidentiality, Integrity and Availability (CIA) triad
 
@@ -83,15 +108,21 @@ All four canons are mandatory. Dion emphasizes that the situation determines whi
 
 **Identification vs. authentication.** Entering a username claims an identity (identification). Providing a password or other authentication factor verifies that claim (authentication). Authenticity is the property of being genuine.
 
-**Exam cue.** Hashing checks whether content changed when compared with a trusted digest. Authentication establishes identity or source. A digital signature can support integrity, authenticity and non-repudiation. If the scenario specifically asks for evidence against later denial, choose **non-repudiation**.
+> **Exam cue:** Hashing checks whether content changed when compared with a trusted digest. Authentication establishes identity or source. A digital signature can support integrity, authenticity and non-repudiation. If the scenario specifically asks for evidence against later denial, choose **non-repudiation**.
+
+**Reference table:** [Five security properties](CISSP_Domain_1_Reference_Tables.md#five-security-properties).
+
+---
 
 ## 1.3 Security governance
+
+**Study flow:** Business objectives and governance → planning → roles → due care and diligence → frameworks.
 
 ### Aligning security with business objectives
 
 *Jason Dion · Section 2 · Lecture 8*
 
-**CISSP exam focus (Dion).** Security supports the business, governance flows from the top down, know the purpose and timeframes of the three security plans, and assess security risks in acquisitions, divestitures and other organizational changes.
+> **CISSP exam focus (Dion):** Security supports the business, governance flows from the top down, know the purpose and timeframes of the three security plans, and assess security risks in acquisitions, divestitures and other organizational changes.
 
 **Governance** sets direction and accountability, aligns security with business goals, and guides ethical decisions consistent with laws, regulations and standards. **Compliance** verifies adherence to applicable requirements. Security should enable the business while managing risk and avoiding unnecessary disruption. Select safeguards that fit business objectives, culture and operations.
 
@@ -107,74 +138,96 @@ All four canons are mandatory. Dion emphasizes that the situation determines whi
 
 **Payroll example.** Require a second approver for changes to bank details. Let unaffected payments proceed so a suspicious request won’t delay everyone’s pay.
 
+**Reference table:** [Governance and planning](CISSP_Domain_1_Reference_Tables.md#governance-and-planning).
+
 #### Organizational changes
 
 - **Acquisition** — Evaluate the incoming organization's risks, controls, data and compliance before integration. Align acquired systems and responsibilities with organizational security policies.
 - **Divestiture** — Securely transfer or remove data and systems, revoke unnecessary access, and address retention, legal obligations and shared dependencies.
 - **Governance committee** — Oversee purchases, sales and transitions, review legal and regulatory obligations, and coordinate transfer of roles and responsibilities.
 
-**Exam cue.** A purchase, sale or organizational restructuring triggers review and update of applicable **strategic, tactical and operational security plans**.
+> **Exam cue:** A purchase, sale or organizational restructuring triggers review and update of applicable **strategic, tactical and operational security plans**.
 
 ### Organizational roles and responsibilities
 
 *Jason Dion · Section 2 · Lecture 9 and quiz*
 
-**CISSP exam focus (Dion).** Know the responsibilities in four categories — executive, security, data and system roles. Pay particular attention to the **data owner, data custodian and data steward**. Authority and accountability originate with executive leadership, while responsibilities are delegated to specialists.
+> **CISSP exam focus (Dion):** Know the responsibilities in four categories — executive, security, data and system roles. Pay particular attention to the **data owner, data custodian and data steward**. Authority and accountability originate with executive leadership, while responsibilities are delegated to specialists.
 
 #### Executive roles
 
-- **Chief Executive Officer (CEO)** — Overall business leadership, mission, vision and executive accountability for security. Delegates responsibility while retaining accountability.  **Example:** Sponsors secure payroll and ensures it meets business and compliance objectives.
+- **Chief Executive Officer (CEO)** — Overall business leadership, mission, vision and executive accountability for security. Delegates responsibility while retaining accountability.  
+  *Example:* Sponsors secure payroll and ensures it meets business and compliance objectives.
 - **Chief Financial Officer (CFO)** — Financial strategy, assets and liabilities, accounting, investment and budgets.  **Example:** Approves payroll security funding in coordination with security leadership.
-- **Chief Information Officer (CIO)** — Organization-wide information technology and information systems vision and strategy.  **Example:** Sets the strategy for payroll's technology and cloud migration.
-- **Chief Information Security Officer (CISO)** — Security program vision and strategy, top-down security direction, Governance, Risk and Compliance (GRC), and adequate security resources.  **Example:** Sets payroll security objectives and works with the CFO to fund safeguards.
-- **Board or committee** — Governance oversight and decisions. May commission specialized working groups (tiger teams or trade study teams) to assess proposals and report costs, resources and feasibility.  **Example:** Reviews a payroll cloud migration proposal and decides whether to proceed or defer.
+- **Chief Information Officer (CIO)** — Organization-wide information technology and information systems vision and strategy.  
+  *Example:* Sets the strategy for payroll's technology and cloud migration.
+- **Chief Information Security Officer (CISO)** — Security program vision and strategy, top-down security direction, Governance, Risk and Compliance (GRC), and adequate security resources.  
+  *Example:* Sets payroll security objectives and works with the CFO to fund safeguards.
+- **Board or committee** — Governance oversight and decisions. May commission specialized working groups (tiger teams or trade study teams) to assess proposals and report costs, resources and feasibility.  
+  *Example:* Reviews a payroll cloud migration proposal and decides whether to proceed or defer.
 
 The CISO role may not exist in every organization. The CIO or other leadership can designate someone to oversee the security program.
 
 #### Security roles
 
-- **Security Manager (Information System Security Manager, ISSM)** — **Manages the program.** Develops the security program and manages people, budgeting and resources. Acts as liaison to executives and translates technical assessment results into business risk and executive summaries.  **Example:** Assigns staff and resources to protect payroll and presents findings to leadership.
-- **Security Officer (Information System Security Officer, ISSO)** — **Implements and maintains the program.** Coordinates changes, maintenance, patching and upgrades so they preserve security requirements and the CIA triad.  **Example:** Sets up quarterly access reviews and follows up on missed reviews.
-- **Security Analyst** — **Detects, analyzes and responds** to threats and attacks. Examines audit logs, system logs and security alerts.  **Example:** Investigates an alert about an unusual export of salary records.
-- **Security Engineer** — **Builds technical controls.** Defines technical security requirements, researches, designs, integrates, deploys and tests security solutions.  **Example:** Builds and tests the alert for unusual salary exports.
+- **Security Manager (Information System Security Manager, ISSM)** — **Manages the program.** Develops the security program and manages people, budgeting and resources. Acts as liaison to executives and translates technical assessment results into business risk and executive summaries.  
+  *Example:* Assigns staff and resources to protect payroll and presents findings to leadership.
+- **Security Officer (Information System Security Officer, ISSO)** — **Implements and maintains the program.** Coordinates changes, maintenance, patching and upgrades so they preserve security requirements and the CIA triad.  
+  *Example:* Sets up quarterly access reviews and follows up on missed reviews.
+- **Security Analyst** — **Detects, analyzes and responds** to threats and attacks. Examines audit logs, system logs and security alerts.  
+  *Example:* Investigates an alert about an unusual export of salary records.
+- **Security Engineer** — **Builds technical controls.** Defines technical security requirements, researches, designs, integrates, deploys and tests security solutions.  
+  *Example:* Builds and tests the alert for unusual salary exports.
 
 **Explicit exam cue (Dion).** Detailed risk analysis, vulnerability assessment and other security assessment reports are normally intended for the **Security Manager**, who interprets findings and communicates the business impact in an executive summary to leadership.
 
 #### Data roles
 
-- **Data Owner** — **Decides classification and protection.** Understands the impact of data compromise and is accountable for deciding the required level of protection. Can be an executive or another designated owner.  **Example:** Classifies salaries as confidential and decides who may export them.
-- **Data Custodian** — **Implements protection.** Performs keyboard-level configuration and maintains the safeguards specified by the owner.  **Example:** Applies approved export permissions and encrypts payroll backups.
-- **Data Steward** — **Provides subject matter expertise.** Advises the owner and custodian on the data's meaning, quality, appropriate use and protection requirements.  **Example:** Defines gross and net pay, flags inconsistent records, and advises on privacy requirements for payroll data.
+- **Data Owner** — **Decides classification and protection.** Understands the impact of data compromise and is accountable for deciding the required level of protection. Can be an executive or another designated owner.  
+  *Example:* Classifies salaries as confidential and decides who may export them.
+- **Data Custodian** — **Implements protection.** Performs keyboard-level configuration and maintains the safeguards specified by the owner.  
+  *Example:* Applies approved export permissions and encrypts payroll backups.
+- **Data Steward** — **Provides subject matter expertise.** Advises the owner and custodian on the data's meaning, quality, appropriate use and protection requirements.  
+  *Example:* Defines gross and net pay, flags inconsistent records, and advises on privacy requirements for payroll data.
 
 **Quick recall.** Who may export salary data? The **data owner** decides. What does each field mean, and what privacy requirements apply? The **steward** advises. Who enforces the decision? The **custodian** applies the permissions.
 
 #### System roles
 
-- **Information System Owner** (additional role) — **Owns one system's lifecycle** from procurement and development through integration, operation and maintenance.  **Example:** Ensures the payroll system still meets security requirements after an upgrade.
-- **Administrator** — **Operates and maintains the system.** Uses privileged access (such as administrator or root access), and may also perform data custodian duties.  **Example:** Installs the payroll application and patches its servers.
-- **Auditor** — **Independently verifies compliance** with security policy and may audit performance or other system metrics.  **Example:** Compares dated approvals with policy deadlines to verify that each quarterly review took place on time.
+- **Information System Owner** (additional role) — **Owns one system's lifecycle** from procurement and development through integration, operation and maintenance.  
+  *Example:* Ensures the payroll system still meets security requirements after an upgrade.
+- **Administrator** — **Operates and maintains the system.** Uses privileged access (such as administrator or root access), and may also perform data custodian duties.  
+  *Example:* Installs the payroll application and patches its servers.
+- **Auditor** — **Independently verifies compliance** with security policy and may audit performance or other system metrics.  
+  *Example:* Compares dated approvals with policy deadlines to verify that each quarterly review took place on time.
 - **User** — **Uses the system** and its data for authorized tasks.  **Example:** A payroll clerk processes salaries using approved access.
 
-**Exam cue.** When several roles implement security, identify what they implement. The **manager** manages the program, the **officer** coordinates and operates it, the **engineer** builds technical controls, the **custodian** configures data protection, and the **administrator** operates the system. Job titles and reporting structures vary by organization.
+> **Exam cue:** When several roles implement security, identify what they implement. The **manager** manages the program, the **officer** coordinates and operates it, the **engineer** builds technical controls, the **custodian** configures data protection, and the **administrator** operates the system. Job titles and reporting structures vary by organization.
 
 [National Institute of Standards and Technology (NIST) Special Publication 800-18, Revision 1, §1.7.2](https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-18r1.pdf#page=12)
+
+**Reference table:** [Roles and responsibilities](CISSP_Domain_1_Reference_Tables.md#organizational-roles).
 
 ### Due care and due diligence
 
 *Jason Dion · Section 3 · Lecture 15*
 
-**CISSP exam focus (Dion).** Know both definitions, distinguish them in scenarios, and understand the implications of failing to exercise reasonable care and diligence.
+> **CISSP exam focus (Dion):** Know both definitions, distinguish them in scenarios, and understand the implications of failing to exercise reasonable care and diligence.
 
 Both concepts have legal and ethical roots and are applied to security governance. Failure to take reasonable precautions or adequately assess and maintain them may contribute to negligence or liability, depending on the circumstances.
 
-- **[Due care](https://www.law.cornell.edu/wex/due_care)** — **Do protect.** Take reasonable measures to prevent foreseeable harm to people and assets. The prudent-person standard asks what a reasonable person would do in similar circumstances.  **Example:** Restrict salary exports to authorized staff.
-- **[Due diligence](https://www.law.cornell.edu/wex/due_diligence)** — **Do research and maintain.** Investigate requirements and risks, evaluate safeguards before selection, then monitor, test and improve them to ensure continued effectiveness and compliance.  **Example:** Check who needs access, then test regularly that others are blocked.
+- **[Due care](https://www.law.cornell.edu/wex/due_care)** — **Do protect.** Take reasonable measures to prevent foreseeable harm to people and assets. The prudent-person standard asks what a reasonable person would do in similar circumstances.  
+  *Example:* Restrict salary exports to authorized staff.
+- **[Due diligence](https://www.law.cornell.edu/wex/due_diligence)** — **Do research and maintain.** Investigate requirements and risks, evaluate safeguards before selection, then monitor, test and improve them to ensure continued effectiveness and compliance.  
+  *Example:* Check who needs access, then test regularly that others are blocked.
 
 **Flow to remember**
 
-**Identify requirement → Research (due diligence) → Protect (due care) → Maintain and verify (due diligence).**
+**Sequence:** Identify requirement → Research (due diligence) → Protect (due care) → Maintain and verify (due diligence).
 
-**Exam cue.** Due diligence occurs **before and after** due care. Researching control requirements or vendors is due diligence. Implementing the appropriate controls is due care. Reviewing, maintaining and verifying them over time is due diligence.
+> **Exam cue:** Due diligence occurs **before and after** due care. Researching control requirements or vendors is due diligence. Implementing the appropriate controls is due care. Reviewing, maintaining and verifying them over time is due diligence.
+
+**Reference table:** [Governance and planning — due care/due diligence](CISSP_Domain_1_Reference_Tables.md#governance-and-planning).
 
 ### Security control frameworks
 
@@ -184,7 +237,7 @@ Both concepts have legal and ethical roots and are applied to security governanc
 
 **[Five COBIT 5 principles](https://www.isaca.org/resources/news-and-trends/industry-news/2014/cobit-5s-flexibility-key-to-success):** Meet stakeholder needs; cover the enterprise end to end; apply a single integrated framework; enable a holistic approach; separate governance from management. These are principles, not steps.
 
-**Exam cue.** [Governance](https://www.isaca.org/resources/news-and-trends/industry-news/2017/using-cobit-in-government-departments) covers **Evaluate, Direct and Monitor (EDM)**. Management **plans, builds, runs and monitors** daily operations.
+> **Exam cue:** [Governance](https://www.isaca.org/resources/news-and-trends/industry-news/2017/using-cobit-in-government-departments) covers **Evaluate, Direct and Monitor (EDM)**. Management **plans, builds, runs and monitors** daily operations.
 
 **Edition check.** The slides use five principles from **COBIT 5**. [COBIT 2019](https://www.isaca.org/resources/news-and-trends/industry-news/2020/cobit-2019-and-cobit-5-comparison) has six governance system principles and three framework principles.
 
@@ -200,9 +253,11 @@ Both concepts have legal and ethical roots and are applied to security governanc
 
 **Five components:** Control environment; risk assessment; control activities; information and communication; monitoring activities. They work together, rather than forming a fixed sequence.
 
-**Exam cue.** SOX Section 404 → internal control over financial reporting → COSO Internal Control.
+> **Exam cue:** SOX Section 404 → internal control over financial reporting → COSO Internal Control.
 
 **Distinguish.** COSO [Enterprise Risk Management (ERM)](#committee-of-sponsoring-organizations-of-the-treadway-commission-coso) (Section 1.9) addresses risk across governance, strategy and performance. COSO Internal Control focuses on the effectiveness of controls.
+
+**Reference table:** [COBIT, COSO and other governance frameworks](CISSP_Domain_1_Reference_Tables.md#governance-frameworks).
 
 #### ISO/IEC 27002 — Information security controls
 
@@ -225,23 +280,31 @@ The National Institute of Standards and Technology (NIST) publishes Special Publ
 
 **Control selection.** Tailor the baseline to risks and priorities. Use an **overlay** to adapt controls to a sector, technology or data type.
 
+**Reference table:** [ISO and NIST control standards](CISSP_Domain_1_Reference_Tables.md#control-standards).
+
+---
+
 ## 1.4 Laws, regulations and industry standards
+
+**Study flow:** Determine obligations → identify applicable laws and privacy duties → PCI DSS and banking → intellectual property and transfers → cybercrime.
 
 *Jason Dion · Section 3 · Lectures 16–20*
 
 ### Determining compliance requirements
 
-**CISSP exam focus (Dion).** Know which requirements apply, how to provide the required protection, and how to prove compliance. Requirements may come from a law, regulation, contract or industry standard.
+> **CISSP exam focus (Dion):** Know which requirements apply, how to provide the required protection, and how to prove compliance. Requirements may come from a law, regulation, contract or industry standard.
 
-**Identify applicable obligations → Apply safeguards → Demonstrate compliance with evidence.**
+**Sequence:** Identify applicable obligations → Apply safeguards → Demonstrate compliance with evidence.
 
 **Noncompliance:** Contractual consequences, administrative or civil penalties (fines, lawsuits), or criminal penalties (including imprisonment) when criminal law is violated.
 
-**Exam cue.** Implementing a control is not enough; the organization must be able to demonstrate compliance.
+> **Exam cue:** Implementing a control is not enough; the organization must be able to demonstrate compliance.
+
+**Reference table:** [Compliance and export controls](CISSP_Domain_1_Reference_Tables.md#compliance-and-export-controls).
 
 ### Key laws and regulations
 
-**CISSP exam focus (Dion).** Recognize each law by its purpose, affected industry and protected information. Give particular attention to privacy, payment card security and the General Data Protection Regulation (GDPR).
+> **CISSP exam focus (Dion):** Recognize each law by its purpose, affected industry and protected information. Give particular attention to privacy, payment card security and the General Data Protection Regulation (GDPR).
 
 #### Privacy and healthcare
 
@@ -278,7 +341,7 @@ The National Institute of Standards and Technology (NIST) publishes Special Publ
 
 European Union (EU) privacy regulation. Adopted in 2016; applicable since **25 May 2018**.
 
-**CISSP exam focus (Dion).** Understand the controller/processor distinction and individual rights.
+> **CISSP exam focus (Dion):** Understand the controller/processor distinction and individual rights.
 
 #### Scope and roles
 
@@ -299,7 +362,7 @@ European Union (EU) privacy regulation. Adopted in 2016; applicable since **25 M
 - **Objection** — Object to specified processing, including direct marketing.
 - **Automated decisions** — Safeguards against certain decisions made solely by automated processing.
 
-**Exam cue.** The right to erasure is not absolute. A legal duty to retain payroll records can override it. [GDPR rights have conditions and exceptions](https://eur-lex.europa.eu/eli/reg/2016/679).
+> **Exam cue:** The right to erasure is not absolute. A legal duty to retain payroll records can override it. [GDPR rights have conditions and exceptions](https://eur-lex.europa.eu/eli/reg/2016/679).
 
 **Do not confuse:** GDPR is the EU privacy regulation; the EU-US Privacy Shield was a separate transfer mechanism, invalidated in 2020 ([EU Commission](https://commission.europa.eu/law/law-topic/data-protection/international-dimension-data-protection/eu-us-data-transfers_en)).
 
@@ -309,7 +372,7 @@ European Union (EU) privacy regulation. Adopted in 2016; applicable since **25 M
 
 **Purpose:** Protect payment card data from unauthorized access and disclosure. PCI DSS is an **industry standard, not itself a law or regulation**, generally enforced through acquiring-bank or card-brand contracts. Some laws also require compliance, e.g., [Nevada law §603A.215](https://www.leg.state.nv.us/Division/Legal/LawLibrary/NRs/NRS-603A.html#NRS603ASec215).
 
-**CISSP exam focus (Dion).** Know the difference between Cardholder Data (CHD) and Sensitive Authentication Data (SAD), the Cardholder Data Environment (CDE) and its scope, and recognize the 12 high-level requirements in scenarios. Detailed sub-requirements and supporting guidance documents need not be memorized. Older firewall/default-password wording maps to current requirements 1 and 2.
+> **CISSP exam focus (Dion):** Know the difference between Cardholder Data (CHD) and Sensitive Authentication Data (SAD), the Cardholder Data Environment (CDE) and its scope, and recognize the 12 high-level requirements in scenarios. Detailed sub-requirements and supporting guidance documents need not be memorized. Older firewall/default-password wording maps to current requirements 1 and 2.
 
 #### Account data and scope
 
@@ -322,7 +385,7 @@ European Union (EU) privacy regulation. Adopted in 2016; applicable since **25 M
 
 **Outsourced payment gateway.** Using a third-party payment processor can reduce the merchant's scope but [does not remove its PCI DSS responsibilities](https://www.pcisecuritystandards.org/faqs/does-pci-dss-apply-to-merchants-who-outsource-all-payment-processing-operations-and-never-store-process-or-transmit-cardholder-data/). Protect payment data sent to the provider, check the provider's compliance and define shared responsibilities.
 
-**Exam traps.** Service code = CHD; card verification code = SAD. A merchant cannot save the verification code for repeat purchases. An ordinary bank account number is not a PAN; [PCI DSS applies to payment card data](https://www.pcisecuritystandards.org/faqs/1335/), not bank account data generally.
+> **Exam traps:** Service code = CHD; card verification code = SAD. A merchant cannot save the verification code for repeat purchases. An ordinary bank account number is not a PAN; [PCI DSS applies to payment card data](https://www.pcisecuritystandards.org/faqs/1335/), not bank account data generally.
 
 #### Six goals and 12 requirements
 
@@ -337,19 +400,25 @@ European Union (EU) privacy regulation. Adopted in 2016; applicable since **25 M
 
 **Due care** — implement appropriate controls and document the approved procedures. **Due diligence** — regularly verify their effectiveness and keep controls and documentation current; documentation alone is not proof of effectiveness.
 
+**Reference table:** [Six PCI DSS goals and 12 requirements](CISSP_Domain_1_Reference_Tables.md#pci-dss-requirements).
+
 #### Ongoing compliance and assessment
 
-**Exam focus (Lecture 39).** Know the four-step ongoing compliance process, three assessment methods, Report on Compliance (ROC) vs. Self-Assessment Questionnaire (SAQ), and merchant levels. Be familiar with the assessment sequence; detailed testing procedures and attestation forms are not a memorization priority.
+> **Exam focus (Lecture 39):** Know the four-step ongoing compliance process, three assessment methods, Report on Compliance (ROC) vs. Self-Assessment Questionnaire (SAQ), and merchant levels. Be familiar with the assessment sequence; detailed testing procedures and attestation forms are not a memorization priority.
 
 **ARRM (Dion’s memory aid): Assess → Remediate → Report → Monitor and maintain.** See the [PCI DSS Quick Reference Guide](https://www.pcisecuritystandards.org/document_library/) and study card for details.
 
 **Assessment flow:** Confirm scope → assess against applicable requirements → complete the appropriate report → submit required documentation → address remaining findings. Do not confuse this reporting workflow with the ongoing ARRM cycle.
 
+**Reference table:** [PCI DSS compliance and assessment workflows](CISSP_Domain_1_Reference_Tables.md#pci-dss-assessment-and-validation).
+
 #### Assessment methods
 
 **Examine** (inspect evidence); **Observe** (watch controls in action); **Interview** (ask personnel).
 
-**Exam trap.** [PCI DSS](https://www.pcisecuritystandards.org/documents/PCI-DSS-v4-0-SAQ-D-Merchant.pdf#page=5) uses **examine, observe and interview**. [National Institute of Standards and Technology (NIST) Special Publication (SP) 800-53A](https://csrc.nist.gov/pubs/sp/800/53/a/r5/final) uses **examine, interview and test**. Testing compares actual and expected behavior.
+> **Exam trap:** [PCI DSS](https://www.pcisecuritystandards.org/documents/PCI-DSS-v4-0-SAQ-D-Merchant.pdf#page=5) uses **examine, observe and interview**. [National Institute of Standards and Technology (NIST) Special Publication (SP) 800-53A](https://csrc.nist.gov/pubs/sp/800/53/a/r5/final) uses **examine, interview and test**. Testing compares actual and expected behavior.
+
+**Reference table:** [Assessment methods — PCI versus NIST](CISSP_Domain_1_Reference_Tables.md#control-selection-and-assessment).
 
 #### Merchant levels and validation
 
@@ -362,11 +431,13 @@ Under [Mastercard’s rules](https://www.mastercard.com/content/mccom/global/en/
 
 **Merchant levels (Dion/Mastercard example):** Level 1 > 6 million all-channel transactions (ROC); Level 2 > 1 million through 6 million all-channel (generally SAQ); Level 3 > 20,000 through 1 million e-commerce (generally SAQ); Level 4 — remaining merchants (generally SAQ).
 
-**Exam cue (Dion):** Level 1 → ROC; levels 2–4 → generally SAQ. Memorize the volume bands, but distinguish the course’s simplified rule from actual brand-specific validation requirements. Level 3 uses e-commerce volume, not all channels.
+> **Exam cue (Dion):** Level 1 → ROC; levels 2–4 → generally SAQ. Memorize the volume bands, but distinguish the course’s simplified rule from actual brand-specific validation requirements. Level 3 uses e-commerce volume, not all channels.
 
 **Real-world qualification:** [SAQ eligibility](https://www.pcisecuritystandards.org/faqs/1215/) and validation obligations depend on the payment brand and acquirer. Mastercard permits an ISA in certain assessments, requires assessor involvement for certain Level 2 SAQs, and does not generally require Level 3 or 4 merchants to validate directly to Mastercard. All applicable merchants must still comply. A merchant may also choose an ROC where permitted.
 
 **Example.** Exactly 1,000,000 online payments and no other transactions = Level 3 by volume. One additional in-store payment = Level 2 (1,000,001 total).
+
+**Reference table:** [PCI DSS reporting and merchant levels](CISSP_Domain_1_Reference_Tables.md#pci-dss-assessment-and-validation).
 
 ### Basel II banking framework
 
@@ -382,17 +453,23 @@ Under [Mastercard’s rules](https://www.mastercard.com/content/mccom/global/en/
 
 **Minimum capital requirements** (Maintain); **Supervisory review** (Verify); **Market discipline** (Disclose). These are three pillars, not a mandatory sequence.
 
-**CISSP exam cue.** Banking risk and capital adequacy = **Basel II**. Cyberattack or system failure causing bank losses = **operational risk**. Protecting payment card data = **PCI DSS**. Focus on the purpose, three risk types and three pillars rather than detailed capital calculations.
+> **CISSP exam cue:** Banking risk and capital adequacy = **Basel II**. Cyberattack or system failure causing bank losses = **operational risk**. Protecting payment card data = **PCI DSS**. Focus on the purpose, three risk types and three pillars rather than detailed capital calculations.
+
+**Reference table:** [Basel II pillars](CISSP_Domain_1_Reference_Tables.md#basel-ii-banking-framework).
 
 ### Intellectual property (IP) and licensing
 
-**CISSP exam focus (Dion).** Distinguish what each protection method covers, understand licensing and its security implications, and recognize international IP protection. Practice due care and due diligence when safeguarding confidential IP.
+> **CISSP exam focus (Dion):** Distinguish what each protection method covers, understand licensing and its security implications, and recognize international IP protection. Practice due care and due diligence when safeguarding confidential IP.
 
-- [Patent](https://www.wipo.int/en/web/patents/faq_patents) — **Invention.** Disclosure in exchange for the right to exclude others for a limited time.  **Example:** Patentable video compression technique.
-- [Trademark](https://www.uspto.gov/trademarks/basics/what-trademark) — **Brand identity.** Identifies the source of goods or services; a service mark identifies services.  **Example:** App name, logo or slogan.
+- [Patent](https://www.wipo.int/en/web/patents/faq_patents) — **Invention.** Disclosure in exchange for the right to exclude others for a limited time.  
+  *Example:* Patentable video compression technique.
+- [Trademark](https://www.uspto.gov/trademarks/basics/what-trademark) — **Brand identity.** Identifies the source of goods or services; a service mark identifies services.  
+  *Example:* App name, logo or slogan.
 - [Copyright](https://www.copyright.gov/register/tx-programs.html) — **Original expression**, not the underlying idea.  **Example:** Source code, tutorials, blog articles.
-- [Trade secret](https://www.wipo.int/en/web/trade-secrets/tradesecrets_faqs) — **Confidential know-how** with value because it is secret. Requires reasonable measures to maintain secrecy.  **Example:** Restricted recommendation formula.
-- [License](https://www.wipo.int/en/web/business/assignment-licensing) — **Permission to use**, subject to terms; ownership stays with the owner.  **Example:** Install the app on five devices.
+- [Trade secret](https://www.wipo.int/en/web/trade-secrets/tradesecrets_faqs) — **Confidential know-how** with value because it is secret. Requires reasonable measures to maintain secrecy.  
+  *Example:* Restricted recommendation formula.
+- [License](https://www.wipo.int/en/web/business/assignment-licensing) — **Permission to use**, subject to terms; ownership stays with the owner.  
+  *Example:* Install the app on five devices.
 
 **Exam distinctions — video compression software**
 
@@ -406,7 +483,7 @@ Under [Mastercard’s rules](https://www.mastercard.com/content/mccom/global/en/
 - Uploading the video and crediting Jason Dion — attribution only, not permission.
 - Obtaining the copyright holder's authorization — permission; follow license conditions, including attribution if required.
 
-**Exam cue.** Giving credit does not authorize reuse. Obtain permission or a license (e.g., an applicable Creative Commons license), unless a legal exception such as fair use applies.
+> **Exam cue:** Giving credit does not authorize reuse. Obtain permission or a license (e.g., an applicable Creative Commons license), unless a legal exception such as fair use applies.
 
 #### License types
 
@@ -427,17 +504,19 @@ Under [Mastercard’s rules](https://www.mastercard.com/content/mccom/global/en/
 
 **Purpose:** Prevent unauthorized transfers of controlled technologies and sensitive information across borders. Applies to hardware, software, technical information, data and computing services, including overseas outsourcing.
 
-**Identify item, destination, end user and intended use → Check applicable rules and obtain approval/licenses → Apply administrative, technical and physical controls.**
+**Sequence:** Identify item, destination, end user and intended use → Check applicable rules and obtain approval/licenses → Apply administrative, technical and physical controls.
 
 #### Wassenaar Arrangement
 
 [Wassenaar Arrangement](https://www.wassenaar.org/about-us/) coordinates export controls on conventional arms and **dual-use goods and technologies** (civilian and military uses), including preventing their acquisition by terrorists. Each participating country makes licensing decisions under its own laws.
 
-**CISSP exam focus (Dion).** Know the purpose of export/import controls and transborder data flow. For Wassenaar, focus on **Category 5 only**.
+> **CISSP exam focus (Dion):** Know the purpose of export/import controls and transborder data flow. For Wassenaar, focus on **Category 5 only**.
 
 **[Category 5](https://www.wassenaar.org/control-lists/):** Part 1 — telecommunications; Part 2 — information security, including controlled encryption.
 
 Other categories are reference material.
+
+**Reference table:** [Export controls and Wassenaar Category 5](CISSP_Domain_1_Reference_Tables.md#compliance-and-export-controls).
 
 ### Transborder data flow
 
@@ -445,16 +524,16 @@ Other categories are reference material.
 - **[Data localization](https://www.oecd.org/en/publications/economic-implications-of-data-regulation_aa285504-en/full-report/component-5.html)** — Laws may require local storage, local processing or both. Verify where cloud and outsourced services store and process data.
 - **Data trading** — Buying/selling data may be lawful or illicit. Check privacy, authorization and transfer restrictions.
 
-**Exam cue.** If a German employer stores payroll data in Germany but grants an Indian vendor remote access, that access can still count as an international transfer even without a download.
+> **Exam cue:** If a German employer stores payroll data in Germany but grants an Indian vendor remote access, that access can still count as an international transfer even without a download.
 
 ### Cybercrime and threat actors
 
-**CISSP exam focus (Dion).** Distinguish cybercrime from a data breach, recognize threat actor and attack types, and understand intentional disruption, intentional destruction and hacktivism.
+> **CISSP exam focus (Dion):** Distinguish cybercrime from a data breach, recognize threat actor and attack types, and understand intentional disruption, intentional destruction and hacktivism.
 
 - **Cybercrime** — Criminal conduct using or targeting computing systems (e.g., unauthorized intrusion or service disruption).
 - **Data breach** — Unauthorized access to or disclosure of protected information; may result from an external attacker, insider or mistake.
 
-**Exam cue.** A cybercrime can disrupt service without exposing data; a data breach can occur without criminal intent.
+> **Exam cue:** A cybercrime can disrupt service without exposing data; a data breach can occur without criminal intent.
 
 #### Threat actors
 
@@ -485,13 +564,16 @@ Other categories are reference material.
 - [Website defacement](https://attack.mitre.org/techniques/T1491/002/) — Unauthorized change to website content.  **Security impact:** **Integrity**
 - [Doxxing](https://www.cisa.gov/sites/default/files/2024-06/personal-security-considerations-action-guide-critical-infrastructure-workers_06-07-2024_508.pdf#page=7) — Public exposure of private information without consent.  **Security impact:** **Confidentiality**
 
-**Exam traps:**
-- Political slogan replacing a homepage: motive = hacktivism; method = defacement; affected property = integrity.
+> **Exam traps:** - Political slogan replacing a homepage: motive = hacktivism; method = defacement; affected property = integrity.
 - Approved [media sanitization](https://csrc.nist.gov/pubs/sp/800/88/r2/final) protects confidentiality; unauthorized data destruction harms organizational assets.
+
+---
 
 ## 1.5 Investigation types and requirements
 
-**Exam cue.** One incident can trigger several investigations. Identify the **question being asked**. Suppose someone redirects an employee’s salary to another bank account.
+**Study flow:** Identify the investigation type → preserve and handle evidence → communicate findings.
+
+> **Exam cue:** One incident can trigger several investigations. Identify the **question being asked**. Suppose someone redirects an employee’s salary to another bank account.
 
 - **Administrative** — Internal policy violation. **Example:** Did the clerk skip the required second approval?
 - **Criminal** — Suspected crime. **Example:** Did someone deliberately redirect the payment to steal it?
@@ -499,6 +581,8 @@ Other categories are reference material.
 - **Regulatory** — Compliance with a law or regulation. **Example:** Did the provider meet the data protection regulator’s requirements for safeguarding bank details?
 
 The [CISSP exam outline](https://www.isc2.org/certifications/cissp/cissp-certification-exam-outline) also lists **industry standards**. For example, payment card industry rules may require a [forensic investigation](https://www.pcisecuritystandards.org/program_training_and_qualification/pci_forensic_investigator/) after a suspected cardholder data breach.
+
+**Reference table:** [Investigation types](CISSP_Domain_1_Reference_Tables.md#investigation-types).
 
 ### Security’s role in an investigation
 
@@ -508,11 +592,17 @@ The [CISSP exam outline](https://www.isc2.org/certifications/cissp/cissp-certifi
 
 **Civil case.** If the employer sues the payroll provider, the **[plaintiff](https://www.uscourts.gov/about-federal-courts/types-cases/civil-cases)** (employer) brings the claim. The **[defendant](https://www.almd.uscourts.gov/jurors/commonly-used-terms)** (provider) responds to it. [Both sides preserve relevant evidence](https://www.flmd.uscourts.gov/node/1293), even when it weakens their own case.
 
+**Reference table:** [Investigation evidence handling](CISSP_Domain_1_Reference_Tables.md#investigation-evidence-handling).
+
+---
+
 ## 1.6 Security policies, standards, procedures and guidelines
+
+**Study flow:** Document hierarchy → policy scope → development and implementation → exceptions and review.
 
 *Jason Dion · Section 3 · Lecture 21 — Security Compliance Artifacts*
 
-**CISSP exam focus (Dion).** Understand the purpose of each document, the three policy types, and how documents are developed, implemented, reviewed and maintained. You do **not** need to know how to write each document from scratch.
+> **CISSP exam focus (Dion):** Understand the purpose of each document, the three policy types, and how documents are developed, implemented, reviewed and maintained. You do **not** need to know how to write each document from scratch.
 
 Security documents define expected behavior, make control implementation consistent across the organization, and provide evidence of compliance. They are administrative controls.
 
@@ -526,19 +616,21 @@ Security documents define expected behavior, make control implementation consist
 
 **Flow:** External requirements and business objectives → policy → standards → baselines and procedures. Guidelines provide supporting recommendations; they do not override mandatory requirements.
 
-**Exam cue.** A baseline becomes a formal requirement once approved. Changes to it follow change and configuration management, including stakeholder approval. A guideline is recommended rather than mandatory unless adopted into a binding requirement.
+> **Exam cue:** A baseline becomes a formal requirement once approved. Changes to it follow change and configuration management, including stakeholder approval. A guideline is recommended rather than mandatory unless adopted into a binding requirement.
 
 ### Three types of security policies
 
 **Organizational policy** — enterprise-wide direction; **Issue-specific policy** — a topic or activity; **System-specific policy** — a particular system or device.
 
-**Exam cue.** Organization-wide direction = organizational; one issue or activity = issue-specific; a particular system = system-specific.
+> **Exam cue:** Organization-wide direction = organizational; one issue or activity = issue-specific; a particular system = system-specific.
+
+**Reference table:** [Security document hierarchy and policy types](CISSP_Domain_1_Reference_Tables.md#security-document-types).
 
 ### Security documentation lifecycle
 
-**Develop → Implement → Verify → Review and maintain.**
+**Sequence:** Develop → Implement → Verify → Review and maintain.
 
-**Exam cue.** Understand development and review; this is not a formal sequence to memorize. Documentation alone does not prove control effectiveness.
+> **Exam cue:** Understand development and review; this is not a formal sequence to memorize. Documentation alone does not prove control effectiveness.
 
 **Due care:** Implement appropriate safeguards. **Due diligence:** Review, test and keep documents and safeguards current. See [Due care and due diligence](#due-care-and-due-diligence).
 
@@ -550,9 +642,15 @@ An exception permits a defined deviation from an internal requirement through fo
 2. Obtain approval and risk acceptance from the authorized stakeholder within organizational risk tolerance.
 3. Record the decision, scope and expiry/review date; monitor and revisit the exception.
 
-**Exam trap.** Internal risk acceptance cannot override a legal or regulatory obligation. If an applicable law or regulation cannot be met, seek legal/compliance guidance and any permitted external waiver or alternative rather than accepting noncompliance internally.
+> **Exam trap:** Internal risk acceptance cannot override a legal or regulatory obligation. If an applicable law or regulation cannot be met, seek legal/compliance guidance and any permitted external waiver or alternative rather than accepting noncompliance internally.
+
+**Reference table:** [Documentation lifecycle and exceptions](CISSP_Domain_1_Reference_Tables.md#documentation-lifecycle-and-exceptions).
+
+---
 
 ## 1.7 Business continuity requirements
+
+**Study flow:** Continuity requirements → contingency planning → business impact analysis → recovery targets → appropriate plan.
 
 **Business continuity (BC)** keeps critical work going during and after a disruption. If the payroll system fails, employees still need to be paid on time.
 
@@ -567,11 +665,13 @@ An exception permits a defined deviation from an internal requirement through fo
 
 [NIST SP 800-34 — seven contingency planning steps](https://nvlpubs.nist.gov/nistpubs/legacy/sp/nistspecialpublication800-34r1.pdf#page=27):
 
-**Develop the policy statement → Conduct BIA → Identify preventive controls → Create contingency strategies → Develop the Information System Contingency Plan (ISCP) → Conduct Testing, Training and Exercises (TT&E) → Maintain the plan.**
+**Sequence:** Develop the policy statement → Conduct BIA → Identify preventive controls → Create contingency strategies → Develop the Information System Contingency Plan (ISCP) → Conduct Testing, Training and Exercises (TT&E) → Maintain the plan.
 
 Start the BIA early in the **System Development Life Cycle (SDLC)**. Match the plan’s detail to the system’s security requirements and impact level.
 
-**Exam cue.** Start with **policy**. The **BIA** sets priorities and deadlines. The **strategy** selects a recovery method. The **plan** gives step-by-step instructions.
+> **Exam cue:** Start with **policy**. The **BIA** sets priorities and deadlines. The **strategy** selects a recovery method. The **plan** gives step-by-step instructions.
+
+**Reference table:** [NIST contingency planning and BIA steps](CISSP_Domain_1_Reference_Tables.md#contingency-planning-and-bia).
 
 ### Business Impact Analysis (BIA)
 
@@ -581,15 +681,17 @@ A BIA estimates **how harm grows as an outage continues**. Business owners use i
 
 [NIST SP 800-34, Section 3.2](https://nvlpubs.nist.gov/nistpubs/legacy/sp/nistspecialpublication800-34r1.pdf#page=29) breaks the BIA (**step 2** of contingency planning) into three activities.
 
-**Determine business processes and recovery criticality → Identify required resources and dependencies → Prioritize system recovery.**
+**Sequence:** Determine business processes and recovery criticality → Identify required resources and dependencies → Prioritize system recovery.
 
 #### Organization-wide BIA (ISO/TS 22317)
 
 [ISO/TS 22317:2021](https://www.iso.org/standard/79000.html) guides the organization-wide analysis. For CISSP, understand the purpose and logical flow rather than memorizing the course's exact seven-step sequence.
 
-**Scope and assess → Prioritize and map dependencies → Set recovery objectives → Obtain executive approval.**
+**Sequence:** Scope and assess → Prioritize and map dependencies → Set recovery objectives → Obtain executive approval.
 
 **Example.** Payroll must resume in two hours, but its bank connection takes four hours to restore. Flag the dependency gap for a management decision.
+
+**Reference table:** [Contingency planning and BIA](CISSP_Domain_1_Reference_Tables.md#contingency-planning-and-bia).
 
 ### Recovery targets
 
@@ -599,7 +701,9 @@ Suppose payroll fails at **10:00**. Use these [recovery measures](https://nvlpub
 - **Recovery Time Objective (RTO):** target restoration time. 2 hours → system available by 12:00.
 - **Maximum Tolerable Downtime (MTD):** maximum business interruption. 3 hours → resume payroll by 13:00, including time for reconciliation.
 
-**Practice check.** Payroll returns at **11:30** with records through **09:30**. The team **meets the RTO** (90 minutes offline) but **misses the RPO** (30 minutes of data lost). Measure the RPO backward from the outage and the RTO forward.
+> **Practice check:** Payroll returns at **11:30** with records through **09:30**. The team **meets the RTO** (90 minutes offline) but **misses the RPO** (30 minutes of data lost). Measure the RPO backward from the outage and the RTO forward.
+
+**Reference table:** [Recovery targets — RPO, RTO and MTD](CISSP_Domain_1_Reference_Tables.md#recovery-targets).
 
 ### Which plan applies?
 
@@ -608,11 +712,15 @@ Suppose payroll fails at **10:00**. Use these [recovery measures](https://nvlpub
 - **Disaster Recovery Plan (DRP)** — [NIST SP 800-34, Table 2-2](https://nvlpubs.nist.gov/nistpubs/legacy/sp/nistspecialpublication800-34r1.pdf#page=25) defines the DRP around moving operations to an **alternate site**.
 - **Information System Contingency Plan (ISCP)** — Restores a **specific system** at the original or alternate site. The impact analysis prioritizes its components and dependencies.
 
+---
+
 ## 1.8 Personnel security policies
+
+**Study flow:** Personnel controls → screening and hiring → agreements → onboarding, transfers and termination.
 
 *Jason Dion · Section 2 · Lecture 12 — Personnel Security Policies*
 
-**CISSP exam focus (Dion).** Understand the three personnel control principles, the security benefits of candidate screening and hiring, employee agreements, and onboarding and offboarding. Apply personnel security throughout the employment lifecycle, including role changes.
+> **CISSP exam focus (Dion):** Understand the three personnel control principles, the security benefits of candidate screening and hiring, employee agreements, and onboarding and offboarding. Apply personnel security throughout the employment lifecycle, including role changes.
 
 ### Personnel security principles
 
@@ -620,29 +728,36 @@ Suppose payroll fails at **10:00**. Use these [recovery measures](https://nvlpub
 - **Least privilege** — Grant only the minimum permissions needed to perform assigned duties.  **Example:** A payroll clerk can update payroll records but cannot administer the server.
 - **Need-to-know** — Grant access only to the specific information required for assigned duties.  **Example:** A clerk can view records for their assigned employees, not everyone in the company.
 
-**Exam cue.** SoD divides **responsibilities**; least privilege limits **permissions**; need-to-know limits **information access**.
+> **Exam cue:** SoD divides **responsibilities**; least privilege limits **permissions**; need-to-know limits **information access**.
+
+**Reference table:** [Personnel security principles](CISSP_Domain_1_Reference_Tables.md#personnel-security-principles).
 
 ### Candidate screening and hiring
 
-**Define job criteria → Screen and interview → Conduct lawful, role-appropriate background checks.**
+**Sequence:** Define job criteria → Screen and interview → Conduct lawful, role-appropriate background checks.
 
-**Exam cue.** Follow privacy, employment and anti-discrimination requirements. Publicly available information is not automatically unrestricted for hiring decisions. Use only relevant, legally permitted checks.
+> **Exam cue:** Follow privacy, employment and anti-discrimination requirements. Publicly available information is not automatically unrestricted for hiring decisions. Use only relevant, legally permitted checks.
+
+**Reference table:** [Personnel screening and lifecycle](CISSP_Domain_1_Reference_Tables.md#personnel-lifecycle).
 
 ### Employment agreements and policies
 
 Have employees acknowledge and sign applicable agreements before granting access. Document responsibilities, compliance obligations and consequences of violations. A signed acknowledgement provides evidence that the employee accepted the requirements.
 
-- **Non-Disclosure Agreement (NDA)** — Protect confidential information, including after employment ends, according to its terms. Identify protected information, permitted disclosures and duration.  **Example:** Employee cannot disclose a confidential design to a new employer.
-- **Non-compete agreement** — Restrict specified competitive employment or activities after departure, where legally enforceable.  **Example:** Employee may be restricted from joining a defined competitor for a specified period.
+- **Non-Disclosure Agreement (NDA)** — Protect confidential information, including after employment ends, according to its terms. Identify protected information, permitted disclosures and duration.  
+  *Example:* Employee cannot disclose a confidential design to a new employer.
+- **Non-compete agreement** — Restrict specified competitive employment or activities after departure, where legally enforceable.  
+  *Example:* Employee may be restricted from joining a defined competitor for a specified period.
 - **Acceptable Use Policy (AUP)** — Define permitted and prohibited use of organizational assets.  **Example:** Prohibit unauthorized software installation on company laptops.
 - **Gift policy** — Limit gifts given or received to prevent improper influence, bribery and conflicts of interest.  **Example:** Reject a supplier's gift that exceeds the permitted limit.
-- **Conflict of interest policy** — Identify and disclose personal interests that may compromise unbiased business decisions.  **Example:** Disclose a family relationship with a potential supplier and follow the required approval process.
+- **Conflict of interest policy** — Identify and disclose personal interests that may compromise unbiased business decisions.  
+  *Example:* Disclose a family relationship with a potential supplier and follow the required approval process.
 
-**Exam cue.** NDA restricts **disclosure of information**; a non-compete restricts **competitive activities**. Non-compete enforceability varies by jurisdiction; do not memorize a fixed duration.
+> **Exam cue:** NDA restricts **disclosure of information**; a non-compete restricts **competitive activities**. Non-compete enforceability varies by jurisdiction; do not memorize a fixed duration.
 
 ### Employment lifecycle — onboarding, transfers and offboarding
 
-**Onboarding → Transfer / role change → Termination / offboarding.**
+**Sequence:** Onboarding → Transfer / role change → Termination / offboarding.
 
 - Onboarding: screening, agreements, awareness and policy acknowledgement; then authorize necessary access.
 - Transfer: revoke former-role access and grant only current-role permissions; prevent privilege accumulation.
@@ -656,9 +771,15 @@ Have employees acknowledge and sign applicable agreements before granting access
 - Remind the employee of continuing NDA and other applicable obligations; complete required exit documentation.
 - Conduct the process with dignity, confidentiality and appropriate witnesses. Dion recommends two or more people witnessing involuntary termination to reduce disputes and confrontation.
 
-**Exam cue.** Prioritize timely access revocation; do not wait for the employee to return equipment. Use least privilege and formal authorization throughout the lifecycle. Similar security and access requirements should be included in applicable vendor, consultant and contractor agreements (see [Supply Chain Risk Management](#111-supply-chain-risk-management-scrm)).
+> **Exam cue:** Prioritize timely access revocation; do not wait for the employee to return equipment. Use least privilege and formal authorization throughout the lifecycle. Similar security and access requirements should be included in applicable vendor, consultant and contractor agreements (see [Supply Chain Risk Management](#111-supply-chain-risk-management-scrm)).
+
+**Reference table:** [Personnel lifecycle — onboarding, transfer, termination](CISSP_Domain_1_Reference_Tables.md#personnel-lifecycle).
+
+---
 
 ## 1.9 Risk management concepts
+
+**Study flow:** Understand risk → assess and analyze → respond → select and assess controls → monitor → apply risk frameworks.
 
 *Jason Dion · Sections 4–6 · Lectures 23–26, 29–34, 36–39*
 
@@ -681,7 +802,7 @@ Have employees acknowledge and sign applicable agreements before granting access
 - [**Vulnerability**](https://csrc.nist.gov/glossary/term/vulnerability) — Weakness that permits harm.  **Example:** No backup power.
 - [**Risk**](https://csrc.nist.gov/glossary/term/risk) — Potential loss when a threat exploits a weakness.  **Example:** Delayed salary payments.
 
-**Exam cue.** A risk scenario requires a relevant threat and vulnerability. Assess the risk level using **likelihood and impact**. Unknown threats or weaknesses may still exist.
+> **Exam cue:** A risk scenario requires a relevant threat and vulnerability. Assess the risk level using **likelihood and impact**. Unknown threats or weaknesses may still exist.
 
 ### Four risk management activities
 
@@ -695,13 +816,15 @@ Have employees acknowledge and sign applicable agreements before granting access
 
 [NIST SP 800-30, Revision 1](https://csrc.nist.gov/pubs/sp/800/30/r1/final) — four steps in order:
 
-**Prepare → Conduct → Communicate and share results → Maintain.**
+**Sequence:** Prepare → Conduct → Communicate and share results → Maintain.
 
 **Conducting the assessment:** Threat source → threat event → vulnerabilities and predisposing conditions → likelihood → impact → risk.
 
 For an adversarial threat source, consider capability, intent and targeting. The same threat may affect multiple assets; evaluate likelihood and impact in context.
 
 Combine likelihood and impact; compare risks with business risk tolerance. The assessment informs a decision, but does not authorize the assessor to accept risk.
+
+**Reference table:** [Risk management and risk assessment steps](CISSP_Domain_1_Reference_Tables.md#risk-management-and-assessment).
 
 ### Risk analysis methods
 
@@ -730,7 +853,7 @@ Combine likelihood and impact; compare risks with business risk tolerance. The a
 - **Net annual benefit** = (ALE before − ALE after) − ACS = **\$75,000**.
 - **Total annual expected cost after treatment** = residual ALE + ACS = \$75,000.
 
-**Exam cues.** The WAF reduces **frequency (ARO)**, not loss per incident (SLE). The break-even safeguard cost is \$105,000/year. ALE estimates expected loss, not guaranteed loss.
+> **Exam cues:** The WAF reduces **frequency (ARO)**, not loss per incident (SLE). The break-even safeguard cost is \$105,000/year. ALE estimates expected loss, not guaranteed loss.
 
 For discretionary controls, weigh **cost** (proportionate to benefit), **benefit** (business problem solved) and **security** (risk reduction and compliance). Consider business impact, not just the asset purchase price; mandatory requirements still apply.
 
@@ -748,6 +871,8 @@ For discretionary controls, weigh **cost** (proportionate to benefit), **benefit
 - **Transfer** does not transfer ultimate organizational accountability.
 - **[Residual risk](https://csrc.nist.gov/glossary/term/residual_risk)** — risk remaining after treatment. Management accepts it explicitly or chooses further treatment; ignoring risk is not sound acceptance.
 
+**Reference table:** [Risk analysis, calculations and responses](CISSP_Domain_1_Reference_Tables.md#risk-analysis-and-responses).
+
 ### Risk monitoring and continuous improvement
 
 Monitor control effectiveness and compliance; reassess likelihood, impact and cost–benefit periodically and after changes; improve controls and retest. For example, review the WAF's effectiveness when a new application is deployed.
@@ -762,7 +887,7 @@ Ratings from 1 to 5 give an illustrative **semi-quantitative** score (not a mone
 
 **Score = likelihood (1–5) × impact (1–5).** Scores range from 1 to 25. Use organizational tolerance to assign risk ratings/colors. For illustration: 2 × 2 = 4; 3 × 4 = 12; 5 × 5 = 25.
 
-**Exam cue.** Likelihood 5 × impact 3 = 15; reversing them gives the same score but more severe consequences. Re-score risks when conditions change; prioritize risks outside tolerance. Color thresholds depend on organizational criteria.
+> **Exam cue:** Likelihood 5 × impact 3 = 15; reversing them gives the same score but more severe consequences. Re-score risks when conditions change; prioritize risks outside tolerance. Color thresholds depend on organizational criteria.
 
 ### Defense in depth and security controls
 
@@ -792,6 +917,8 @@ Ratings from 1 to 5 give an illustrative **semi-quantitative** score (not a mone
 - MFA is normally preventive; it is compensating when used as an alternative to a required control that cannot be implemented directly.
 - Corrective fixes a problem; recovery restores operations.
 
+**Reference table:** [Control categories and functions](CISSP_Domain_1_Reference_Tables.md#control-selection-and-assessment).
+
 ### Information Security Continuous Monitoring (ISCM)
 
 *Lecture 26 — Continuous Monitoring*
@@ -808,11 +935,13 @@ Document these elements and targets in the continuous monitoring plan. Consider 
 
 [NIST SP 800-137](https://csrc.nist.gov/pubs/sp/800/137/final) — know the steps in order.
 
-**Define → Establish → Implement → Analyze and report → Respond → Review and update.**
+**Sequence:** Define → Establish → Implement → Analyze and report → Respond → Review and update.
 
 **Related standard:** [ISO/IEC 27004](https://www.iso.org/standard/64120.html) (International Organization for Standardization / International Electrotechnical Commission) — monitoring, measurement, analysis and evaluation of information security performance and Information Security Management System (ISMS) effectiveness.
 
-**Exam focus (Dion):** Know the purpose and six steps of ISCM. The three tiers (organization → mission/business processes → information systems) explain the flow of strategy and monitoring feedback; detailed tier responsibilities need not be memorized.
+> **Exam focus (Dion):** Know the purpose and six steps of ISCM. The three tiers (organization → mission/business processes → information systems) explain the flow of strategy and monitoring feedback; detailed tier responsibilities need not be memorized.
+
+**Reference table:** [Continuous monitoring process and strategy](CISSP_Domain_1_Reference_Tables.md#continuous-monitoring).
 
 ### Control assessments
 
@@ -839,13 +968,13 @@ A control assessment verifies whether a control is correctly implemented, effect
 
 **Memory aid (Dion):** Privacy Drives Continuous Assessment (PDCA) — **Prepare → Develop the assessment plan → Conduct → Analyze results**. Different from the Plan–Do–Check–Act cycle.
 
-**Exam cue:** Obtain approval before testing; follow the approved scope and protect sensitive evidence. Assessors recommend remediation; management makes risk decisions.
+> **Exam cue:** Obtain approval before testing; follow the approved scope and protect sensitive evidence. Assessors recommend remediation; management makes risk decisions.
 
 #### Conducting the assessment
 
 **Examine** (inspect evidence); **Interview** (ask personnel); **Test** (exercise controls against expected results).
 
-**Exam trap:** NIST uses examine, interview and **test**; Payment Card Industry Data Security Standard (PCI DSS) uses examine, interview and **observe**. A scan alone does not establish compliance.
+> **Exam trap:** NIST uses examine, interview and **test**; Payment Card Industry Data Security Standard (PCI DSS) uses examine, interview and **observe**. A scan alone does not establish compliance.
 
 #### Privacy remediation and monitoring
 
@@ -855,11 +984,13 @@ A control assessment verifies whether a control is correctly implemented, effect
 
 The assessor reports findings and recommends action; management makes risk decisions. Detailed assessment role assignments, collaboration tools and report templates are not memorization priorities.
 
+**Reference table:** [Security and privacy control assessment](CISSP_Domain_1_Reference_Tables.md#control-selection-and-assessment).
+
 ### Risk management frameworks
 
 *Lectures 29–33 — Risk and security frameworks*
 
-See the [Domain 1 Process & Framework Study Cards](CISSP_Domain_1_Process_Study_Cards.md) for a side-by-side comparison of all frameworks and sources.
+**Reference tables:** [Risk management frameworks](CISSP_Domain_1_Reference_Tables.md#risk-management-frameworks) · [Control standards](CISSP_Domain_1_Reference_Tables.md#control-standards) · [SABSA architecture](CISSP_Domain_1_Reference_Tables.md#sabsa-architecture).
 
 *Lectures 32 and 39:* [PCI DSS requirements and assessments](#payment-card-industry-data-security-standard-pci-dss) are consolidated in Section 1.4.
 
@@ -869,7 +1000,7 @@ See the [Domain 1 Process & Framework Study Cards](CISSP_Domain_1_Process_Study_
 
 [NIST SP 800-37, Revision 2](https://csrc.nist.gov/pubs/sp/800/37/r2/final) integrates security and privacy throughout the system life cycle. Revision 2 added **Prepare** to the earlier six steps.
 
-**Prepare → Categorize → Select → Implement → Assess → Authorize → Monitor.**
+**Sequence:** Prepare → Categorize → Select → Implement → Assess → Authorize → Monitor.
 
 - **Inherited (common) controls:** A hosted server may inherit access controls and fire suppression from the data center. Identify the provider, verify coverage and address gaps.
 - **Authorization to Operate (ATO):** The AO, not the assessor, authorizes operation. No universal authorization duration. The [authorization package](https://csrc.nist.gov/pubs/sp/800/37/r2/final) includes security/privacy plans, assessment reports, POA&M and an executive summary.
@@ -897,7 +1028,7 @@ Tiers describe rigor; they are not maturity ratings, assurance levels or percent
 
 **Govern, Identify, Protect, Detect, Respond, Recover** (six concurrent functions, not workflow steps).
 
-**Exam cues:** Creating backups = Protect; restoring from backup = Recover. In CSF 2.0, improvement from exercises is **Identify → Improvement**; putting response/recovery plans into action is Respond/Recover. Know components, tiers and functions, not detailed category or control mappings.
+> **Exam cues:** Creating backups = Protect; restoring from backup = Recover. In CSF 2.0, improvement from exercises is **Identify → Improvement**; putting response/recovery plans into action is Respond/Recover. Know components, tiers and functions, not detailed category or control mappings.
 
 #### ISO/IEC 27001:2022 and ISO/IEC 27002:2022
 
@@ -912,7 +1043,7 @@ Tiers describe rigor; they are not maturity ratings, assurance levels or percent
 
 **Annex A and the [Statement of Applicability (SoA)](https://committee.iso.org/files/live/sites/jtc1sc27/files/resources/ISO-IECJTC1-SC27-WG1_N3298_Auditing%20Practices%20Note%20-%20SoA.pdf).** Annex A has 93 reference controls across four themes: organizational, people, physical and technological. Select necessary controls based on risk and obligations, compare with Annex A (Clause 6.1.3) to avoid omissions, and document necessary controls, inclusion/exclusion justification and implementation status in the SoA. Not every Annex A control is mandatory.
 
-**Exam focus:** Understand the scope → leadership → plan → support → operate → evaluate → improve flow and unique purpose of each clause; detailed numbering, subclauses and controls are low priority. Performance evaluation finds a gap; improvement addresses its cause and verifies the correction.
+> **Exam focus:** Understand the scope → leadership → plan → support → operate → evaluate → improve flow and unique purpose of each clause; detailed numbering, subclauses and controls are low priority. Performance evaluation finds a gap; improvement addresses its cause and verifies the correction.
 
 #### International Organization for Standardization (ISO) 31000:2018
 
@@ -926,7 +1057,7 @@ Tiers describe rigor; they are not maturity ratings, assurance levels or percent
 
 **Process (Clause 6):** Scope, context and criteria → risk assessment (identify → analyze → evaluate) → treatment. Communication, monitoring, review, recording and reporting occur throughout.
 
-**Exam focus (Dion):** Know the principles and the overall purpose; no need to memorize detailed framework or process steps.
+> **Exam focus (Dion):** Know the principles and the overall purpose; no need to memorize detailed framework or process steps.
 
 #### Committee of Sponsoring Organizations of the Treadway Commission (COSO)
 
@@ -934,7 +1065,7 @@ Tiers describe rigor; they are not maturity ratings, assurance levels or percent
 
 **Five components:** Governance and culture; strategy and objective-setting; performance; review and revision; information, communication and reporting.
 
-**Exam trap:** COSO ERM manages enterprise risk; COSO's separate [Internal Control—Integrated Framework](https://www.coso.org/internal-control) supports internal control over financial reporting under Sarbanes-Oxley Act (SOX) Section 404. See Section 1.3.
+> **Exam trap:** COSO ERM manages enterprise risk; COSO's separate [Internal Control—Integrated Framework](https://www.coso.org/internal-control) supports internal control over financial reporting under Sarbanes-Oxley Act (SOX) Section 404. See Section 1.3.
 
 #### Sherwood Applied Business Security Architecture (SABSA)
 
@@ -948,9 +1079,15 @@ Tiers describe rigor; they are not maturity ratings, assurance levels or percent
 
 **SABSA matrix:** Six layers × six questions — **What** (assets), **Why** (motivation), **How** (processes), **Who** (people), **Where** (location), **When** (time). Understand how requirements trace from business needs to implementation.
 
-**Exam focus (Dion):** Know the six layers, their viewpoints and unique purposes, life cycle and matrix concept; not every matrix cell.
+> **Exam focus (Dion):** Know the six layers, their viewpoints and unique purposes, life cycle and matrix concept; not every matrix cell.
+
+**Reference table:** [SABSA lifecycle and layers](CISSP_Domain_1_Reference_Tables.md#sabsa-architecture).
+
+---
 
 ## 1.10 Threat modeling
+
+**Study flow:** Threat intelligence → when and where to model → choose a methodology → prioritize weaknesses and risks.
 
 ### Threat intelligence
 
@@ -970,19 +1107,21 @@ Tiers describe rigor; they are not maturity ratings, assurance levels or percent
 
 **Attacker-focused** — who and why; **Asset-focused** — what is valuable; **System-focused** — where the process or system could fail.
 
+**Reference table:** [Threat identification approaches](CISSP_Domain_1_Reference_Tables.md#threat-modeling-methods).
+
 ### Threat modeling methodologies
 
 #### NIST data-centric system threat modeling
 
 The [National Institute of Standards and Technology (NIST) draft Special Publication 800-154](https://csrc.nist.gov/pubs/sp/800/154/ipd) follows **specific data** through a system.
 
-**Identify and characterize the system and data → Select attack vectors → Characterize security controls → Analyze the model.**
+**Sequence:** Identify and characterize the system and data → Select attack vectors → Characterize security controls → Analyze the model.
 
 #### Process for Attack Simulation and Threat Analysis (PASTA)
 
 [PASTA](https://versprite.com/resources/blog/what-is-pasta-threat-modeling/) links **business objectives** to technical threats and business consequences in **seven stages**.
 
-**Define objectives → Define technical scope → Application decomposition → Threat analysis → Vulnerability and weakness analysis → Attack modeling and simulation → Risk analysis and management.**
+**Sequence:** Define objectives → Define technical scope → Application decomposition → Threat analysis → Vulnerability and weakness analysis → Attack modeling and simulation → Risk analysis and management.
 
 #### OCTAVE Allegro
 
@@ -997,7 +1136,13 @@ The [National Institute of Standards and Technology (NIST) draft Special Publica
 - [**Trike**](https://trike.sourceforge.net/home.shtml) — Open-source, risk-based method. Map **who may do what to each asset**.
 - [**Visual, Agile, and Simple Threat (VAST) modeling**](https://sei.cmu.edu/blog/threat-modeling-12-available-methods/) — Supports **Agile development** at scale with separate application and operational threat models.
 
+**Reference table:** [NIST SP 800-154, PASTA, OCTAVE and other threat modeling methods](CISSP_Domain_1_Reference_Tables.md#threat-modeling-methods).
+
+---
+
 ## 1.11 Supply Chain Risk Management (SCRM)
+
+**Study flow:** Identify supplier risks → set acquisition and contract requirements → assess and monitor suppliers → recognize relevant frameworks.
 
 *Jason Dion · Section 4 · Lecture 27*
 
@@ -1019,7 +1164,9 @@ Assess each supplier, vendor and service provider for security risks and potenti
 
 **On-site assessment** — observe actual practices; **Documentation review** — examine records and policies; **Third-party audit** — independent assessment (verify services and dates covered).
 
-**Exam cue.** “On-site” tells you **where** the assessment happens. “Third-party” tells you **who** performs it. An independent auditor can do both an on-site visit and a documentation review.
+> **Exam cue:** “On-site” tells you **where** the assessment happens. “Third-party” tells you **who** performs it. An independent auditor can do both an on-site visit and a documentation review.
+
+**Reference table:** [Supply chain acquisition, supplier assessment and standards](CISSP_Domain_1_Reference_Tables.md#supply-chain-management).
 
 ### Supply chain frameworks
 
@@ -1027,7 +1174,11 @@ Assess each supplier, vendor and service provider for security risks and potenti
 - [Committee on National Security Systems Directive (CNSSD) 505](https://archive.dni.gov/files/NCSC/documents/supplychain/CNSSD_505_Final2-891B85C3-.pdf) — Supply chain risk management requirements for **United States national security systems**.
 - [International Organization for Standardization (ISO) 28000:2022](https://www.iso.org/standard/79612.html) — **Security management system** requirements, including supply chain security, across industries.
 
+---
+
 ## 1.12 Security awareness
+
+**Study flow:** Build a security-aware culture → train personnel → recognize and report social engineering.
 
 *Jason Dion · Section 2*
 
@@ -1042,6 +1193,8 @@ Assess each supplier, vendor and service provider for security risks and potenti
 
 **Payroll example.** An email claims to be from an employee asking to redirect their salary. Staff should verify the request through a trusted channel and report suspected phishing.
 
+**Reference table:** [Security awareness program lifecycle](CISSP_Domain_1_Reference_Tables.md#security-awareness-program).
+
 ### Social engineering methods
 
 - **Pretexting** — A **made-up story** to gain trust or create guilt.
@@ -1049,4 +1202,4 @@ Assess each supplier, vendor and service provider for security risks and potenti
 - **Spam over Internet Telephony (SPIT)** — Unsolicited **internet calls**, often prerecorded.
 - **Spam over Instant Messaging (SPIM)** — Unsolicited **chat messages**, often with a link.
 
-**Exam cue.** A fake bank alert sent to thousands of chat users combines **pretexting** (the story) and **SPIM** (the channel).
+> **Exam cue:** A fake bank alert sent to thousands of chat users combines **pretexting** (the story) and **SPIM** (the channel).
