@@ -945,6 +945,10 @@ Document these elements and targets in the continuous monitoring plan. Consider 
 
 [NIST SP 800-137](https://csrc.nist.gov/pubs/sp/800/137/final) — know the steps in order.
 
+**Purpose and continuous flow:** NIST SP 800-137 ensures that security controls remain effective as threats, vulnerabilities and business requirements change. First, **define** a monitoring strategy based on risk tolerance, then **establish** what to monitor, how often and how to measure effectiveness. **Implement** monitoring to collect evidence, **analyze and report** findings to management, and **respond** by addressing identified risks. Finally, **review and update** the monitoring program and repeat the cycle.
+
+> **Exam cue:** Continuous monitoring evaluates the effectiveness of all security controls — administrative, technical and physical — not just system logs.
+
 **Sequence:** Define → Establish → Implement → Analyze and report → Respond → Review and update.
 
 **Related standard:** [ISO/IEC 27004](https://www.iso.org/standard/64120.html) (International Organization for Standardization / International Electrotechnical Commission) — monitoring, measurement, analysis and evaluation of information security performance and Information Security Management System (ISMS) effectiveness.
