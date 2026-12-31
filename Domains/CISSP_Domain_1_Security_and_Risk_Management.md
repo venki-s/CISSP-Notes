@@ -328,6 +328,9 @@ The National Institute of Standards and Technology (NIST) publishes Special Publ
 - [Health Insurance Portability and Accountability Act (HIPAA)](https://www.hhs.gov/hipaa/for-professionals/security/laws-regulations/index.html) — **Protected Health Information (PHI).** Privacy Rule: PHI in any form. Security Rule: electronic PHI.
 - [Health Information Technology for Economic and Clinical Health Act (HITECH)](https://www.hhs.gov/hipaa/for-professionals/privacy/guidance/business-associates/factsheet/index.html) — **HIPAA business associates.** Direct liability for certain duties, including breach notification.
 - [Genetic Information Nondiscrimination Act (GINA)](https://www.genome.gov/about-genomics/policy-issues/Genetic-Discrimination) — **Genetic information.** Prohibits genetic discrimination in employment and health insurance.
+- [Family Educational Rights and Privacy Act (FERPA)](https://studentprivacy.ed.gov/faq/what-ferpa) — **Student education records.** Protects the privacy of records at covered educational institutions; parents or eligible students have rights to access, request corrections and control certain disclosures. Rights transfer to the student at age 18 or upon attending a postsecondary institution.
+
+> **Exam cue:** Student education records → FERPA; healthcare information → HIPAA; financial customer privacy → GLBA.
 
 #### Finance and financial reporting
 
