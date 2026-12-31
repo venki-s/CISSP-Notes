@@ -883,14 +883,35 @@ The **Annual Cost of Safeguard (ACS)** is \$30,000. **Net annual benefit = (ALE 
 
 ### Risk responses
 
-- **Mitigation** — Reduce likelihood or impact to an acceptable level. Backup power reduces the chance of a payroll delay.
-- **Transfer (Dion’s “risk assignment”)** — Insurance shifts covered financial losses to the insurer. The organization remains accountable for payroll.
-- **Deterrence** — Reduce the likelihood of an attempt by discouraging it, for example with a warning sign.
+*Jason Dion · Section 4 · Lecture 24 — Risk Response and Monitoring*
+
+**CISSP exam focus (Dion).** Know each response and when it is appropriate, the purpose of monitoring and continuous improvement, and how risk heat maps support decisions. Management decides and is accountable; security professionals provide assessment findings and recommendations.
+
+| Response | When to use | Payroll example |
+|---|---|---|
+| **Mitigation (reduction)** | Reduce the likelihood or impact to an acceptable level. | Install backup power to reduce payroll outages. |
+| **Transfer (assignment)** | Shift specified financial losses or contractual responsibilities to another party. | Purchase insurance covering eligible losses or contract with a service provider. |
+| **Deterrence** | Discourage an attempted harmful action; a form of mitigation. | Display a warning that unauthorized access is monitored. |
+| **Avoidance** | Eliminate the specific risk by not undertaking or by discontinuing the activity that creates it. | Do not deploy an unnecessary internet-facing payroll server. |
+| **Acceptance** | Make an informed decision to retain risk within tolerance when further treatment is not justified. | Management accepts the remaining outage risk after reasonable safeguards. |
+
+**Exam distinctions:**
+
+- **Transfer** does not eliminate risk or transfer the organization's ultimate accountability.
+- **Mitigation** reduces risk; **avoidance** removes the activity creating the specific risk.
+- **Residual risk** is the risk remaining after treatment. Authorized management must explicitly accept it or choose further treatment. Simply ignoring a known risk is not sound risk management.
 
 ### Risk monitoring and continuous improvement
 
-- **Monitor** — Test controls and compare [residual risk](https://csrc.nist.gov/glossary/term/residual_risk) (what remains after controls) with the organization’s risk tolerance.
-- **Improve** — Reassess after business or technology changes. If a control underperforms, compare its cost with the risk reduction, adjust the response and test again.
+| Activity | Purpose |
+|---|---|
+| **Monitor and measure** | Verify controls remain effective and [residual risk](https://csrc.nist.gov/glossary/term/residual_risk) remains within tolerance. Check logs, metrics, and compliance with policies, laws and regulations. |
+| **Reassess** | Perform follow-on assessments periodically and after business, technology or threat changes. Re-evaluate likelihood, impact and cost–benefit as new information becomes available. |
+| **Improve** | Update the response and controls when needed, verify the changes, and repeat monitoring. |
+
+**Example.** After installing a web application firewall, review its logs and retest protections. If a new application or interface changes the risk, reassess and update the firewall rules.
+
+**Exam cue.** Risk management is continuous, not a one-time activity. Ongoing monitoring and improvement demonstrate due diligence.
 
 ### Information Security Continuous Monitoring (ISCM)
 
@@ -941,6 +962,8 @@ Find the **likelihood** row and the **impact** column. The labels are qualitativ
 | **Very low (1)** | 🟩 1 | 🟩 2 | 🟩 3 | 🟨 4 | 🟨 5 |
 
 **Exam cue.** Very high likelihood (5) × moderate impact (3) = **15** (orange). Reversing the ratings gives the same score, but the second scenario has more severe consequences.
+
+**Monitoring cue.** Re-score risks as conditions change. Prioritize risks outside the organization’s risk tolerance (often orange/red in the course example) for review and treatment. Color thresholds are organization-specific, not universal.
 
 ### Defense in depth and security controls
 
