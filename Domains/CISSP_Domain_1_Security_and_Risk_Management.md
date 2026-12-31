@@ -1051,6 +1051,12 @@ Find the **likelihood** row and the **impact** column. The labels are qualitativ
 
 ### Control assessments
 
+*Jason Dion · Section 6 · Lecture 37 — Control Assessments*
+
+A **control assessment** formally evaluates whether a control is correctly implemented, effective and meets requirements. Assess during development and before production deployment; continue assessing through [continuous monitoring](#information-security-continuous-monitoring-iscm) after deployment.
+
+**Exam focus (Dion):** Understand security control assessment and privacy impact assessment, what must be planned, how to conduct and report an assessment, and the three assessment methods: examine, interview and test.
+
 [**Personally Identifiable Information (PII)**](https://csrc.nist.gov/glossary/term/personally_identifiable_information) can identify someone on its own or in combination with other data.
 
 | Assessment | What it checks | Payroll example |
@@ -1066,7 +1072,7 @@ Find the **likelihood** row and the **impact** column. The labels are qualitativ
 
 - **Collection and purpose** — What will the system collect? Why is each field needed? How will it be used?
 - **Sharing and protection** — Who receives the data, where is it stored and how is it secured?
-- **Decisions** — Which alternatives reduce risk? Record how the assessment changed the system design or the data collected.
+- **Evidence and decisions** — How can privacy protection be verified (e.g., access or audit logs)? Which alternatives reduce risk? Record how the assessment changed the system design or data collected.
 
 **Payroll decision.** Send account numbers to the bank for salary payments. Give managers only the departmental totals they need to review spending.
 
@@ -1095,22 +1101,26 @@ Find the **likelihood** row and the **impact** column. The labels are qualitativ
 |---|---|---|
 | **Purpose and scope** | What will we assess and why? | Check approvals for bank account changes to prevent salary diversion. |
 | **Personnel** | Who is needed? | An assessor, a payroll clerk and an authorized approver. |
-| **Test criteria** | What counts as a pass or failure? | Pass only if the system blocks self-approval and allows a second authorized person to approve. |
+| **Test criteria** | What counts as a pass or failure against the applicable requirements? | Pass only if the system blocks self-approval and allows a second authorized person to approve. |
 | **Procedures** | How will we check? | Submit two test changes. Try self-approval on one and independent approval on the other. |
 | **Dependencies** | What must be available first? | A test environment, two test accounts, fictitious records and access to logs. |
-| **Reference material** | Which rules apply? | Payroll policy, the separation of duties standard and applicable privacy regulations. |
+| **Reference material** | Which rules and assessment standards apply? | Payroll policy, the separation of duties standard and applicable privacy regulations. |
+
+**Planning rule:** Agree on objective pass/fail criteria and obtain management approval before testing. Use repeatable procedures to compare results across releases and assessments. A scanner's default findings alone do not establish compliance or effectiveness.
 
 #### Conducting the assessment
 
-Follow the approved plan. Obtain approval before expanding the scope. Choose the appropriate [assessment methods from NIST SP 800-53A, Revision 5](https://csrc.nist.gov/pubs/sp/800/53/a/r5/final).
+Follow the approved plan. Document an unexpected out-of-scope concern and escalate it for authorization before investigating further. Choose the appropriate [assessment methods from NIST SP 800-53A, Revision 5](https://csrc.nist.gov/pubs/sp/800/53/a/r5/final).
 
 | Method | How to gather evidence | Payroll example |
 |---|---|---|
-| **Examine** | Inspect existing records, policies or settings. | Read a log entry showing that the system blocked self-approval. |
+| **Examine** | Inspect existing records, policies or settings, usually without changing the system. | Read a log entry showing that the system blocked self-approval. |
 | **Interview** | Ask personnel how the control works. | Ask the clerk who can approve a change. |
 | **Test** | Exercise the control and compare actual and expected behavior. | Attempt self-approval with a test account and verify that the system blocks it. |
 
-**Document** the expected and actual results for each check, supporting evidence, whether the control passed and any gaps. **Report** findings and business impact to senior management so risk owners can decide how to respond.
+**Document** the expected and actual results for each check, supporting evidence, pass/fail decision and any gaps. Record necessary changes to test procedures rather than silently altering them mid-assessment.
+
+**Report** the scope, assessment approach, requirements tested, findings, evidence, identified risks and business impact to senior management or relevant stakeholders so risk owners can decide how to respond.
 
 #### Privacy remediation and monitoring
 
