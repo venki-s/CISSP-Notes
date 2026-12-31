@@ -1164,7 +1164,16 @@ Version 1.1 considers the risk management process, coordination across the organ
 
 #### ISO/IEC 27001:2022 and ISO/IEC 27002:2022
 
-[ISO/IEC 27001](https://www.iso.org/standard/27001) sets the requirements for establishing, running, maintaining and continually improving an **Information Security Management System (ISMS)**. Organizations of any size or sector can seek certification for their ISMS. [ISO/IEC 27002](https://www.iso.org/standard/75652.html) explains how to implement information security controls.
+*Jason Dion · Section 5 · Lecture 31*
+
+[ISO/IEC 27001](https://www.iso.org/standard/27001) is an **international standard** that sets requirements for establishing, implementing, maintaining and continually improving an **Information Security Management System (ISMS)**. Its purpose is to manage information security risk and preserve **confidentiality, integrity and availability (CIA)** of information. Organizations of any size or sector can seek certification for their scoped ISMS.
+
+| Standard | Unique purpose |
+|---|---|
+| **ISO/IEC 27001** | Defines **what the ISMS must achieve** — certifiable management-system requirements. |
+| **[ISO/IEC 27002](https://www.iso.org/standard/75652.html)** | Provides guidance on **how to implement security controls** — not a standalone certification standard. |
+
+**Memory aid:** ISO/IEC 27001 and 27002 complement one another, similar to the relationship between NIST SP 800-37 (Risk Management Framework) and NIST SP 800-53 (security and privacy control catalog). The standards are not interchangeable.
 
 Clauses **0–3** introduce the standard, its scope, references and terminology. **Clauses 4–10** contain the mandatory requirements for certification.
 
@@ -1172,9 +1181,9 @@ Clauses **0–3** introduce the standard, its scope, references and terminology.
 |---|---|---|
 | **4 · Context of the organization** | Identify internal and external issues, interested parties and their requirements. Define the scope. | Include payroll processing and identify what employees and the bank require. |
 | **5 · Leadership** | Top management sets policy, assigns responsibilities and gives people authority to act. | Name the payroll owner and specify who can approve account changes. |
-| **6 · Planning** | Set security objectives, define how to assess and prioritize risks, and plan risk treatment. | To prevent salary diversion, require independent approval for every bank account change. |
-| **7 · Support** | Provide staff, funding, training and awareness. Communicate procedures and keep documents current. | Train approvers and publish the approval procedure. |
-| **8 · Operation** | Perform risk assessments and carry out the treatment plan in daily operations. | Enforce independent approval and log each decision. |
+| **6 · Planning** | Set measurable security objectives (where practicable), define how to assess and prioritize risks, and plan risk treatment. | To prevent salary diversion, require independent approval for every bank account change. |
+| **7 · Support** | Provide staff, funding, competence, training and awareness. Communicate procedures and maintain documented information. | Train approvers and publish the approval procedure. |
+| **8 · Operation** | Implement and operate the planned controls, reassess risks periodically and after significant changes, and carry out risk treatment. | Enforce independent approval and log each decision. |
 | **9 · Performance evaluation** | Measure effectiveness, conduct internal audits and hold management reviews. | An audit finds that bulk uploads bypass approval. |
 | **10 · Improvement** | Correct nonconformities, address their causes and verify that corrective actions work. Use feedback and incident lessons to improve. | Fix the bulk upload process and retest it to confirm it blocks unapproved changes. |
 
@@ -1183,6 +1192,8 @@ Clauses **0–3** introduce the standard, its scope, references and terminology.
 Annex A contains **93 reference controls** across four themes — organizational, people, physical and technological. Under **Clause 6.1.3**, select controls based on risks and obligations, then compare them with Annex A to catch omissions. The [Statement of Applicability](https://committee.iso.org/files/live/sites/jtc1sc27/files/resources/ISO-IECJTC1-SC27-WG1_N3298_Auditing%20Practices%20Note%20-%20SoA.pdf) lists necessary controls, why each is needed, whether it is in place and why any Annex A controls were excluded.
 
 **Exam cue.** The Annex A comparison is mandatory. Which controls apply depends on the organization’s risks and requirements. **Clause 9** finds the gap through evaluation. **Clause 10** addresses its cause and checks the fix.
+
+**Exam focus (Dion):** Associate ISMS with ISO/IEC 27001; know its CIA objective and the high-level flow of Clauses 4–10 — scope → leadership → plan → resources → operate → evaluate → improve. Detailed clause and subclause wording need not be memorized.
 
 #### International Organization for Standardization (ISO) 31000:2018
 
