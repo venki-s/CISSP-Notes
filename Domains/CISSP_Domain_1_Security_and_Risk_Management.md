@@ -647,16 +647,18 @@ Security documents define expected behavior, make control implementation consist
 
 **Exam cue.** Organization-wide direction = organizational; one issue or activity = issue-specific; a particular system = system-specific.
 
-### Development, implementation and review
+### Security documentation lifecycle
 
-| Activity | What to remember |
-|---|---|
-| **Develop** | Start with applicable requirements and business objectives. Use trusted industry templates, consistent formatting and clear, practical language. The number and detail of documents depend on organizational needs. |
-| **Implement** | Communicate expectations, train relevant personnel, and apply standards, baselines and procedures consistently. Avoid unauthorized deviations. |
-| **Verify** | Assess or audit the actual controls. Documentation supports compliance evidence but does not by itself prove effectiveness. |
-| **Review and maintain** | Define a review frequency, maintain revision history, and update documents when laws, business needs, technology or responsibilities change. Policies tend to change less frequently; supporting documents may need more frequent updates. |
+| Activity | Purpose | Password policy example |
+|---|---|---|
+| **Develop** | Define requirements from business and legal needs using clear, consistent, trusted templates. | Write the password policy and standard. |
+| **Implement** | Communicate and apply requirements consistently. | Configure password settings and inform staff. |
+| **Verify** | Assess or audit actual controls. | Check that systems enforce the settings. |
+| **Review and maintain** | Schedule reviews, maintain revision history and update when requirements change. | Revise the password standard when security needs change. |
 
-**Due care vs. due diligence.** Implementing appropriate safeguards and documenting them demonstrates due care. Regularly reviewing the requirements, testing controls and keeping documentation current demonstrates due diligence. See [Due care and due diligence](#due-care-and-due-diligence).
+**Exam cue.** Understand development and review; this is not a formal sequence to memorize. Documentation alone does not prove control effectiveness.
+
+**Due care:** Implement appropriate safeguards. **Due diligence:** Review, test and keep documents and safeguards current. See [Due care and due diligence](#due-care-and-due-diligence).
 
 ### Waivers and exceptions
 
