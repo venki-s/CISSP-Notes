@@ -711,19 +711,18 @@ A BIA estimates **how harm grows as an outage continues**. Business owners use i
 2. **Identify required resources and dependencies.** Payroll needs approved records, authorized staff, the database and a connection to the bank.
 3. **Prioritize system recovery.** Restore the database before the payment application. Defer the reporting dashboard.
 
-#### Seven BIA steps from the course
+#### Organization-wide BIA (ISO/TS 22317)
 
-[ISO/TS 22317:2021](https://www.iso.org/standard/79000.html) guides the organization-wide analysis. The course groups the work into seven steps.
+[ISO/TS 22317:2021](https://www.iso.org/standard/79000.html) guides the organization-wide analysis. For CISSP, understand the purpose and logical flow rather than memorizing the course's exact seven-step sequence.
 
-| Step | Payroll example |
+| Activity | Purpose |
 |---|---|
-| **1. Clarify the objectives** | Determine how long payroll can stop before employees miss payday. |
-| **2. Plan the analysis** | Agree on scope, participants, time intervals and criteria for measuring harm. |
-| **3. Prioritize products and services** | Rank salary payments ahead of monthly reporting. |
-| **4. Prioritize supporting activities** | Work backward from the bank cutoff to set deadlines for calculation, approval and submission. |
-| **5. Map resources and dependencies** | Check how quickly the bank connection can be restored and who can approve payments. |
-| **6. Analyze and consolidate results** | The bank connection takes four hours to restore, but payroll must resume in two. |
-| **7. Obtain executive approval** | Present the recovery priorities and targets for approval. Flag the two-hour gap for a decision. |
+| **Scope and assess** | Identify critical products, services and activities; assess the impact of disruption over time. |
+| **Prioritize and map dependencies** | Determine what must recover first and identify the people, systems, resources and external services needed. |
+| **Set recovery objectives** | Establish acceptable downtime and data loss; identify recovery capability gaps. |
+| **Obtain executive approval** | Present priorities, targets and gaps to senior management for approval. |
+
+**Example.** Payroll must resume in two hours, but its bank connection takes four hours to restore. Flag the dependency gap for a management decision.
 
 ### Recovery targets
 
