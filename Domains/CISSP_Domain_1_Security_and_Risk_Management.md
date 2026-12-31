@@ -501,6 +501,10 @@ Under [Mastercard’s rules](https://www.mastercard.com/content/mccom/global/en/
 
 - **Perpetual license** — Continued use of the licensed version without a recurring subscription, subject to terms; updates and support may be separate.
 - **End User License Agreement (EULA)** — Defines permitted usage and restrictions.
+- **Subscription license** — Permits software use for a defined period, usually renewed through recurring payments.
+- **Enterprise License Agreement (ELA)** — An organization negotiates licensing scope, customized terms and pricing with a vendor, often for organization-wide or volume use.
+
+> **Exam cue:** Negotiated, customized licensing terms and discounted enterprise pricing → ELA; standard end-user usage terms and restrictions → EULA. Perpetual and subscription describe the duration/payment model; ELA and EULA describe the agreement, so these categories can overlap.
 - **[Creative Commons (CC)](https://creativecommons.org/share-your-work/use-remix/cc-licenses/)** — Permits reuse of copyrighted work subject to license conditions (e.g., attribution).
 
 **Security cue.** Check third-party software and cloud-service terms for permitted usage, data collection and sharing. Free services may still impose privacy or security risks.
