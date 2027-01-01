@@ -1191,6 +1191,12 @@ Tiers describe rigor; they are not maturity ratings, assurance levels or percent
 
 **Reference table:** [Threat identification approaches](CISSP_Domain_1_Reference_Tables.md#threat-modeling-methods).
 
+### Reduction analysis (system decomposition)
+
+**Reduction analysis** breaks a complex system into its core components to identify potential threats and trust boundaries. A **Data Flow Diagram (DFD)** represents external entities (rectangles), processes (circles), data stores (parallel lines), data flows (arrows) and trust boundaries (dashed lines).
+
+> **Exam cue:** Threat modeling + system decomposition + data flows and trust boundaries → reduction analysis. Data modeling focuses on data structures and relationships, not threat identification through system decomposition.
+
 ### Threat modeling methodologies
 
 #### NIST data-centric system threat modeling
