@@ -365,6 +365,16 @@ The National Institute of Standards and Technology (NIST) publishes Special Publ
 
 [Canadian federal private-sector privacy law](https://www.priv.gc.ca/en/privacy-topics/privacy-laws-in-canada/the-personal-information-protection-and-electronic-documents-act-pipeda/pipeda_brief/) — generally requires **meaningful consent** to collect, use or disclose personal information in commercial activities. A substantially similar provincial law may apply instead for activities within that province.
 
+### Privacy laws by jurisdiction (exam cue)
+
+- **South Africa — Protection of Personal Information Act (POPIA):** Governs personal information processing within its scope.
+- **China — Personal Information Protection Law (PIPL):** Governs personal information processing under Chinese law.
+- **Canada — Personal Information Protection and Electronic Documents Act (PIPEDA):** Canadian federal private-sector privacy law.
+- **European Union (EU) — General Data Protection Regulation (GDPR):** Governs personal data processing within its scope.
+- **Global payment card industry — Payment Card Industry Data Security Standard (PCI DSS):** Industry security standard for payment card data, not a national privacy law.
+
+> **Exam cue:** Match the jurisdiction to its privacy law; assess actual applicability in cross-border scenarios rather than assuming privacy laws never apply outside their home jurisdiction.
+
 ### General Data Protection Regulation (GDPR)
 
 European Union (EU) privacy regulation. Adopted in 2016; applicable since **25 May 2018**.
