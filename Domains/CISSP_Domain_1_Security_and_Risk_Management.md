@@ -158,6 +158,8 @@ Complaints must identify the relevant canon and be submitted in writing as a swo
 - **Divestiture** — Securely transfer or remove data and systems, revoke unnecessary access, and address retention, legal obligations and shared dependencies.
 - **Governance committee** — Oversee purchases, sales and transitions, review legal and regulatory obligations, and coordinate transfer of roles and responsibilities.
 
+> **Exam cue — Acquisition vs. divestiture:** Acquisition focuses on consolidating security functions and policies and integrating security tools. Divestiture focuses on separation, with particular emphasis on protecting intellectual property and confidential information as the business unit becomes independent. Intellectual property protection matters in both, but is a greater concern during divestiture in this comparison.
+
 > **Exam cue:** A purchase, sale or organizational restructuring triggers review and update of applicable **strategic, tactical and operational security plans**.
 
 ### Organizational roles and responsibilities
