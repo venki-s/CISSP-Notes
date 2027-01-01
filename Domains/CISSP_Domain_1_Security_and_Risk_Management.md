@@ -347,6 +347,7 @@ The National Institute of Standards and Technology (NIST) publishes Special Publ
 
 - [Gramm-Leach-Bliley Act of 1999 (GLBA)](https://www.ftc.gov/business-guidance/resources/how-comply-privacy-consumer-financial-information-rule-gramm-leach-bliley-act) — **Customer financial information.** Protect it, provide privacy notices and allow an opt-out before certain sharing with nonaffiliated third parties, subject to exceptions.
 - [Sarbanes-Oxley Act (SOX)](https://www.sec.gov/newsroom/press-releases/2003-66-sec-implements-internal-control-provisions-sarbanes-oxley-act-adopts-investment-company-rd-safe) — **Financial reporting integrity.** Protects investors through internal controls over financial reporting at public companies.
+  **Exam cue:** Section 404 requires assessment of internal control over financial reporting (ICFR), including relevant Information Technology (IT) controls and transaction flows. Example: trace a sales transaction through the application and database into the financial records; assess controls that ensure authorized, accurate and complete reporting. See [Public Company Accounting Oversight Board (PCAOB) AS 2201, paragraphs 36–37](https://pcaobus.org/standards/auditing/documents/auditing_standards_audits_fybeginning_on_or_after_december_15_2024.pdf#page=150).
 
 #### Cybercrime, trade secrets and national security
 
