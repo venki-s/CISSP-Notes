@@ -322,6 +322,14 @@ The National Institute of Standards and Technology (NIST) publishes Special Publ
 
 > **CISSP exam focus (Dion):** Recognize each law by its purpose, affected industry and protected information. Give particular attention to privacy, payment card security and the General Data Protection Regulation (GDPR).
 
+#### U.S. sources of law (exam cue)
+
+- **Statutory law** — Laws enacted by Congress; codified general and permanent federal statutes are found in the [U.S. Code (USC)](https://uscode.house.gov/).
+- **Administrative law** — Regulations issued by federal agencies under statutory authority; look in the [Code of Federal Regulations (CFR)](https://www.ecfr.gov/). New and amended rules are published in the Federal Register.
+- **Common law** — Principles developed through judicial decisions and precedents; look at court rulings.
+
+> **Remember:** Congress → USC; federal agency regulations → CFR; courts → judicial precedents.
+
 #### Privacy and healthcare
 
 - [Federal Trade Commission Act (FTC Act)](https://www.ftc.gov/legal-library/browse/statutes/federal-trade-commission-act) — **Unfair or deceptive practices.** For example, misleading promises about protection of Personally Identifiable Information (PII).
