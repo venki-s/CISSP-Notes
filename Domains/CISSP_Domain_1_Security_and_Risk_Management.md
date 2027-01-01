@@ -510,6 +510,8 @@ Under [Mastercard’s rules](https://www.mastercard.com/content/mccom/global/en/
 
 **Exam distinctions — video compression software**
 
+- **Trademark vs. software protection** — A trademark protects the **identity of the product** (name, logo or brand), not its functionality or source code. The software itself may be protected by copyright, patent (if eligible) or trade secret.
+
 - **Copyright vs. patent** — Copyright protects the actual source code, not the compression method itself. A competitor independently writing different code to perform the same function does not infringe copyright merely by using that function. However, using a method covered by a valid patent can infringe the patent even if the competitor developed it independently. [Patent eligibility](https://www.wipo.int/web-publications/wipo-guide-to-trade-secrets-and-innovation/en/part-vii-trade-secrets-and-digital-objects.html) depends on the invention and jurisdiction.
 - **Trade secret vs. patent** — Keep the new compression method confidential using access restrictions and Non-Disclosure Agreements (NDAs) until patent disclosure, or continue protecting it as a trade secret. Trade secret protection does not prevent lawful independent discovery; patent protection can. Once the method is publicly disclosed, it is no longer a trade secret.
 
