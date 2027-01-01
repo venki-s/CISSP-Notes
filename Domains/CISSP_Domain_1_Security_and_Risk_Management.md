@@ -498,6 +498,8 @@ Under [Mastercard’s rules](https://www.mastercard.com/content/mccom/global/en/
 
 > **Exam cue:** Original creative work or unauthorized copying → Copyright Act; online service provider receiving a copyright infringement complaint → DMCA; trademark, brand identity or misleading source/affiliation → Lanham Act.
 
+**U.S. IP registration authorities (exam cue):** A logo or brand name → trademark; a new invention or manufacturing process → patent. Both are handled by the **U.S. Patent and Trademark Office (USPTO)**. Copyright registration for original creative works is handled by the **U.S. Copyright Office**, part of the Library of Congress.
+
 **Exam distinctions — video compression software**
 
 - **Copyright vs. patent** — Copyright protects the actual source code, not the compression method itself. A competitor independently writing different code to perform the same function does not infringe copyright merely by using that function. However, using a method covered by a valid patent can infringe the patent even if the competitor developed it independently. [Patent eligibility](https://www.wipo.int/web-publications/wipo-guide-to-trade-secrets-and-innovation/en/part-vii-trade-secrets-and-digital-objects.html) depends on the invention and jurisdiction.
